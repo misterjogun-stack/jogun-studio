@@ -30,7 +30,7 @@ window.JOGUN_CONTACT = {
 };
 
 window.GAMES = [
-  /* ── AR 게임 (4) ── */
+  /* ── AR 게임 (1) ── */
   {
     id: 'ar-strike',
     title: 'AR STRIKE',
@@ -39,33 +39,6 @@ window.GAMES = [
     thumb: './thumbs/ar-strike.webp',
     wide: './thumbs/ar-strike-wide.webp',
     url: './games/ar-strike.html',                // AR STRIKE 보호 빌드 (도메인 잠금: misterjogun-stack.github.io 허용)
-    source: 'local'
-  },
-  {
-    id: 'ar-drive',
-    title: 'AR DRIVE',
-    cat: 'ar',
-    desc: '거실 바닥을 달리는 AR 주행',
-    thumb: './thumbs/ar-drive.webp',
-    url: './games/ar-drive.html',
-    source: 'local'
-  },
-  {
-    id: 'ar-mini-jump',
-    title: 'AR 미니 점프',
-    cat: 'ar',
-    desc: '책상·소파를 발판으로 쓰는 AR 점프',
-    thumb: './thumbs/ar-mini-jump.webp',
-    url: './games/ar-mini-jump.html',
-    source: 'local'
-  },
-  {
-    id: 'ar-zombie-shooter',
-    title: 'AR 좀비 슈터 v7',
-    cat: 'ar',
-    desc: '다가오는 좀비를 쏘는 거실 AR 슈터',
-    thumb: './thumbs/ar-zombie-shooter.webp',
-    url: './games/ar-zombie-shooter.html',
     source: 'local'
   },
 
@@ -80,25 +53,7 @@ window.GAMES = [
     source: 'local'
   },
 
-  /* ── 미니게임 (4) ── */
-  {
-    id: 'axolotl-sled',
-    title: '우파루파 3D 눈썰매',
-    cat: 'mini',
-    desc: '우파루파가 타는 설산 3D 눈썰매',
-    thumb: './thumbs/axolotl-sled.webp',
-    url: './games/axolotl-sled.html',
-    source: 'local'
-  },
-  {
-    id: 'jogun-run',
-    title: '조군 러닝',
-    cat: 'mini',
-    desc: '조군 얼굴로 달리는 PS 버튼 러닝',
-    thumb: './thumbs/jogun-run.webp',
-    url: './games/jogun-run.html',
-    source: 'local'
-  },
+  /* ── 미니게임 (2) ── */
   {
     id: 'fencing',
     title: '펜싱',
