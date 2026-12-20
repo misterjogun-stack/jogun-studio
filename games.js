@@ -49,8 +49,8 @@ window.GAMES = [
     cat: 'sim',
     desc: '한국 선상낚시 시뮬레이터',
     thumb: './thumbs/sonmat.webp',
-    url: './games/sonmat/',          // Vite 프로덕션 빌드 (PWA 포함)
-    source: 'local'
+    url: 'https://sonmat-sea-fishing.vercel.app',   // Vercel 프로덕션 빌드 (PWA 포함)
+    source: 'external'
   },
 
   /* ── 미니게임 (2) ── */
