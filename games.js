@@ -73,7 +73,7 @@ window.GAMES = [
     source: 'local'
   },
 
-  /* ── 살롱 앱 (4) · 새 창에서 열림 ── */
+  /* ── 살롱 앱 (3) · 새 창에서 열림 ── */
   {
     id: 'mixlab',
     title: 'Mix lab',
@@ -81,15 +81,6 @@ window.GAMES = [
     desc: '염색약 배합을 계산하는 레시피 도구',
     thumb: './thumbs/mixlab.webp',
     url: 'https://dye-calc.vercel.app/',
-    source: 'external'
-  },
-  {
-    id: 'filo',
-    title: 'FILO (구 ZEROCOUNT)',
-    cat: 'salon',
-    desc: '구 ZEROCOUNT · 옛 주소의 약장 재고 앱',
-    thumb: './thumbs/filo.webp',
-    url: 'https://filo-salon-system.vercel.app/',
     source: 'external'
   },
   {
