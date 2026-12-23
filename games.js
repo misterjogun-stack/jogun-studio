@@ -89,7 +89,7 @@ window.GAMES = [
     cat: 'games',
     tag: '3D JIGGING',
     desc: '수심·메탈지그·저킹 손맛의 3D 선상 지깅',
-    thumb: './thumbs/abyss.webp',
+    thumb: './thumbs/abyss-v2.webp',
     url: 'https://abyss-jigging.vercel.app/',
     source: 'external'
   },

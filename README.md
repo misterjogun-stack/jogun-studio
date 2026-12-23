@@ -3,6 +3,12 @@
 `https://misterjogun-stack.github.io/jogun-studio/` 의 전면 리디자인(GAZU 패션 에디토리얼 레퍼런스)입니다.
 2026-12-23 사용자 승인 후 라이브 `main`에 반영했습니다.
 
+### 2026-12-24 v6 — `ABYSS` 신규 로고 아트(풀컬러) + GAMES 홈 화면 추가 안내 바
+- **ABYSS 카드 썸네일 `thumbs/abyss-v2.webp` (960×600)** — 사용자가 새로 준 정사각 로고 아트(1254×1254, 메탈릭 `ABYSS — DEEP SEA JIGGING` + 낚싯바늘 + 보트 + 참치)를 16:10 가로 키아트로 확장(원본 중앙 800×800 은 원본 픽셀 그대로, 좌우는 AI 아웃페인팅 후 페더 블렌드) → 리사이즈. 4:3 카드 중앙 크롭에서도 `A` 왼쪽 끝·낚싯바늘·`DEEP SEA JIGGING`·보트가 잘리지 않음. 캐시 방지로 새 파일명(`games.js` `thumb`) 사용, 기존 `thumbs/abyss.webp` 는 보존.
+- **SIGNATURE COLLECTION 배너 `assets/signature-abyss.webp` (780×580)** — 같은 키아트를 **풀컬러**로 크롭(`src/index.src.html` img src 교체). `.banner-visual img` 의 `filter:grayscale(1)` 제거(`filter:none`) · 데스크톱 좌측 페이드 마스크 22%→15% · 모바일 `.banner-visual` 높이 `clamp(210px,54vw,320px)`→`clamp(240px,72vw,340px)` + 상단 페이드 26%→6% 로 로고가 잘리지 않게 조정. 캡션 `ABYSS · 2026 ↗`·링크 유지. 기존 `assets/signature-collection.webp` 는 보존.
+- **GAMES 상단 홈 화면 추가 안내 바 (`.proj-tip`)** — GAMES 블록 제목 바로 아래·카드 위에 블루 소프트 칩 바: `📱 모든 게임은 브라우저 '공유 → 홈 화면에 추가' 후 전체화면으로 즐겨 주세요`. 모바일은 11.5px·패딩 축소.
+- `dev/verify_abyss.py` 를 새 파일명·풀컬러 필터·안내 바 검사에 맞춰 갱신 (PASS 151 / FAIL 0).
+
 ### 2026-12-23 v5 — `ABYSS` 추가(메인 1번) + SIGNATURE COLLECTION 배너 교체
 - **`ABYSS` 카드 추가 — GAMES 첫 번째(메인)** · `https://abyss-jigging.vercel.app/` (3D 선상 지깅, 새 창) · 태그 `3D JIGGING` · 설명 `수심·메탈지그·저킹 손맛의 3D 선상 지깅` · 썸네일 `thumbs/abyss.webp`(960×600 WebP · `downloads/abyss-ref/share.jpg` 1200×630 에서 크롭). 게임 순서 `ABYSS` → `AR STRIKE` → `펜싱` → `양몰이 울타리`.
 - **문구·카운트** — 블랙 3단 스트립 GAMES `웹 & AR 게임 4종` · GAMES 블록 `웹 & AR 게임 4종` / `4 PROJECTS` · 전체 `7 PROJECTS` · 필터 `ALL 7 / SALON APPS 3 / GAMES 4` · 푸터 게임 이름 `ABYSS · AR STRIKE · …` · `<meta name="description">` 에 `ABYSS` 추가.
