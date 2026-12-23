@@ -3,7 +3,13 @@
 `https://misterjogun-stack.github.io/jogun-studio/` 의 전면 리디자인(GAZU 패션 에디토리얼 레퍼런스)입니다.
 2026-12-23 사용자 승인 후 라이브 `main`에 반영했습니다.
 
-### 2026-12-23 추가 반영 (사용자 요청)
+### 2026-12-23 v3 반영 (사용자 요청 — 상품 사진 + 헤더·히어로·순서 개편)
+- **JOGUN SELECT 상품 사진 5장** — 알리 제휴 링크 5종의 실제 상품 이미지를 `assets/select-01.webp` ~ `select-05.webp`(480×480 WebP)로 넣고, 각 카드를 `상단 정사각 썸네일 + 번호·카테고리·제목·VIEW ↗`(PC 5열 · ≤1080 3열) / `좌측 84~92px 정사각 썸네일 + 우측 정보`(≤860 1열 가로형)로 구성. `games.js` `JOGUN_SELECT.items[].img`.
+- **헤더 중앙 `JOGUN` 워드마크 제거** — sticky 헤더는 `ALL | EDUCATION | SALON APPS | GAMES | SELECT` 탭과 우측 `▶ VOICE / SEARCH / INFO`만. 모바일은 도구 줄 + 탭 한 줄.
+- **히어로 레이아웃 변경** — 인물 컷아웃(`assets/portrait-cutout.webp`)을 위에, 대형 `JOGUN` 타이포를 **겹침 없이 바로 아래**에 배치(플렉스 세로 흐름). 버튼 줄은 아래: `VIEW EDUCATION`(딥 앰버 → `#education`) · `EXPLORE ALL`(→ PROJECTS).
+- **섹션 순서 재배치**: ① `EDUCATION` → ② `SALON APPS`(3종) → ③ `GAMES`(4종) → ④ `JOGUN SELECT` → `SIGNATURE COLLECTION` 배너 → 인포 스트립 → 푸터. 블랙 3단 스트립도 `EDUCATION → SALON APPS → GAMES`. `PROJECTS`(`#best`)가 SALON APPS(3열) · GAMES(4열) 두 블록으로 나뉘고, 상단 필터 탭은 그대로 `ALL 7 / SALON APPS 3 / GAMES 4` + 실시간 검색을 필터링합니다.
+
+### 2026-12-23 1차 반영 (v3에서 히어로·버튼·순서 일부 변경)
 - **카드 7장 기본 컬러** — `BEST OF JOGUN` 썸네일의 모노크롬 필터 제거(호버 시 은은한 확대만 유지). 히어로·블랙 3단 스트립·쿨 그레이 배너는 흑백 무드 그대로.
 - **모바일 히어로 컷아웃 하단 flush** — ≤860px 에서 컷아웃(`IMG_5994`) 하단이 검은 3단 스트립 상단에 빈 틈 없이 맞닿음. 히어로 바(CTA)는 사진 위 오버레이(파란 `PLAY NOW` 버튼 + 흰 `EXPLORE ALL` 칩), `STUDIO / COLLECTION / 2026` 메타는 우상단으로 이동.
 - **매장·블로그 흔적 제거** — 네이버 블로그 링크·매장명·지역명 문구를 모두 삭제. 리틀리 링크·텍스트도 전부 제거(상단 공지 바는 `GITHUB`만, 푸터는 `@soowan_jg` · `협업·배너 문의` · `© 2026 JOGUN STUDIO`).
@@ -18,14 +24,14 @@
 ## 구성 (위 → 아래)
 
 1. **공지 바** (`#0B0B0B`) — `FREE TO PLAY · WEB & AR GAMES + SALON TOOLS` / `• 누적 N명 방문`(Tallywire) · `GITHUB`
-2. **메인 헤더** (sticky, `#ECEBE7`) — `ALL` / `GAMES` / `SALON APPS` / `EDUCATION` / `SELECT` · 가운데 `JOGUN` 워드마크 · 오른쪽 `▶ VOICE` / `SEARCH` / `INFO`
-3. **히어로** — 초대형 `JOGUN` 타이포 앞에 `IMG_5994` 흑백 포트레이트 컷아웃(`assets/portrait-cutout.webp`) · `PLAY & TOOLS / THAT MOVE / WITH YOU.` · `PLAY NOW`(블루) / `EXPLORE ALL` · `STUDIO / COLLECTION / 2026`
-4. **블랙 3단 카테고리 스트립** — `GAMES`(블루) · `SALON APPS`(테라코타) · `EDUCATION`(딥 앰버, `→ #education` 스크롤, 썸네일 `assets/strip-education.webp` 240×300 그레이스케일)
-5. **쿨 그레이 스플릿 배너** (`#D2D3D0`) — `SIGNATURE COLLECTION` / 초대형 `JOGUN STUDIO` / `VIEW PROJECTS` · 모노크롬 시그니처 비주얼(`assets/signature-sonmat.webp`)
-6. **4단 아이콘 인포 스트립** (`#F1F0EC`) — `FREE ACCESS` · `MOBILE READY` · `SALON TESTED` · `PROTECTED CODE`
-7. **BEST OF JOGUN** (`#F8F7F4`) — 4열 카드 7장(게임 4 + 살롱 앱 3) · 기본 컬러 썸네일 · 카테고리 컬러 태그 필/배지 · 헤더 필터 연동 · 실시간 검색 · 빈 결과 상태
-8. **EDUCATION** (`#F2F0EA`) — `IRON PERM ARCHIVE` / `EDUCATION` / `정석을 이해하고, 경험으로 뒤집는다.` · 핵심 문구 · 4과정 2×2(모바일 1열) · 검은 준비물·비용 바 · CTA 3개(앰버 `클래스 신청하기` 메인)
-9. **JOGUN SELECT** (`#ECEBE7`) — `JOGUN SELECT` / `직접 써보고 추천하는 아이템` / `5 PICKS` · 5열 카드(≤1080 3열 · ≤860 2열 · ≤520 1열) · 제휴 안내 문구
+2. **메인 헤더** (sticky, `#ECEBE7`) — `ALL` / `EDUCATION` / `SALON APPS` / `GAMES` / `SELECT` · 오른쪽 `▶ VOICE` / `SEARCH` / `INFO` (중앙 워드마크 없음)
+3. **히어로** — 위에 `IMG_5994` 흑백 포트레이트 컷아웃(`assets/portrait-cutout.webp`) · 그 바로 아래 대형 `JOGUN` 타이포(겹침 없음) · `PLAY & TOOLS / THAT MOVE / WITH YOU.` · 아래 버튼 줄 `VIEW EDUCATION`(딥 앰버 → `#education`) / `EXPLORE ALL`(→ PROJECTS) · `STUDIO / COLLECTION / 2026`
+4. **블랙 3단 카테고리 스트립** — `EDUCATION`(딥 앰버, `→ #education` 스크롤) · `SALON APPS`(테라코타, `#salon` 필터) · `GAMES`(블루, `#games` 필터)
+5. **EDUCATION** (`#F2F0EA`) — `IRON PERM ARCHIVE` / `EDUCATION` / `정석을 이해하고, 경험으로 뒤집는다.` · 핵심 문구 · 4과정 2×2(모바일 1열) · 검은 준비물·비용 바 · CTA 3개(앰버 `클래스 신청하기` 메인)
+6. **PROJECTS** (`#F8F7F4`, `#best`) — `PROJECTS` + 프로젝트 수(`#result-count`) + 실시간 검색 · **`SALON APPS` 블록**(`#salon`, 3열 3장: Mix lab·ZeroBalance·ZEROCOUNT) → **`GAMES` 블록**(`#games`, 4열 4장: AR STRIKE·바다 손맛·펜싱·양몰이 울타리). 기본 컬러 썸네일 · 카테고리 컬러 태그 필/배지 · 필터(ALL 7 / SALON APPS 3 / GAMES 4) · 빈 결과 상태
+7. **JOGUN SELECT** (`#ECEBE7`, `#select`) — `JOGUN SELECT` / `직접 써보고 추천하는 아이템` / `5 PICKS` · 상품 사진 카드 5종(PC 5열 · ≤1080 3열 · ≤860 1열 가로형) · 제휴 안내 문구
+8. **쿨 그레이 스플릿 배너** (`#D2D3D0`) — `SIGNATURE COLLECTION` / 초대형 `JOGUN STUDIO` / `VIEW PROJECTS` · 모노크롬 시그니처 비주얼(`assets/signature-sonmat.webp`)
+9. **4단 아이콘 인포 스트립** (`#F1F0EC`) — `FREE ACCESS` · `MOBILE READY` · `SALON TESTED` · `PROTECTED CODE`
 10. **블랙 푸터** — `JOGUN STUDIO` 워드마크 · `@soowan_jg` / `협업·배너 문의` · `© 2026 JOGUN STUDIO` · 게임 이름 나열
 
 ## 폴더
@@ -38,13 +44,14 @@ jogun-studio-gazu/
 │   ├─ portrait-cutout.webp      히어로 컷아웃 (1320×1658)
 │   ├─ signature-sonmat.webp     배너 모노크롬 비주얼 (780×580)
 │   ├─ strip-games / strip-salon / strip-education.webp  스트립 4:5 썸네일 (240×300)
+│   ├─ select-01.webp ~ select-05.webp  JOGUN SELECT 상품 사진 (480×480 정사각)
 │   ├─ og-jogun-studio.jpg       OG 공유 썸네일 (1200×630 · JPEG q86 · ~49KB)
 │   ├─ jogun-voice-intro.mp3     ▶ VOICE 환영 인사 (ElevenLabs JOGUN 복제 보이스 · 3.6초)
 │   └─ fonts/pretendard-{500,700,900}-latin.woff2  라틴 디스플레이 폰트 서브셋 (~23KB×3)
 ├─ thumbs/*.webp            기존 카드 썸네일
 ├─ games/                   기존 게임 번들 (AR STRIKE 보호 빌드 포함)
 ├─ src/index.src.html       읽기 쉬운 원본 → dev/build.py 로 index.html 생성
-├─ dev/                     build.py · obfuscate.js · obf.json · make_og.py · verify.py · verify_updates.py · verify_hub.py · assets-src/
+├─ dev/                     build.py · obfuscate.js · obf.json · make_og.py · verify.py · verify_updates.py · verify_hub.py · verify_v3.py · assets-src/
 ├─ shots/                   검증 스크린샷 (로컬 · dev/는 저장소에 안 올라감)
 └─ .gitignore               dev/ · src/ · shots/ · deploy.* 는 저장소에 안 올라감
 ```
@@ -53,7 +60,7 @@ jogun-studio-gazu/
 
 - **게임 추가·제거**: `games.js` 의 `GAMES` 배열에 한 항목 추가/삭제 (`id, title, cat, tag, desc, thumb, url, source`). `cat` 은 `games` 또는 `salon`.
 - **EDUCATION 문구·과정·CTA**: `games.js` 의 `JOGUN_EDU` (`eyebrow, title, tagline, lead, courses[], prep, cost, ctas[]`).
-- **JOGUN SELECT 아이템·링크**: `games.js` 의 `JOGUN_SELECT` (`items[]` — `id, tag, title, url`, `disclaimer`).
+- **JOGUN SELECT 아이템·링크·사진**: `games.js` 의 `JOGUN_SELECT` (`items[]` — `id, tag, title, img, url`, 선택 `alt`, `disclaimer`). `img` 는 480×480 정사각 WebP(흰 배경 상품 사진).
 - **스트립 문구·링크**: `JOGUN_STRIP` (`action: 'filter' | 'card' | 'scroll'`). `scroll` 은 `#target` 섹션으로 이동.
 - **보이스 인사 교체**: `assets/jogun-voice-intro.mp3` 파일만 바꾸면 됩니다.
 - **OG 썸네일 다시 만들기**: `python3 dev/make_og.py` (히어로를 1200×630 으로 캡처해 `assets/og-jogun-studio.jpg` 갱신).
@@ -64,11 +71,10 @@ jogun-studio-gazu/
   ```
 - **검증**:
   ```bash
-  LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 dev/verify_hub.py          # EDUCATION·SELECT·OG·탭·링크·gtag·금지어 등 (로컬)
-  LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 dev/verify_hub.py <라이브URL> --prefix live- --shots-dir shots
-  LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 dev/verify.py              # 기본 회귀
-  LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 dev/verify_updates.py      # 카드 컬러·모바일 flush·포인트 컬러·금지어
+  LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 dev/verify_v3.py          # v3 전수 검증 (로컬)
+  LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 dev/verify_v3.py https://misterjogun-stack.github.io/jogun-studio/ --prefix live- --shots-dir shots
   ```
+  ※ `verify.py` · `verify_updates.py` · `verify_hub.py` 는 v3 이전(BEST OF JOGUN · 헤더 워드마크 · PLAY NOW) 기준의 기록용 스크립트입니다.
 
 ## 수정 후 배포
 
@@ -83,6 +89,12 @@ git push origin main       # GitHub Pages(misterjogun-stack.github.io/jogun-stud
 
 ## 자산 생성 기록 (재현용)
 
+- **JOGUN SELECT 상품 사진 (v3)**: 각 알리 제휴 링크의 실제 상품 페이지에서 받은 대표 이미지(og:image / 갤러리) → 480×480 정사각 WebP(q86)로 저장.
+  · `select-01` 열펌용 U자형 절연 클립(`1005011802346356` 갤러리 `S5ff6fe2b…`)
+  · `select-02` 블루인쇼어 루어 낚싯대(`1005006967488383` 갤러리 `S1f88f263…`)
+  · `select-03` 아이롱 뿌리직펌용 아이템(`1005005996954962` og `Sb602dc81…`, 링크 시점 대표 이미지 · 현재 판매 페이지 KR 미노출)
+  · `select-04` 다운펌 / 열펌 페이퍼(`1005009463208915` 갤러리 `S74f18f2b…`)
+  · `select-05` 마그네틱 넥 마운트(`1005006455949937` 갤러리 `S935c6f6…`)
 - 컷아웃: `rembg` `u2net_human_seg` → 13px 원형 erode → alpha^1.8 → GaussianBlur 1.2 → 톤 `rgb^0.78 × 1.02` → webp(q90). 원본: `attachments/2026-12-20/IMG_5994-2298be564ebc4ef3b578700601e945ea.jpg`, `dev/assets-src/portrait-cutout.png`.
 - 배너 비주얼: `jogun-games/shots/_sonmat/04-mid.png` 크롭 `(0,355)-(780,935)` → 그레이스케일 + contrast 1.06 + brightness 1.02 → webp(q88).
 - 스트립 썸네일: `thumbs/fencing.webp`(중앙), `thumbs/mixlab.webp`(오른쪽 패널), `thumbs/ar-strike.webp`(중앙) → 4:5 그레이스케일 240×300 webp(q86).

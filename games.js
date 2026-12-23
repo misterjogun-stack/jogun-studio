@@ -21,6 +21,7 @@
       파일이 없어도 페이지는 깨지지 않습니다(버튼이 조용히 '준비 중' 상태가 됨).
    5) JOGUN_EDU — EDUCATION 섹션(4과정 카드 · 준비물/비용 · CTA 버튼).
    6) JOGUN_SELECT — JOGUN SELECT 섹션(직접 써보고 추천하는 제휴 아이템 5종 · 고지 문구).
+      · img     : 카드 상품 사진 (정사각 480×480 WebP · ./assets/select-01~05.webp)
    ═══════════════════════════════════════════════════════════════════════════ */
 window.JOGUN_CATS = [
   { id: 'all',   label: 'ALL' },
@@ -39,9 +40,9 @@ window.JOGUN_VOICE = {
 };
 
 window.JOGUN_STRIP = [
-  { title: 'GAMES',      desc: '웹 & AR 게임 4종',        tone: 'games',    actionLabel: 'EXPLORE', action: 'filter', target: 'games',      thumb: './assets/strip-games.webp',    alt: '2D 펜싱 게임 화면' },
+  { title: 'EDUCATION',  desc: '아이롱펌 교육 · 4과정',    tone: 'edu',      actionLabel: 'EXPLORE', action: 'scroll', target: 'education',  thumb: './assets/strip-education.webp', alt: 'JOGUN 아이롱펌 시술 장면' },
   { title: 'SALON APPS', desc: '1인 미용실 도구 3종',      tone: 'salon',    actionLabel: 'EXPLORE', action: 'filter', target: 'salon',      thumb: './assets/strip-salon.webp',    alt: 'Mix lab 염색약 배합 계산기 화면' },
-  { title: 'EDUCATION',  desc: '아이롱펌 교육 · 4과정',    tone: 'edu',      actionLabel: 'EXPLORE', action: 'scroll', target: 'education',  thumb: './assets/strip-education.webp', alt: 'JOGUN 아이롱펌 시술 장면' }
+  { title: 'GAMES',      desc: '웹 & AR 게임 4종',        tone: 'games',    actionLabel: 'EXPLORE', action: 'filter', target: 'games',      thumb: './assets/strip-games.webp',    alt: '2D 펜싱 게임 화면' }
 ];
 
 /* ── EDUCATION · 아이롱펌 교육 4과정 (JO GUN · IRON PERM ARCHIVE) ── */
@@ -72,11 +73,11 @@ window.JOGUN_SELECT = {
   countLabel: '5 PICKS',
   disclaimer: '이 섹션의 일부 링크는 제휴 링크로, 구매 시 소정의 수수료를 받을 수 있습니다.',
   items: [
-    { id: 'u-clip',  tag: 'HAIR TOOL',     title: '열펌용 U자형 절연 클립 10개입',   url: 'https://s.click.aliexpress.com/e/_c4Wdmrt3' },
-    { id: 's862ml',  tag: 'FISHING',       title: '블루인쇼어 루어 낚싯대 S862ML',   url: 'https://s.click.aliexpress.com/e/_c3ogx2r7' },
-    { id: 'root',    tag: 'HAIR TOOL',     title: '아이롱 뿌리직펌용 아이템',        url: 'https://s.click.aliexpress.com/e/_c3xMHiJR' },
-    { id: 'paper',   tag: 'HAIR TOOL',     title: '다운펌 / 열펌 페이퍼',           url: 'https://s.click.aliexpress.com/e/_c3Ntzskp' },
-    { id: 'mount',   tag: 'PHONE MOUNT',   title: '마그네틱 넥 마운트 (스마트폰 거치)', url: 'https://s.click.aliexpress.com/e/_c2RfWWe5' }
+    { id: 'u-clip',  tag: 'HAIR TOOL',     title: '열펌용 U자형 절연 클립 10개입',   img: './assets/select-01.webp', url: 'https://s.click.aliexpress.com/e/_c4Wdmrt3' },
+    { id: 's862ml',  tag: 'FISHING',       title: '블루인쇼어 루어 낚싯대 S862ML',   img: './assets/select-02.webp', url: 'https://s.click.aliexpress.com/e/_c3ogx2r7' },
+    { id: 'root',    tag: 'HAIR TOOL',     title: '아이롱 뿌리직펌용 아이템',        img: './assets/select-03.webp', url: 'https://s.click.aliexpress.com/e/_c3xMHiJR' },
+    { id: 'paper',   tag: 'HAIR TOOL',     title: '다운펌 / 열펌 페이퍼',           img: './assets/select-04.webp', url: 'https://s.click.aliexpress.com/e/_c3Ntzskp' },
+    { id: 'mount',   tag: 'PHONE MOUNT',   title: '마그네틱 넥 마운트 (스마트폰 거치)', img: './assets/select-05.webp', url: 'https://s.click.aliexpress.com/e/_c2RfWWe5' }
   ]
 };
 
