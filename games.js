@@ -75,7 +75,7 @@ window.JOGUN_SELECT = {
   items: [
     { id: 'u-clip',  tag: 'HAIR TOOL',     title: '열펌용 U자형 절연 클립 10개입',   img: './assets/select-01.webp', url: 'https://s.click.aliexpress.com/e/_c4Wdmrt3' },
     { id: 's862ml',  tag: 'FISHING',       title: '블루인쇼어 루어 낚싯대 S862ML',   img: './assets/select-02.webp', url: 'https://s.click.aliexpress.com/e/_c3ogx2r7' },
-    { id: 'root',    tag: 'HAIR TOOL',     title: '아이롱 뿌리직펌용 아이템',        img: './assets/select-03.webp', url: 'https://s.click.aliexpress.com/e/_c3xMHiJR' },
+    { id: 'root',    tag: 'HAIR TOOL',     title: '뿌리직펌 · 옆머리 프레스 집게',    img: './assets/select-03.jpg', url: 'https://s.click.aliexpress.com/e/_c3T0sWD4' },
     { id: 'paper',   tag: 'HAIR TOOL',     title: '다운펌 / 열펌 페이퍼',           img: './assets/select-04.webp', url: 'https://s.click.aliexpress.com/e/_c3Ntzskp' },
     { id: 'mount',   tag: 'PHONE MOUNT',   title: '마그네틱 넥 마운트 (스마트폰 거치)', img: './assets/select-05.webp', url: 'https://s.click.aliexpress.com/e/_c2RfWWe5' }
   ]
