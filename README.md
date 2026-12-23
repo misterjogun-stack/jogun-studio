@@ -3,11 +3,17 @@
 `https://misterjogun-stack.github.io/jogun-studio/` 의 전면 리디자인(GAZU 패션 에디토리얼 레퍼런스)입니다.
 2026-12-23 사용자 승인 후 라이브 `main`에 반영했습니다.
 
+### 2026-12-23 v4 — `바다 손맛` 홈페이지 노출 제외 (다른 게임 교체 준비)
+- **`바다 손맛` 카드 제외** — `games.js` `window.GAMES` 에서 `sonmat` 항목을 주석 처리해 보존(복원 시 주석만 풀면 됨 · `thumbs/sonmat.webp` · `games/sonmat/` 파일은 그대로 유지). 게임 3종 `AR STRIKE` · `펜싱` · `양몰이 울타리`.
+- **문구·카운트** — 블랙 3단 스트립 GAMES `웹 & AR 게임 3종` · GAMES 블록 `웹 & AR 게임 3종` / `3 PROJECTS` · 전체 `6 PROJECTS` · 필터 `ALL 6 / SALON APPS 3 / GAMES 3` · `<meta name="description">` 에서 `바다 손맛` 문구 삭제.
+- **GAMES 그리드 3열** — `#game-grid` 를 `grid--4` → `grid--3` (`repeat(3,1fr)`, ≤860 모바일 2열) 로 바꿔 3장이 자연스럽게 정렬됩니다.
+- **시그니처 배너** — 이미지는 유지하고 파일명을 `assets/signature-sonmat.webp` → `assets/signature-collection.webp` 로 바꿔 페이지 소스에서 `sonmat` 문자열도 제거, `alt` / `figcaption` 에서 게임 이름을 빼 `SIGNATURE · 2026` 으로 정리.
+
 ### 2026-12-23 v3 반영 (사용자 요청 — 상품 사진 + 헤더·히어로·순서 개편)
 - **JOGUN SELECT 상품 사진 5장** — 알리 제휴 링크 5종의 실제 상품 이미지를 `assets/select-01.webp` ~ `select-05.webp`(480×480 WebP)로 넣고, 각 카드를 `상단 정사각 썸네일 + 번호·카테고리·제목·VIEW ↗`(PC 5열 · ≤1080 3열) / `좌측 84~92px 정사각 썸네일 + 우측 정보`(≤860 1열 가로형)로 구성. `games.js` `JOGUN_SELECT.items[].img`.
 - **헤더 중앙 `JOGUN` 워드마크 제거** — sticky 헤더는 `ALL | EDUCATION | SALON APPS | GAMES | SELECT` 탭과 우측 `▶ VOICE / SEARCH / INFO`만. 모바일은 도구 줄 + 탭 한 줄.
 - **히어로 레이아웃 변경** — 인물 컷아웃(`assets/portrait-cutout.webp`)을 위에, 대형 `JOGUN` 타이포를 **겹침 없이 바로 아래**에 배치(플렉스 세로 흐름). 버튼 줄은 아래: `VIEW EDUCATION`(딥 앰버 → `#education`) · `EXPLORE ALL`(→ PROJECTS).
-- **섹션 순서 재배치**: ① `EDUCATION` → ② `SALON APPS`(3종) → ③ `GAMES`(4종) → ④ `JOGUN SELECT` → `SIGNATURE COLLECTION` 배너 → 인포 스트립 → 푸터. 블랙 3단 스트립도 `EDUCATION → SALON APPS → GAMES`. `PROJECTS`(`#best`)가 SALON APPS(3열) · GAMES(4열) 두 블록으로 나뉘고, 상단 필터 탭은 그대로 `ALL 7 / SALON APPS 3 / GAMES 4` + 실시간 검색을 필터링합니다.
+- **섹션 순서 재배치**: ① `EDUCATION` → ② `SALON APPS`(3종) → ③ `GAMES`(현재 3종 · v3 당시 4종) → ④ `JOGUN SELECT` → `SIGNATURE COLLECTION` 배너 → 인포 스트립 → 푸터. 블랙 3단 스트립도 `EDUCATION → SALON APPS → GAMES`. `PROJECTS`(`#best`)가 SALON APPS(3열) · GAMES(3열) 두 블록으로 나뉘고, 상단 필터 탭은 `ALL 6 / SALON APPS 3 / GAMES 3` + 실시간 검색을 필터링합니다.
 
 ### 2026-12-23 1차 반영 (v3에서 히어로·버튼·순서 일부 변경)
 - **카드 7장 기본 컬러** — `BEST OF JOGUN` 썸네일의 모노크롬 필터 제거(호버 시 은은한 확대만 유지). 히어로·블랙 3단 스트립·쿨 그레이 배너는 흑백 무드 그대로.
@@ -28,9 +34,9 @@
 3. **히어로** — 위에 `IMG_5994` 흑백 포트레이트 컷아웃(`assets/portrait-cutout.webp`) · 그 바로 아래 대형 `JOGUN` 타이포(겹침 없음) · `PLAY & TOOLS / THAT MOVE / WITH YOU.` · 아래 버튼 줄 `VIEW EDUCATION`(딥 앰버 → `#education`) / `EXPLORE ALL`(→ PROJECTS) · `STUDIO / COLLECTION / 2026`
 4. **블랙 3단 카테고리 스트립** — `EDUCATION`(딥 앰버, `→ #education` 스크롤) · `SALON APPS`(테라코타, `#salon` 필터) · `GAMES`(블루, `#games` 필터)
 5. **EDUCATION** (`#F2F0EA`) — `IRON PERM ARCHIVE` / `EDUCATION` / `정석을 이해하고, 경험으로 뒤집는다.` · 핵심 문구 · 4과정 2×2(모바일 1열) · 검은 준비물·비용 바 · CTA 3개(앰버 `클래스 신청하기` 메인)
-6. **PROJECTS** (`#F8F7F4`, `#best`) — `PROJECTS` + 프로젝트 수(`#result-count`) + 실시간 검색 · **`SALON APPS` 블록**(`#salon`, 3열 3장: Mix lab·ZeroBalance·ZEROCOUNT) → **`GAMES` 블록**(`#games`, 4열 4장: AR STRIKE·바다 손맛·펜싱·양몰이 울타리). 기본 컬러 썸네일 · 카테고리 컬러 태그 필/배지 · 필터(ALL 7 / SALON APPS 3 / GAMES 4) · 빈 결과 상태
+6. **PROJECTS** (`#F8F7F4`, `#best`) — `PROJECTS` + 프로젝트 수(`#result-count`, 6) + 실시간 검색 · **`SALON APPS` 블록**(`#salon`, 3열 3장: Mix lab·ZeroBalance·ZEROCOUNT) → **`GAMES` 블록**(`#games`, 3열 3장: AR STRIKE·펜싱·양몰이 울타리). 기본 컬러 썸네일 · 카테고리 컬러 태그 필/배지 · 필터(ALL 6 / SALON APPS 3 / GAMES 3) · 빈 결과 상태
 7. **JOGUN SELECT** (`#ECEBE7`, `#select`) — `JOGUN SELECT` / `직접 써보고 추천하는 아이템` / `5 PICKS` · 상품 사진 카드 5종(PC 5열 · ≤1080 3열 · ≤860 1열 가로형) · 제휴 안내 문구
-8. **쿨 그레이 스플릿 배너** (`#D2D3D0`) — `SIGNATURE COLLECTION` / 초대형 `JOGUN STUDIO` / `VIEW PROJECTS` · 모노크롬 시그니처 비주얼(`assets/signature-sonmat.webp`)
+8. **쿨 그레이 스플릿 배너** (`#D2D3D0`) — `SIGNATURE COLLECTION` / 초대형 `JOGUN STUDIO` / `VIEW PROJECTS` · 모노크롬 시그니처 비주얼(`assets/signature-collection.webp` · 캡션 `SIGNATURE · 2026`)
 9. **4단 아이콘 인포 스트립** (`#F1F0EC`) — `FREE ACCESS` · `MOBILE READY` · `SALON TESTED` · `PROTECTED CODE`
 10. **블랙 푸터** — `JOGUN STUDIO` 워드마크 · `@soowan_jg` / `협업·배너 문의` · `© 2026 JOGUN STUDIO` · 게임 이름 나열
 
@@ -42,7 +48,7 @@ jogun-studio-gazu/
 ├─ games.js                ★ 데이터: 필터(JOGUN_CATS) · 카드(GAMES) · 스트립(JOGUN_STRIP) · 연락처 · JOGUN_VOICE · JOGUN_EDU · JOGUN_SELECT
 ├─ assets/
 │   ├─ portrait-cutout.webp      히어로 컷아웃 (1320×1658)
-│   ├─ signature-sonmat.webp     배너 모노크롬 비주얼 (780×580)
+│   ├─ signature-collection.webp 배너 모노크롬 비주얼 (780×580)
 │   ├─ strip-games / strip-salon / strip-education.webp  스트립 4:5 썸네일 (240×300)
 │   ├─ select-01.webp ~ select-05.webp  JOGUN SELECT 상품 사진 (480×480 정사각)
 │   ├─ og-jogun-studio.jpg       OG 공유 썸네일 (1200×630 · JPEG q86 · ~49KB)
@@ -58,7 +64,8 @@ jogun-studio-gazu/
 
 ## 고치는 법
 
-- **게임 추가·제거**: `games.js` 의 `GAMES` 배열에 한 항목 추가/삭제 (`id, title, cat, tag, desc, thumb, url, source`). `cat` 은 `games` 또는 `salon`.
+- **게임 추가·제거**: `games.js` 의 `GAMES` 배열에 한 항목 추가/삭제 (`id, title, cat, tag, desc, thumb, url, source`). `cat` 은 `games` 또는 `salon`. 카드 수가 바뀌면 `JOGUN_STRIP` 의 GAMES·SALON 설명 숫자, `src/index.src.html` 의 `#result-count`·`#games-count`·`.proj-sub` 초기값과 `#game-grid` 의 `grid--3`/`grid--4` 클래스를 함께 맞춥니다.
+- **제외한 `바다 손맛` 되살리기**: `games.js` `GAMES` 안의 `sonmat` 주석을 풀고, `JOGUN_STRIP` GAMES desc 와 `src/index.src.html` 의 GAMES 3종 → 4종 · `6 PROJECTS` → `7 PROJECTS` · `grid--3` → `grid--4` 로 되돌린 뒤 `python3 dev/build.py` (파일 `thumbs/sonmat.webp` · `games/sonmat/` 보존).
 - **EDUCATION 문구·과정·CTA**: `games.js` 의 `JOGUN_EDU` (`eyebrow, title, tagline, lead, courses[], prep, cost, ctas[]`).
 - **JOGUN SELECT 아이템·링크·사진**: `games.js` 의 `JOGUN_SELECT` (`items[]` — `id, tag, title, img, url`, 선택 `alt`, `disclaimer`). `img` 는 480×480 정사각 WebP(흰 배경 상품 사진).
 - **스트립 문구·링크**: `JOGUN_STRIP` (`action: 'filter' | 'card' | 'scroll'`). `scroll` 은 `#target` 섹션으로 이동.
@@ -75,6 +82,11 @@ jogun-studio-gazu/
   LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 dev/verify_v3.py https://misterjogun-stack.github.io/jogun-studio/ --prefix live- --shots-dir shots
   ```
   ※ `verify.py` · `verify_updates.py` · `verify_hub.py` 는 v3 이전(BEST OF JOGUN · 헤더 워드마크 · PLAY NOW) 기준의 기록용 스크립트입니다.
+  ※ `verify_v3.py` 는 v3 시점(게임 4종 · select-03.webp) 기준이라 현재는 `verify_remove_sonmat.py`(v4 · 게임 3종 · 바다 손맛 0건)를 사용합니다:
+  ```bash
+  LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 dev/verify_remove_sonmat.py --prefix local-
+  LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 dev/verify_remove_sonmat.py https://misterjogun-stack.github.io/jogun-studio/ --prefix live- --shots-dir shots
+  ```
 
 ## 수정 후 배포
 

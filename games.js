@@ -42,7 +42,7 @@ window.JOGUN_VOICE = {
 window.JOGUN_STRIP = [
   { title: 'EDUCATION',  desc: '아이롱펌 교육 · 4과정',    tone: 'edu',      actionLabel: 'EXPLORE', action: 'scroll', target: 'education',  thumb: './assets/strip-education.jpg', alt: 'JOGUN 아이롱펌 시술 장면' },
   { title: 'SALON APPS', desc: '1인 미용실 도구 3종',      tone: 'salon',    actionLabel: 'EXPLORE', action: 'filter', target: 'salon',      thumb: './assets/strip-salon.webp',    alt: 'Mix lab 염색약 배합 계산기 화면' },
-  { title: 'GAMES',      desc: '웹 & AR 게임 4종',        tone: 'games',    actionLabel: 'EXPLORE', action: 'filter', target: 'games',      thumb: './assets/strip-games.webp',    alt: '2D 펜싱 게임 화면' }
+  { title: 'GAMES',      desc: '웹 & AR 게임 3종',        tone: 'games',    actionLabel: 'EXPLORE', action: 'filter', target: 'games',      thumb: './assets/strip-games.webp',    alt: '2D 펜싱 게임 화면' }
 ];
 
 /* ── EDUCATION · 아이롱펌 교육 4과정 (JO GUN · IRON PERM ARCHIVE) ── */
@@ -82,7 +82,7 @@ window.JOGUN_SELECT = {
 };
 
 window.GAMES = [
-  /* ── GAMES · 웹 & AR 게임 4종 ── */
+  /* ── GAMES · 웹 & AR 게임 3종 ── */
   {
     id: 'ar-strike',
     title: 'AR STRIKE',
@@ -93,6 +93,8 @@ window.GAMES = [
     url: './games/ar-strike.html',                // AR STRIKE 보호 빌드 (도메인 잠금: misterjogun-stack.github.io 허용)
     source: 'local'
   },
+  /* ── 2026-12-23 사용자 요청으로 '바다 손맛' 노출 제외 (다른 게임으로 교체할 예정) ──
+     ─ 복원하려면 아래 주석을 풀면 됩니다 · 썸네일 thumbs/sonmat.webp · 게임 파일 games/sonmat/ 보존
   {
     id: 'sonmat',
     title: '바다 손맛',
@@ -103,6 +105,7 @@ window.GAMES = [
     url: 'https://sonmat-sea-fishing.vercel.app',   // Vercel 프로덕션 빌드 (PWA 포함)
     source: 'external'
   },
+  ── */
   {
     id: 'fencing',
     title: '펜싱',
