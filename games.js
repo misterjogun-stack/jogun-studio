@@ -15,10 +15,12 @@
       · url     : https://…  → 새 창에서 열림 / ./games/… → 이 사이트에 포함된 게임
       · source  : 'local' | 'external'  (external = 새 창에서 열리는 외부 앱)
    3) JOGUN_STRIP — 블랙 3단 카테고리 스트립.
-      action: 'filter' → target 분류로 그리드 필터 / 'card' → target 게임 ID 카드로 이동
-      tone  : 포인트 컬러 — 'games'(일렉트릭 블루) | 'salon'(테라코타) | 'featured'(앰버)
+      action: 'filter' → target 분류로 그리드 필터 / 'card' → target 게임 ID 카드로 이동 / 'scroll' → target 섹션(#id)으로 스크롤
+      tone  : 포인트 컬러 — 'games'(일렉트릭 블루) | 'salon'(테라코타) | 'edu'(딥 앰버/골드)
    4) JOGUN_VOICE — 헤더 ▶ VOICE 버튼이 재생하는 JOGUN 목소리 인사.
       파일이 없어도 페이지는 깨지지 않습니다(버튼이 조용히 '준비 중' 상태가 됨).
+   5) JOGUN_EDU — EDUCATION 섹션(4과정 카드 · 준비물/비용 · CTA 버튼).
+   6) JOGUN_SELECT — JOGUN SELECT 섹션(직접 써보고 추천하는 제휴 아이템 5종 · 고지 문구).
    ═══════════════════════════════════════════════════════════════════════════ */
 window.JOGUN_CATS = [
   { id: 'all',   label: 'ALL' },
@@ -28,9 +30,7 @@ window.JOGUN_CATS = [
 
 window.JOGUN_CONTACT = {
   instagram: 'https://www.instagram.com/soowan_jg/',
-  instaHandle: '@soowan_jg',
-  littly: 'https://litt.ly/jogun',
-  littlyLabel: 'litt.ly/jogun'
+  instaHandle: '@soowan_jg'
 };
 
 window.JOGUN_VOICE = {
@@ -41,8 +41,44 @@ window.JOGUN_VOICE = {
 window.JOGUN_STRIP = [
   { title: 'GAMES',      desc: '웹 & AR 게임 4종',        tone: 'games',    actionLabel: 'EXPLORE', action: 'filter', target: 'games',      thumb: './assets/strip-games.webp',    alt: '2D 펜싱 게임 화면' },
   { title: 'SALON APPS', desc: '1인 미용실 도구 3종',      tone: 'salon',    actionLabel: 'EXPLORE', action: 'filter', target: 'salon',      thumb: './assets/strip-salon.webp',    alt: 'Mix lab 염색약 배합 계산기 화면' },
-  { title: 'FEATURED',   desc: 'AR STRIKE · 바다 손맛',    tone: 'featured', actionLabel: 'PLAY',    action: 'card',   target: 'ar-strike',  thumb: './assets/strip-featured.webp', alt: 'AR STRIKE 게임 화면' }
+  { title: 'EDUCATION',  desc: '아이롱펌 교육 · 4과정',    tone: 'edu',      actionLabel: 'EXPLORE', action: 'scroll', target: 'education',  thumb: './assets/strip-education.webp', alt: 'JOGUN 아이롱펌 시술 장면' }
 ];
+
+/* ── EDUCATION · 아이롱펌 교육 4과정 (JO GUN · IRON PERM ARCHIVE) ── */
+window.JOGUN_EDU = {
+  eyebrow: 'IRON PERM ARCHIVE',
+  title: 'EDUCATION',
+  tagline: '정석을 이해하고, 경험으로 뒤집는다.',
+  lead: '같은 약제, 같은 아이롱, 같은 기술. 결과의 차이는 \'원리를 이해했는가\'에 있습니다.',
+  courses: [
+    { code: 'BASIC',   title: '베이직 교육',             desc: '아이롱기 이론 + 기본 테크닉',              note: 'PDF 자료 제공' },
+    { code: 'MASTER',  title: '마스터클래스 (3회)',        desc: '진단부터 마무리까지,',                     note: '숏트 스타일 커트 1작품 포함' },
+    { code: 'PRIVATE', title: '1:1 개인레슨 (1~2회)',      desc: '1:1 또는 2:1 협의 가능,',                  note: '숏트 스타일 커트 1작품 포함' },
+    { code: 'REVIEW',  title: '재교육 과정 (1회)',         desc: '예전에 배우신 분들을 위한 맞춤 복습',        note: '' }
+  ],
+  prep: '가발 1개 · 아이롱기 · 삼각대 · 꼬리빗 · 핀셋',
+  cost: '문의 시 안내',
+  ctas: [
+    { id: 'edu-apply', label: '클래스 신청하기', href: 'https://ironperm.netlify.app/',                         kind: 'primary' },
+    { id: 'edu-dm',    label: '@soowan_jg 로 문의', href: 'https://www.instagram.com/soowan_jg/',            kind: 'dark' },
+    { id: 'edu-post',  label: '교육 안내 보기',     href: 'https://www.instagram.com/p/DbVBSSnEqqv/',        kind: 'line' }
+  ]
+};
+
+/* ── JOGUN SELECT · 직접 써보고 추천하는 아이템 5종 (제휴 링크) ── */
+window.JOGUN_SELECT = {
+  eyebrow: 'JOGUN SELECT',
+  title: '직접 써보고 추천하는 아이템',
+  countLabel: '5 PICKS',
+  disclaimer: '이 섹션의 일부 링크는 제휴 링크로, 구매 시 소정의 수수료를 받을 수 있습니다.',
+  items: [
+    { id: 'u-clip',  tag: 'HAIR TOOL',     title: '열펌용 U자형 절연 클립 10개입',   url: 'https://s.click.aliexpress.com/e/_c4Wdmrt3' },
+    { id: 's862ml',  tag: 'FISHING',       title: '블루인쇼어 루어 낚싯대 S862ML',   url: 'https://s.click.aliexpress.com/e/_c3ogx2r7' },
+    { id: 'root',    tag: 'HAIR TOOL',     title: '아이롱 뿌리직펌용 아이템',        url: 'https://s.click.aliexpress.com/e/_c3xMHiJR' },
+    { id: 'paper',   tag: 'HAIR TOOL',     title: '다운펌 / 열펌 페이퍼',           url: 'https://s.click.aliexpress.com/e/_c3Ntzskp' },
+    { id: 'mount',   tag: 'PHONE MOUNT',   title: '마그네틱 넥 마운트 (스마트폰 거치)', url: 'https://s.click.aliexpress.com/e/_c2RfWWe5' }
+  ]
+};
 
 window.GAMES = [
   /* ── GAMES · 웹 & AR 게임 4종 ── */
