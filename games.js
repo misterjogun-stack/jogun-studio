@@ -16,6 +16,7 @@
       · source  : 'local' | 'external'  (external = 새 창에서 열리는 외부 앱)
    3) JOGUN_STRIP — 블랙 3단 카테고리 스트립.
       action: 'filter' → target 분류로 그리드 필터 / 'card' → target 게임 ID 카드로 이동
+      tone  : 포인트 컬러 — 'games'(일렉트릭 블루) | 'salon'(테라코타) | 'featured'(앰버)
    4) JOGUN_VOICE — 헤더 ▶ VOICE 버튼이 재생하는 JOGUN 목소리 인사.
       파일이 없어도 페이지는 깨지지 않습니다(버튼이 조용히 '준비 중' 상태가 됨).
    ═══════════════════════════════════════════════════════════════════════════ */
@@ -29,9 +30,7 @@ window.JOGUN_CONTACT = {
   instagram: 'https://www.instagram.com/soowan_jg/',
   instaHandle: '@soowan_jg',
   littly: 'https://litt.ly/jogun',
-  littlyLabel: 'litt.ly/jogun',
-  blog: 'https://blog.naver.com/word008sky',
-  blogName: '수완손으로완성하다'
+  littlyLabel: 'litt.ly/jogun'
 };
 
 window.JOGUN_VOICE = {
@@ -40,9 +39,9 @@ window.JOGUN_VOICE = {
 };
 
 window.JOGUN_STRIP = [
-  { title: 'GAMES',      desc: '웹 & AR 게임 4종',        actionLabel: 'EXPLORE', action: 'filter', target: 'games',      thumb: './assets/strip-games.webp',    alt: '2D 펜싱 게임 화면' },
-  { title: 'SALON APPS', desc: '1인 미용실 도구 3종',      actionLabel: 'EXPLORE', action: 'filter', target: 'salon',      thumb: './assets/strip-salon.webp',    alt: 'Mix lab 염색약 배합 계산기 화면' },
-  { title: 'FEATURED',   desc: 'AR STRIKE · 바다 손맛',    actionLabel: 'PLAY',    action: 'card',   target: 'ar-strike',  thumb: './assets/strip-featured.webp', alt: 'AR STRIKE 게임 화면' }
+  { title: 'GAMES',      desc: '웹 & AR 게임 4종',        tone: 'games',    actionLabel: 'EXPLORE', action: 'filter', target: 'games',      thumb: './assets/strip-games.webp',    alt: '2D 펜싱 게임 화면' },
+  { title: 'SALON APPS', desc: '1인 미용실 도구 3종',      tone: 'salon',    actionLabel: 'EXPLORE', action: 'filter', target: 'salon',      thumb: './assets/strip-salon.webp',    alt: 'Mix lab 염색약 배합 계산기 화면' },
+  { title: 'FEATURED',   desc: 'AR STRIKE · 바다 손맛',    tone: 'featured', actionLabel: 'PLAY',    action: 'card',   target: 'ar-strike',  thumb: './assets/strip-featured.webp', alt: 'AR STRIKE 게임 화면' }
 ];
 
 window.GAMES = [
