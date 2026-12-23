@@ -1,0 +1,7 @@
+# 로컬 작업용 (배포 저장소에는 올리지 않음)
+dev/
+src/
+shots/
+deploy.zip
+deploy.json
+.DS_Store

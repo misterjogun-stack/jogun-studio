@@ -1,63 +1,77 @@
 /* ═══════════════════════════════════════════════════════════════════════════
    JOGUN STUDIO · 데이터 파일 (사람이 고치는 곳)
    ─ 이 파일만 고치면 index.html 을 다시 빌드하지 않아도 목록·탭·링크가 바뀝니다.
+   ─ GAZU 에디토리얼 리뉴얼(v2 · 2026-12-23) 기준 데이터 구조.
 
-   1) JOGUN_CATS — 상단 필터. 새 분류를 붙일 때 여기에 한 줄만 추가하세요.
-      예) { id: 'curation', label: '제품·큐레이션' },  { id: 'beauty', label: '미용·도구' }
-      탭 개수·프로젝트 수 표시는 자동으로 계산됩니다.
-   2) GAMES — 카드 목록.
-      · cat       : JOGUN_CATS 의 id
-      · url       : https://…  → 새 창에서 열림 / ./games/… → 이 사이트에 포함된 게임
-      · thumb     : 카드 이미지(16:10) / wide: (선택) 가로 이미지
-      · desc      : 카드 아래 한 줄 부제 (짧게)
-      · source    : 'local' | 'external'  (external = 새 창에서 열리는 외부 앱)
+   1) JOGUN_CATS — 헤더 필터 탭(ALL / GAMES / SALON APPS).
+      새 분류는 여기에 한 줄만 추가하세요. 예) { id: 'education', label: 'EDUCATION' }
+   2) GAMES — 카드 목록. (새 게임을 올리려면 여기에 한 항목만 추가)
+      · id      : 고유 ID (영문 소문자·하이픈)
+      · title   : 카드 제목
+      · cat     : JOGUN_CATS 의 id  ('games' | 'salon')
+      · tag     : 카드 위 작은 영문 라벨 (예: 'AR SHOOTER')
+      · desc    : 카드 아래 한 줄 부제 (짧게)
+      · thumb   : 카드 이미지 (4:3 프레임에 꽉 채워 잘림 · 960×600 권장)
+      · url     : https://…  → 새 창에서 열림 / ./games/… → 이 사이트에 포함된 게임
+      · source  : 'local' | 'external'  (external = 새 창에서 열리는 외부 앱)
+   3) JOGUN_STRIP — 블랙 3단 카테고리 스트립.
+      action: 'filter' → target 분류로 그리드 필터 / 'card' → target 게임 ID 카드로 이동
+   4) JOGUN_VOICE — 헤더 ▶ VOICE 버튼이 재생하는 JOGUN 목소리 인사.
+      파일이 없어도 페이지는 깨지지 않습니다(버튼이 조용히 '준비 중' 상태가 됨).
    ═══════════════════════════════════════════════════════════════════════════ */
 window.JOGUN_CATS = [
-  { id: 'all',   label: '전체' },
-  { id: 'ar',    label: 'AR' },
-  { id: 'mini',  label: '미니게임' },
-  { id: 'sim',   label: '시뮬레이션' },
-  { id: 'salon', label: '살롱 앱' }
+  { id: 'all',   label: 'ALL' },
+  { id: 'games', label: 'GAMES' },
+  { id: 'salon', label: 'SALON APPS' }
 ];
 
 window.JOGUN_CONTACT = {
   instagram: 'https://www.instagram.com/soowan_jg/',
   instaHandle: '@soowan_jg',
-  dm: 'https://ig.me/m/soowan_jg',
-  // 공개 문의 메일 (주소가 소스에 통째로 보이지 않게 조각으로 둡니다)
-  emailUser: 'misterjogun',
-  emailDomain: 'gmail.com'
+  littly: 'https://litt.ly/jogun',
+  littlyLabel: 'litt.ly/jogun',
+  blog: 'https://blog.naver.com/word008sky',
+  blogName: '수완손으로완성하다'
 };
 
+window.JOGUN_VOICE = {
+  src: './assets/jogun-voice-intro.mp3',
+  text: '조군 스튜디오에 오신 걸 환영합니다. 재미있게 놀다 가세요.'
+};
+
+window.JOGUN_STRIP = [
+  { title: 'GAMES',      desc: '웹 & AR 게임 4종',        actionLabel: 'EXPLORE', action: 'filter', target: 'games',      thumb: './assets/strip-games.webp',    alt: '2D 펜싱 게임 화면' },
+  { title: 'SALON APPS', desc: '1인 미용실 도구 3종',      actionLabel: 'EXPLORE', action: 'filter', target: 'salon',      thumb: './assets/strip-salon.webp',    alt: 'Mix lab 염색약 배합 계산기 화면' },
+  { title: 'FEATURED',   desc: 'AR STRIKE · 바다 손맛',    actionLabel: 'PLAY',    action: 'card',   target: 'ar-strike',  thumb: './assets/strip-featured.webp', alt: 'AR STRIKE 게임 화면' }
+];
+
 window.GAMES = [
-  /* ── AR 게임 (1) ── */
+  /* ── GAMES · 웹 & AR 게임 4종 ── */
   {
     id: 'ar-strike',
     title: 'AR STRIKE',
-    cat: 'ar',
+    cat: 'games',
+    tag: 'AR SHOOTER',
     desc: '카메라로 내 방을 겨냥하는 AR 슈터',
     thumb: './thumbs/ar-strike.webp',
-    wide: './thumbs/ar-strike-wide.webp',
     url: './games/ar-strike.html',                // AR STRIKE 보호 빌드 (도메인 잠금: misterjogun-stack.github.io 허용)
     source: 'local'
   },
-
-  /* ── 시뮬레이션 (1) ── */
   {
     id: 'sonmat',
     title: '바다 손맛',
-    cat: 'sim',
+    cat: 'games',
+    tag: 'FISHING SIM',
     desc: '한국 선상낚시 시뮬레이터',
     thumb: './thumbs/sonmat.webp',
     url: 'https://sonmat-sea-fishing.vercel.app',   // Vercel 프로덕션 빌드 (PWA 포함)
     source: 'external'
   },
-
-  /* ── 미니게임 (2) ── */
   {
     id: 'fencing',
     title: '펜싱',
-    cat: 'mini',
+    cat: 'games',
+    tag: '2D DUEL',
     desc: '타이밍 심리전의 2D 펜싱',
     thumb: './thumbs/fencing.webp',
     url: './games/fencing.html',
@@ -66,18 +80,20 @@ window.GAMES = [
   {
     id: 'sheep-fence',
     title: '양몰이 울타리',
-    cat: 'mini',
+    cat: 'games',
+    tag: '3D ARCADE',
     desc: '양들을 집으로 몰아넣는 3D 목장 게임',
     thumb: './thumbs/sheep-fence.webp',
     url: './games/sheep-fence/',      // 목장 게임 번들 (index.html + game.js + 사운드)
     source: 'local'
   },
 
-  /* ── 살롱 앱 (3) · 새 창에서 열림 ── */
+  /* ── SALON APPS · 1인 미용실 도구 3종 · 새 창에서 열림 ── */
   {
     id: 'mixlab',
     title: 'Mix lab',
     cat: 'salon',
+    tag: 'DYE CALCULATOR',
     desc: '염색약 배합을 계산하는 레시피 도구',
     thumb: './thumbs/mixlab.webp',
     url: 'https://dye-calc.vercel.app/',
@@ -87,6 +103,7 @@ window.GAMES = [
     id: 'zerobalance',
     title: 'ZeroBalance',
     cat: 'salon',
+    tag: 'SALON FINANCE',
     desc: '1인 미용실 매출·급여·세금 마감',
     thumb: './thumbs/zerobalance.webp',
     url: 'https://zerobalance-salon.vercel.app/app/',
@@ -96,6 +113,7 @@ window.GAMES = [
     id: 'zerocount',
     title: 'ZEROCOUNT',
     cat: 'salon',
+    tag: 'STOCK COUNT',
     desc: '바코드로 세는 약장 재고조사·발주',
     thumb: './thumbs/zerocount.webp',
     url: 'https://zerocount.vercel.app/app/',
