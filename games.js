@@ -1,34 +1,26 @@
 /* ═══════════════════════════════════════════════════════════════════════════
    JOGUN STUDIO · 데이터 파일 (사람이 고치는 곳)
-   ─ 이 파일만 고치면 index.html 을 다시 빌드하지 않아도 목록·탭·링크가 바뀝니다.
-   ─ GAZU 에디토리얼 리뉴얼(v2 · 2026-12-23) 기준 데이터 구조.
+   ─ 이 파일만 고치면 index.html 을 다시 빌드하지 않아도 목록·문구·링크가 바뀝니다.
+   ─ FULLSCREEN CINEMA(v7 · 2026-12-24) 기준 데이터 구조.
 
-   1) JOGUN_CATS — 헤더 필터 탭(ALL / GAMES / SALON APPS).
-      새 분류는 여기에 한 줄만 추가하세요. 예) { id: 'education', label: 'EDUCATION' }
-   2) GAMES — 카드 목록. (새 게임을 올리려면 여기에 한 항목만 추가)
+   1) JOGUN_CONTACT — 인스타그램 핸들·주소.
+   2) JOGUN_VOICE — 헤더 ▶ VOICE 버튼이 재생하는 JOGUN 목소리 인사.
+      파일이 없어도 페이지는 깨지지 않습니다(버튼이 조용히 '준비 중' 상태가 됨).
+   3) JOGUN_EDU — 01 EDUCATION 섹션(4과정 2×2 카드 · 준비물/비용 · CTA 3개).
+   4) GAMES — 카드 목록. (새 게임을 올리려면 여기에 한 항목만 추가)
       · id      : 고유 ID (영문 소문자·하이픈)
       · title   : 카드 제목
-      · cat     : JOGUN_CATS 의 id  ('games' | 'salon')
+      · cat     : 'games' | 'salon'   (salon = 02 SALON APPS 3열 / games = 03 GAMES)
       · tag     : 카드 위 작은 영문 라벨 (예: 'AR SHOOTER')
       · desc    : 카드 아래 한 줄 부제 (짧게)
-      · thumb   : 카드 이미지 (4:3 프레임에 꽉 채워 잘림 · 960×600 권장)
+      · thumb   : 카드 이미지 (16:10 권장 · 960×600)
       · url     : https://…  → 새 창에서 열림 / ./games/… → 이 사이트에 포함된 게임
       · source  : 'local' | 'external'  (external = 새 창에서 열리는 외부 앱)
-   3) JOGUN_STRIP — 블랙 3단 카테고리 스트립.
-      action: 'filter' → target 분류로 그리드 필터 / 'card' → target 게임 ID 카드로 이동 / 'scroll' → target 섹션(#id)으로 스크롤
-      tone  : 포인트 컬러 — 'games'(일렉트릭 블루) | 'salon'(테라코타) | 'edu'(딥 앰버/골드)
-   4) JOGUN_VOICE — 헤더 ▶ VOICE 버튼이 재생하는 JOGUN 목소리 인사.
-      파일이 없어도 페이지는 깨지지 않습니다(버튼이 조용히 '준비 중' 상태가 됨).
-   5) JOGUN_EDU — EDUCATION 섹션(4과정 카드 · 준비물/비용 · CTA 버튼).
-   6) JOGUN_SELECT — JOGUN SELECT 섹션(직접 써보고 추천하는 제휴 아이템 5종 · 고지 문구).
-      · img     : 카드 상품 사진 (정사각 480×480 WebP · ./assets/select-01~05.webp)
+      · GAMES 의 첫 번째 항목이 03 GAMES 의 메인 와이드 스틸(ABYSS)이 되고,
+        나머지 games 항목이 아래 3열 스틸로 이어집니다.
+   5) JOGUN_SELECT — 04 JOGUN SELECT 섹션(직접 써보고 추천하는 제휴 아이템 5종 · 고지 문구).
+      · img     : 카드 상품 사진 (정사각 480×480 · ./assets/select-01~05)
    ═══════════════════════════════════════════════════════════════════════════ */
-window.JOGUN_CATS = [
-  { id: 'all',   label: 'ALL' },
-  { id: 'games', label: 'GAMES' },
-  { id: 'salon', label: 'SALON APPS' }
-];
-
 window.JOGUN_CONTACT = {
   instagram: 'https://www.instagram.com/soowan_jg/',
   instaHandle: '@soowan_jg'
@@ -39,23 +31,17 @@ window.JOGUN_VOICE = {
   text: '조군 스튜디오에 오신 걸 환영합니다. 재미있게 놀다 가세요.'
 };
 
-window.JOGUN_STRIP = [
-  { title: 'EDUCATION',  desc: '아이롱펌 교육 · 4과정',    tone: 'edu',      actionLabel: 'EXPLORE', action: 'scroll', target: 'education',  thumb: './assets/strip-education.jpg', alt: 'JOGUN 아이롱펌 시술 장면' },
-  { title: 'SALON APPS', desc: '1인 미용실 도구 3종',      tone: 'salon',    actionLabel: 'EXPLORE', action: 'filter', target: 'salon',      thumb: './assets/strip-salon.webp',    alt: 'Mix lab 염색약 배합 계산기 화면' },
-  { title: 'GAMES',      desc: '웹 & AR 게임 4종',        tone: 'games',    actionLabel: 'EXPLORE', action: 'filter', target: 'games',      thumb: './assets/strip-games.webp',    alt: '2D 펜싱 게임 화면' }
-];
-
-/* ── EDUCATION · 아이롱펌 교육 4과정 (JO GUN · IRON PERM ARCHIVE) ── */
+/* ── 01 EDUCATION · 아이롱펌 교육 4과정 (JOGUN · IRON PERM ARCHIVE) ── */
 window.JOGUN_EDU = {
   eyebrow: 'IRON PERM ARCHIVE',
   title: 'EDUCATION',
   tagline: '정석을 이해하고, 경험으로 뒤집는다.',
-  lead: '같은 약제, 같은 아이롱, 같은 기술. 결과의 차이는 \'원리를 이해했는가\'에 있습니다.',
+  lead: '같은 약제, 같은 아이롱, 같은 기술. 결과의 차이는 \'원리를 이해했는가\'에 있습니다. 아이롱펌 강사 JOGUN의 4과정 아카이브.',
   courses: [
     { code: 'BASIC',   title: '베이직 교육',             desc: '아이롱기 이론 + 기본 테크닉',              note: 'PDF 자료 제공' },
-    { code: 'MASTER',  title: '마스터클래스 (3회)',        desc: '진단부터 마무리까지,',                     note: '숏트 스타일 커트 1작품 포함' },
-    { code: 'PRIVATE', title: '1:1 개인레슨 (1~2회)',      desc: '1:1 또는 2:1 협의 가능,',                  note: '숏트 스타일 커트 1작품 포함' },
-    { code: 'REVIEW',  title: '재교육 과정 (1회)',         desc: '예전에 배우신 분들을 위한 맞춤 복습',        note: '' }
+    { code: 'MASTER',  title: '마스터클래스 (3회)',        desc: '진단부터 마무리까지',                     note: '숏트 스타일 커트 1작품 포함' },
+    { code: 'PRIVATE', title: '1:1 개인레슨 (1~2회)',      desc: '1:1 또는 2:1 협의 가능',                  note: '숏트 스타일 커트 1작품 포함' },
+    { code: 'REVIEW',  title: '재교육 과정 (1회)',         desc: '예전에 배우신 분들을 위한 맞춤 복습',        note: '맞춤 복습' }
   ],
   prep: '가발 1개 · 아이롱기 · 삼각대 · 꼬리빗 · 핀셋',
   cost: '문의 시 안내',
@@ -66,7 +52,7 @@ window.JOGUN_EDU = {
   ]
 };
 
-/* ── JOGUN SELECT · 직접 써보고 추천하는 아이템 5종 (제휴 링크) ── */
+/* ── 04 JOGUN SELECT · 직접 써보고 추천하는 아이템 5종 (제휴 링크) ── */
 window.JOGUN_SELECT = {
   eyebrow: 'JOGUN SELECT',
   title: '직접 써보고 추천하는 아이템',
@@ -82,7 +68,7 @@ window.JOGUN_SELECT = {
 };
 
 window.GAMES = [
-  /* ── GAMES · 웹 & AR 게임 4종 ── */
+  /* ── 03 GAMES · 웹 & AR 게임 4종 (첫 번째가 메인 와이드 스틸) ── */
   {
     id: 'abyss',
     title: 'ABYSS',
@@ -103,19 +89,6 @@ window.GAMES = [
     url: './games/ar-strike.html',                // AR STRIKE 보호 빌드 (도메인 잠금: misterjogun-stack.github.io 허용)
     source: 'local'
   },
-  /* ── 2026-12-23 사용자 요청으로 '바다 손맛' 노출 제외 (ABYSS 로 교체) ──
-     ─ 복원하려면 아래 주석을 풀면 됩니다 · 썸네일 thumbs/sonmat.webp · 게임 파일 games/sonmat/ 보존
-  {
-    id: 'sonmat',
-    title: '바다 손맛',
-    cat: 'games',
-    tag: 'FISHING SIM',
-    desc: '한국 선상낚시 시뮬레이터',
-    thumb: './thumbs/sonmat.webp',
-    url: 'https://sonmat-sea-fishing.vercel.app',   // Vercel 프로덕션 빌드 (PWA 포함)
-    source: 'external'
-  },
-  ── */
   {
     id: 'fencing',
     title: '펜싱',
@@ -137,7 +110,7 @@ window.GAMES = [
     source: 'local'
   },
 
-  /* ── SALON APPS · 1인 미용실 도구 3종 · 새 창에서 열림 ── */
+  /* ── 02 SALON APPS · 1인 미용실 도구 3종 · 새 창에서 열림 ── */
   {
     id: 'mixlab',
     title: 'Mix lab',

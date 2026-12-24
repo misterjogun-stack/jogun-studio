@@ -1,89 +1,63 @@
-# JOGUN STUDIO — GAZU Editorial Renewal (2026-12-23 라이브 반영)
+# JOGUN STUDIO — FULLSCREEN CINEMA (2026-12-24 라이브 반영)
 
-`https://misterjogun-stack.github.io/jogun-studio/` 의 전면 리디자인(GAZU 패션 에디토리얼 레퍼런스)입니다.
-2026-12-23 사용자 승인 후 라이브 `main`에 반영했습니다.
+`https://misterjogun-stack.github.io/jogun-studio/` 의 전면 리디자인(v7)입니다.
+2026-12-24 사용자가 시안 6종 중 **🎬 4번 · 풀스크린 시네마 (PlayStation·A24식 · 화면 꽉 채우는 ABYSS 바다)** 를 최종 확정해 라이브 `main`에 반영했습니다.
 
-### 2026-12-24 v6 — `ABYSS` 신규 로고 아트(풀컬러) + GAMES 홈 화면 추가 안내 바
-- **ABYSS 카드 썸네일 `thumbs/abyss-v2.webp` (960×600)** — 사용자가 새로 준 정사각 로고 아트(1254×1254, 메탈릭 `ABYSS — DEEP SEA JIGGING` + 낚싯바늘 + 보트 + 참치)를 16:10 가로 키아트로 확장(원본 중앙 800×800 은 원본 픽셀 그대로, 좌우는 AI 아웃페인팅 후 페더 블렌드) → 리사이즈. 4:3 카드 중앙 크롭에서도 `A` 왼쪽 끝·낚싯바늘·`DEEP SEA JIGGING`·보트가 잘리지 않음. 캐시 방지로 새 파일명(`games.js` `thumb`) 사용, 기존 `thumbs/abyss.webp` 는 보존.
-- **SIGNATURE COLLECTION 배너 `assets/signature-abyss.webp` (780×580)** — 같은 키아트를 **풀컬러**로 크롭(`src/index.src.html` img src 교체). `.banner-visual img` 의 `filter:grayscale(1)` 제거(`filter:none`) · 데스크톱 좌측 페이드 마스크 22%→15% · 모바일 `.banner-visual` 높이 `clamp(210px,54vw,320px)`→`clamp(240px,72vw,340px)` + 상단 페이드 26%→6% 로 로고가 잘리지 않게 조정. 캡션 `ABYSS · 2026 ↗`·링크 유지. 기존 `assets/signature-collection.webp` 는 보존.
-- **GAMES 상단 홈 화면 추가 안내 바 (`.proj-tip`)** — GAMES 블록 제목 바로 아래·카드 위에 블루 소프트 칩 바: `📱 모든 게임은 브라우저 '공유 → 홈 화면에 추가' 후 전체화면으로 즐겨 주세요`. 모바일은 11.5px·패딩 축소.
-- `dev/verify_abyss.py` 를 새 파일명·풀컬러 필터·안내 바 검사에 맞춰 갱신 (PASS 151 / FAIL 0).
-
-### 2026-12-23 v5 — `ABYSS` 추가(메인 1번) + SIGNATURE COLLECTION 배너 교체
-- **`ABYSS` 카드 추가 — GAMES 첫 번째(메인)** · `https://abyss-jigging.vercel.app/` (3D 선상 지깅, 새 창) · 태그 `3D JIGGING` · 설명 `수심·메탈지그·저킹 손맛의 3D 선상 지깅` · 썸네일 `thumbs/abyss.webp`(960×600 WebP · `downloads/abyss-ref/share.jpg` 1200×630 에서 크롭). 게임 순서 `ABYSS` → `AR STRIKE` → `펜싱` → `양몰이 울타리`.
-- **문구·카운트** — 블랙 3단 스트립 GAMES `웹 & AR 게임 4종` · GAMES 블록 `웹 & AR 게임 4종` / `4 PROJECTS` · 전체 `7 PROJECTS` · 필터 `ALL 7 / SALON APPS 3 / GAMES 4` · 푸터 게임 이름 `ABYSS · AR STRIKE · …` · `<meta name="description">` 에 `ABYSS` 추가.
-- **GAMES 그리드 4열** — `#game-grid` 를 `grid--3` → `grid--4` (`repeat(4,1fr)` · PC 4장 한 줄 · ≤1080 2열 · ≤860 모바일 2열).
-- **시그니처 배너** — 이미지 `assets/signature-collection.webp`(780×580 모노크롬 · `share.jpg` 크롭 → 그레이스케일 + contrast 1.06 + brightness 1.02) 교체, 캡션 `ABYSS · 2026 ↗` · 배너 이미지와 캡션 모두 `https://abyss-jigging.vercel.app/` 새 창 링크(캡션은 라이트 칩 배경 · `.banner-in` 은 `pointer-events:none`, `.banner-copy` 만 `auto` 라 이미지 클릭이 링크에 닿음).
-
-### 2026-12-23 v4 — `바다 손맛` 홈페이지 노출 제외 (다른 게임 교체 준비)
-- **`바다 손맛` 카드 제외** — `games.js` `window.GAMES` 에서 `sonmat` 항목을 주석 처리해 보존(복원 시 주석만 풀면 됨 · `thumbs/sonmat.webp` · `games/sonmat/` 파일은 그대로 유지). 게임 3종 `AR STRIKE` · `펜싱` · `양몰이 울타리`.
-- **문구·카운트** — 블랙 3단 스트립 GAMES `웹 & AR 게임 3종` · GAMES 블록 `웹 & AR 게임 3종` / `3 PROJECTS` · 전체 `6 PROJECTS` · 필터 `ALL 6 / SALON APPS 3 / GAMES 3` · `<meta name="description">` 에서 `바다 손맛` 문구 삭제.
-- **GAMES 그리드 3열** — `#game-grid` 를 `grid--4` → `grid--3` (`repeat(3,1fr)`, ≤860 모바일 2열) 로 바꿔 3장이 자연스럽게 정렬됩니다.
-- **시그니처 배너** — 이미지는 유지하고 파일명을 `assets/signature-sonmat.webp` → `assets/signature-collection.webp` 로 바꿔 페이지 소스에서 `sonmat` 문자열도 제거, `alt` / `figcaption` 에서 게임 이름을 빼 `SIGNATURE · 2026` 으로 정리.
-
-### 2026-12-23 v3 반영 (사용자 요청 — 상품 사진 + 헤더·히어로·순서 개편)
-- **JOGUN SELECT 상품 사진 5장** — 알리 제휴 링크 5종의 실제 상품 이미지를 `assets/select-01.webp` ~ `select-05.webp`(480×480 WebP)로 넣고, 각 카드를 `상단 정사각 썸네일 + 번호·카테고리·제목·VIEW ↗`(PC 5열 · ≤1080 3열) / `좌측 84~92px 정사각 썸네일 + 우측 정보`(≤860 1열 가로형)로 구성. `games.js` `JOGUN_SELECT.items[].img`.
-- **헤더 중앙 `JOGUN` 워드마크 제거** — sticky 헤더는 `ALL | EDUCATION | SALON APPS | GAMES | SELECT` 탭과 우측 `▶ VOICE / SEARCH / INFO`만. 모바일은 도구 줄 + 탭 한 줄.
-- **히어로 레이아웃 변경** — 인물 컷아웃(`assets/portrait-cutout.webp`)을 위에, 대형 `JOGUN` 타이포를 **겹침 없이 바로 아래**에 배치(플렉스 세로 흐름). 버튼 줄은 아래: `VIEW EDUCATION`(딥 앰버 → `#education`) · `EXPLORE ALL`(→ PROJECTS).
-- **섹션 순서 재배치**: ① `EDUCATION` → ② `SALON APPS`(3종) → ③ `GAMES`(현재 3종 · v3 당시 4종) → ④ `JOGUN SELECT` → `SIGNATURE COLLECTION` 배너 → 인포 스트립 → 푸터. 블랙 3단 스트립도 `EDUCATION → SALON APPS → GAMES`. `PROJECTS`(`#best`)가 SALON APPS(3열) · GAMES(3열) 두 블록으로 나뉘고, 상단 필터 탭은 `ALL 6 / SALON APPS 3 / GAMES 3` + 실시간 검색을 필터링합니다.
-
-### 2026-12-23 1차 반영 (v3에서 히어로·버튼·순서 일부 변경)
-- **카드 7장 기본 컬러** — `BEST OF JOGUN` 썸네일의 모노크롬 필터 제거(호버 시 은은한 확대만 유지). 히어로·블랙 3단 스트립·쿨 그레이 배너는 흑백 무드 그대로.
-- **모바일 히어로 컷아웃 하단 flush** — ≤860px 에서 컷아웃(`IMG_5994`) 하단이 검은 3단 스트립 상단에 빈 틈 없이 맞닿음. 히어로 바(CTA)는 사진 위 오버레이(파란 `PLAY NOW` 버튼 + 흰 `EXPLORE ALL` 칩), `STUDIO / COLLECTION / 2026` 메타는 우상단으로 이동.
-- **매장·블로그 흔적 제거** — 네이버 블로그 링크·매장명·지역명 문구를 모두 삭제. 리틀리 링크·텍스트도 전부 제거(상단 공지 바는 `GITHUB`만, 푸터는 `@soowan_jg` · `협업·배너 문의` · `© 2026 JOGUN STUDIO`).
-- **타이포 위계 + 포인트 컬러 4축** — 게임 = 일렉트릭 블루 `#2563EB`(태그 필 `#EFF6FF`·배지·탭 언더라인·스트립 라인), 살롱 앱 = 테라코타 `#C2410C`(태그 필 `#FFF7ED`), 아이롱펌 교육 = 딥 앰버 `#B45309`(라이트 `#F59E0B`), JOGUN SELECT = 포레스트 그린 `#15803D`, 방문자 LIVE 도트 = 그린 `#16A34A`, `▶ VOICE` 재생 중 = 블루 파형.
-  카드 제목 18px/800/`-0.02em` `#0B0B0B`, 설명 13.5px/400/`#4B5563`/자간 `0`, 스트립 타이틀 16~18px/800/`#FFFFFF`, 스트립 설명 `#C8C8C4`/자간 `0`, 섹션 카운트는 블루 필.
-- **EDUCATION 섹션 + 상단 `EDUCATION` 탭 + 블랙 3단 스트립 3번째 `EDUCATION`** — `IRON PERM ARCHIVE` / 4과정(BASIC·MASTER·PRIVATE·REVIEW) 2×2 카드(모바일 1열) · 검은 준비물/비용 안내 바 · CTA 3개(`클래스 신청하기` → `https://ironperm.netlify.app/` · `@soowan_jg 로 문의` · `교육 안내 보기` → 인스타 게시물). 데이터는 `games.js` 의 `JOGUN_EDU`.
-- **JOGUN SELECT 섹션 + 상단 `SELECT` 탭** — 직접 써보고 추천하는 아이템 5종(제휴 링크 · 새 탭 · `rel="noopener noreferrer sponsored"` · `select_content` 이벤트) + 하단 제휴 안내 문구. 데이터는 `games.js` 의 `JOGUN_SELECT`.
-- **OG 공유 미리보기** — `assets/og-jogun-studio.jpg` (1200×630, `dev/make_og.py` 로 히어로 캡처). `<head>` 에 `og:title/description/url/image` · `twitter:card=summary_large_image` · `twitter:image` 절대 경로 세팅.
-- **푸터 `협업·배너 문의`** — `@soowan_jg` 인스타 DM으로 연결(공개 이메일·mailto 없음 · `select_content` 이벤트 기록).
-- **공개 카드 클릭 수 배지 없음** — 카드별 공개 카운터(Tallywire `item-*`)는 쓰지 않습니다. 클릭 집계는 GA `select_content`(비공개)와 상단 공지 바의 총 방문자 수(`jogun-studio-misterjogun/home`)만 유지.
+### 2026-12-24 v7 — FULLSCREEN CINEMA
+- **무드** — 딥 네이비 블랙(`#0B0F17` / `#0D131D`) · 아이보리 잉크(`#F5F3EE`) · 1px 헤어라인 · `Noto Serif KR` 세리프 디스플레이(한글 서브셋 `jogun-serif-ko.woff2` 14KB) · `Pretendard` 라틴 디스플레이(400/500/700/900). 흑백 필터 없이 ABYSS 풀컬러 키아트가 화면을 꽉 채웁니다.
+- **상단 내비 (fixed 유리)** — `JOGUN STUDIO` 워드마크 · `EDUCATION · SALON APPS · GAMES · SELECT` 앵커 · `▶ VOICE`(`assets/jogun-voice-intro.mp3` 실제 재생/정지). 좁은 화면(≤820)에선 워드마크 + `▶ VOICE`만.
+- **히어로 (풀블리드 ABYSS)** — `thumbs/abyss-v2.webp`(960×600 풀컬러, `filter:none`) 풀블리드 + 시네마 프레임/그레인/그라디언트 → 왼쪽 아래에 **JOGUN 흑백 프로필**(`assets/portrait-cutout.webp`, 원형) · `아이롱펌 강사 · 살롱 원장 · 메이커` · 브랜드 한 줄 소개 → `NOW PLAYING — BROWSER · FREE` · `ABYSS — 3D DEEP SEA JIGGING` · `플레이하기 ↗`(→ `https://abyss-jigging.vercel.app/`) · 세로 `SCROLL` 큐.
+- **크레딧 스트립** — `JOGUN STUDIO — ARCHIVE 2026` · `아이롱펌 강사 · 살롱 원장 · 메이커` · `EDUCATION · SALON APPS · GAMES · SELECT`.
+- **01 EDUCATION** — `EDUCATION — IRON PERM ARCHIVE` 키커 + 세리프 `정석을 이해하고, 경험으로 뒤집는다.` + 리드 + 시각(흑백 `assets/strip-education.jpg` + `portrait-cutout.webp`, 고스트 `01`) → **4과정 2×2**(`BASIC 베이직 교육` · `MASTER 마스터클래스 (3회)` · `PRIVATE 1:1 개인레슨 (1~2회)` · `REVIEW 재교육 과정 (1회)`) → `PREP` 준비물 / `FEE` 비용 바 → CTA 3개(`클래스 신청하기` → `https://ironperm.netlify.app/` · `@soowan_jg 로 문의` → 인스타 `@soowan_jg` · `교육 안내 보기` → `https://www.instagram.com/p/DbVBSSnEqqv/`).
+- **02 SALON APPS** — `1인 미용실의 세 가지 도구.` · 3열 필름 스틸 `Mix lab`(A·01) · `ZeroBalance`(A·02) · `ZEROCOUNT`(A·03).
+- **03 GAMES** — `깊은 바다, 카메라, 타이밍, 그리고 목장 위에서.` · 상단 안내 바 `📱 모든 게임은 브라우저 '공유 → 홈 화면에 추가' 후 전체화면으로 즐겨 주세요` · **`ABYSS` 메인 와이드 스틸(G·01, 풀컬러 `thumbs/abyss-v2.webp`, 새 창 `https://abyss-jigging.vercel.app/`)** + 아래 3열 스틸 `AR STRIKE`(G·02, `./games/ar-strike.html` · 보호 빌드) · `펜싱`(G·03, `./games/fencing.html`) · `양몰이 울타리`(G·04, `./games/sheep-fence/`).
+- **04 JOGUN SELECT** — `직접 써보고 추천하는 아이템` · 5 PICKS 5열(≤1080 3열 · ≤760 2열) · 알리 제휴 링크 5종 그대로(`rel="noopener noreferrer sponsored"`, 새 창, `data-track` `select_content`), **03번 `뿌리직펌 · 옆머리 프레스 집게` = `https://s.click.aliexpress.com/e/_c3T0sWD4` · `assets/select-03.jpg`** · 하단 제휴 고지 문구.
+- **푸터** — `JOGUN STUDIO` · 무료 문구 · `@soowan_jg` / `협업·배너 문의`(인스타 DM 링크 · `select_content` `collab`, 공개 이메일 0건) · `© 2026 JOGUN STUDIO` · 게임 이름 나열 · **조용한 방문자 수 1줄**(`누적 N명 방문` · Tallywire `jogun-studio-misterjogun/home` · 푸터 하단 우측 9px 저채도 — 공개 숨김은 아직 확정 전이라 보존, 세션당 1회만 `hit`, 로컬은 `get`만).
+- **추적·보호** — `Google Analytics` `GTM-P8JQVBX9` 유지, `[data-track]` 클릭 시 `select_content` 이벤트(히어로 `hero-abyss` · 살롱 앱 · 게임 `abyss`/`ar-strike`/… · 교육 CTA 3개 · SELECT `select-*` · 푸터 `footer-collab`). 앱 스크립트 난독화(`dev/build.py`)와 `games/ar-strike.html` 도메인 잠금(`misterjogun-stack.github.io`)은 그대로.
+- **OG 공유 썸네일** — `assets/og-jogun-studio.jpg`(1200×630)를 새 시네마 히어로 기준으로 다시 캡처(`dev/make_og.py`). `og:`/`twitter:` 메타 태그 유지.
+- **정리** — 예전 SIGNATURE COLLECTION 배너·4단 인포 스트립·필터/검색 탭·블랙 3단 스트립은 시네마 레이아웃에서 빠졌습니다. `assets/signature-abyss.webp`(780×580 풀컬러)는 보존. 노출 제외했던 옛 낚시 게임 번들은 저장소에서 삭제(금지어 0건 유지).
+- **검증** — `dev/verify_cinema.py` 로컬 PASS 189 / FAIL 0, 라이브 검증·캡처는 아래 참조.
 
 ## 구성 (위 → 아래)
 
-1. **공지 바** (`#0B0B0B`) — `FREE TO PLAY · WEB & AR GAMES + SALON TOOLS` / `• 누적 N명 방문`(Tallywire) · `GITHUB`
-2. **메인 헤더** (sticky, `#ECEBE7`) — `ALL` / `EDUCATION` / `SALON APPS` / `GAMES` / `SELECT` · 오른쪽 `▶ VOICE` / `SEARCH` / `INFO` (중앙 워드마크 없음)
-3. **히어로** — 위에 `IMG_5994` 흑백 포트레이트 컷아웃(`assets/portrait-cutout.webp`) · 그 바로 아래 대형 `JOGUN` 타이포(겹침 없음) · `PLAY & TOOLS / THAT MOVE / WITH YOU.` · 아래 버튼 줄 `VIEW EDUCATION`(딥 앰버 → `#education`) / `EXPLORE ALL`(→ PROJECTS) · `STUDIO / COLLECTION / 2026`
-4. **블랙 3단 카테고리 스트립** — `EDUCATION`(딥 앰버, `→ #education` 스크롤) · `SALON APPS`(테라코타, `#salon` 필터) · `GAMES`(블루, `#games` 필터)
-5. **EDUCATION** (`#F2F0EA`) — `IRON PERM ARCHIVE` / `EDUCATION` / `정석을 이해하고, 경험으로 뒤집는다.` · 핵심 문구 · 4과정 2×2(모바일 1열) · 검은 준비물·비용 바 · CTA 3개(앰버 `클래스 신청하기` 메인)
-6. **PROJECTS** (`#F8F7F4`, `#best`) — `PROJECTS` + 프로젝트 수(`#result-count`, 7) + 실시간 검색 · **`SALON APPS` 블록**(`#salon`, 3열 3장: Mix lab·ZeroBalance·ZEROCOUNT) → **`GAMES` 블록**(`#games`, 4열 4장: ABYSS·AR STRIKE·펜싱·양몰이 울타리). 기본 컬러 썸네일 · 카테고리 컬러 태그 필/배지 · 필터(ALL 7 / SALON APPS 3 / GAMES 4) · 빈 결과 상태
-7. **JOGUN SELECT** (`#ECEBE7`, `#select`) — `JOGUN SELECT` / `직접 써보고 추천하는 아이템` / `5 PICKS` · 상품 사진 카드 5종(PC 5열 · ≤1080 3열 · ≤860 1열 가로형) · 제휴 안내 문구
-8. **쿨 그레이 스플릿 배너** (`#D2D3D0`) — `SIGNATURE COLLECTION` / 초대형 `JOGUN STUDIO` / `VIEW PROJECTS` · 모노크롬 시그니처 비주얼(`assets/signature-collection.webp` · ABYSS 장면 · 캡션 `ABYSS · 2026 ↗` → `https://abyss-jigging.vercel.app/` 새 창)
-9. **4단 아이콘 인포 스트립** (`#F1F0EC`) — `FREE ACCESS` · `MOBILE READY` · `SALON TESTED` · `PROTECTED CODE`
-10. **블랙 푸터** — `JOGUN STUDIO` 워드마크 · `@soowan_jg` / `협업·배너 문의` · `© 2026 JOGUN STUDIO` · 게임 이름 나열
+1. **내비** (fixed, 유리) — `JOGUN STUDIO` · `EDUCATION · SALON APPS · GAMES · SELECT` · `▶ VOICE`
+2. **히어로** — 풀블리드 ABYSS(`thumbs/abyss-v2.webp`) + JOGUN 프로필/브랜드 + `플레이하기 ↗`
+3. **크레딧 스트립**
+4. **01 EDUCATION** (`#education`) — 4과정 2×2 · PREP/FEE 바 · CTA 3개
+5. **02 SALON APPS** (`#salon`) — 3열 필름 스틸
+6. **03 GAMES** (`#games`) — 안내 바 + ABYSS 와이드 + 3열 스틸
+7. **04 JOGUN SELECT** (`#select`) — 5 PICKS + 제휴 고지
+8. **푸터** (`#contact`) — `@soowan_jg` · `협업·배너 문의` · © · 게임 이름 · 방문자 수 1줄
 
 ## 폴더
 
 ```
 jogun-studio-gazu/
 ├─ index.html              배포용 (앱 스크립트 난독화) ← dev/build.py 산출물
-├─ games.js                ★ 데이터: 필터(JOGUN_CATS) · 카드(GAMES) · 스트립(JOGUN_STRIP) · 연락처 · JOGUN_VOICE · JOGUN_EDU · JOGUN_SELECT
+├─ games.js                ★ 데이터: 연락처 · JOGUN_VOICE · JOGUN_EDU · JOGUN_SELECT · GAMES
 ├─ assets/
-│   ├─ portrait-cutout.webp      히어로 컷아웃 (1320×1658)
-│   ├─ signature-collection.webp 배너 모노크롬 비주얼 (780×580 · ABYSS 소재)
-│   ├─ strip-games / strip-salon / strip-education.webp  스트립 4:5 썸네일 (240×300)
-│   ├─ select-01.webp ~ select-05.webp  JOGUN SELECT 상품 사진 (480×480 정사각)
-│   ├─ og-jogun-studio.jpg       OG 공유 썸네일 (1200×630 · JPEG q86 · ~49KB)
-│   ├─ jogun-voice-intro.mp3     ▶ VOICE 환영 인사 (ElevenLabs JOGUN 복제 보이스 · 3.6초)
-│   └─ fonts/pretendard-{500,700,900}-latin.woff2  라틴 디스플레이 폰트 서브셋 (~23KB×3)
-├─ thumbs/*.webp            카드 썸네일 (ABYSS = thumbs/abyss.webp · 960×600)
-├─ games/                   기존 게임 번들 (AR STRIKE 보호 빌드 포함)
+│   ├─ portrait-cutout.webp      JOGUN 흑백 프로필 컷아웃 (1320×1658) — 히어로·EDUCATION
+│   ├─ strip-education.jpg       EDUCATION 세로 스틸 (240×300 · iOS 캐시 안전 JPEG)
+│   ├─ signature-abyss.webp      ABYSS 풀컬러 크롭 (780×580 · 보존)
+│   ├─ select-01.webp ~ select-05(webp|jpg)  JOGUN SELECT 상품 사진 (480×480 · 03번은 .jpg)
+│   ├─ og-jogun-studio.jpg       OG 공유 썸네일 (1200×630)
+│   ├─ jogun-voice-intro.mp3     ▶ VOICE 환영 인사 (3.6초)
+│   └─ fonts/pretendard-{400,500,700,900}-latin.woff2 · jogun-serif-ko.woff2
+├─ thumbs/*.webp            카드 키아트 (ABYSS = thumbs/abyss-v2.webp · 960×600)
+├─ games/                   게임 번들 (ar-strike.html 보호 빌드 · fencing · sheep-fence …)
 ├─ src/index.src.html       읽기 쉬운 원본 → dev/build.py 로 index.html 생성
-├─ dev/                     build.py · obfuscate.js · obf.json · make_og.py · verify.py · verify_updates.py · verify_hub.py · verify_v3.py · assets-src/
-├─ shots/                   검증 스크린샷 (로컬 · dev/는 저장소에 안 올라감)
+├─ dev/                     build.py · obfuscate.js · obf.json · make_og.py · verify_cinema.py (저장소 미포함)
+├─ shots/                   검증 스크린샷 (저장소 미포함)
 └─ .gitignore               dev/ · src/ · shots/ · deploy.* 는 저장소에 안 올라감
 ```
 
 ## 고치는 법
 
-- **게임 추가·제거**: `games.js` 의 `GAMES` 배열에 한 항목 추가/삭제 (`id, title, cat, tag, desc, thumb, url, source`). `cat` 은 `games` 또는 `salon`. 카드 수가 바뀌면 `JOGUN_STRIP` 의 GAMES·SALON 설명 숫자, `src/index.src.html` 의 `#result-count`·`#games-count`·`.proj-sub` 초기값과 `#game-grid` 의 `grid--3`/`grid--4` 클래스를 함께 맞춥니다.
-- **제외한 `바다 손맛` 되살리기**: `games.js` `GAMES` 안의 `sonmat` 주석을 풀고, `JOGUN_STRIP` GAMES desc 와 `src/index.src.html` 의 GAMES 숫자·`PROJECTS` 카운트를 하나 올린 뒤 `python3 dev/build.py` (파일 `thumbs/sonmat.webp` · `games/sonmat/` 보존).
-- **ABYSS 카드·배너**: `games.js` 의 `abyss` 항목(`id 'abyss'` · `tag '3D JIGGING'` · `url https://abyss-jigging.vercel.app/` · `source 'external'`). 배너 이미지는 `assets/signature-collection.webp` 파일만 바꾸면 되고 캡션·링크는 `src/index.src.html` 의 `.banner-visual` 블록.
+- **게임 추가·제거**: `games.js` 의 `GAMES` 배열에 한 항목 추가/삭제 (`id, title, cat, tag, desc, thumb, url, source`). `cat: 'games'` 의 첫 항목이 GAMES 메인 와이드 스틸, 나머지가 3열 스틸. `cat: 'salon'` 은 SALON APPS 3열.
 - **EDUCATION 문구·과정·CTA**: `games.js` 의 `JOGUN_EDU` (`eyebrow, title, tagline, lead, courses[], prep, cost, ctas[]`).
-- **JOGUN SELECT 아이템·링크·사진**: `games.js` 의 `JOGUN_SELECT` (`items[]` — `id, tag, title, img, url`, 선택 `alt`, `disclaimer`). `img` 는 480×480 정사각 WebP(흰 배경 상품 사진).
-- **스트립 문구·링크**: `JOGUN_STRIP` (`action: 'filter' | 'card' | 'scroll'`). `scroll` 은 `#target` 섹션으로 이동.
+- **JOGUN SELECT 아이템·링크·사진**: `games.js` 의 `JOGUN_SELECT` (`items[]` — `id, tag, title, img, url`, 선택 `alt`, `disclaimer`).
 - **보이스 인사 교체**: `assets/jogun-voice-intro.mp3` 파일만 바꾸면 됩니다.
-- **OG 썸네일 다시 만들기**: `python3 dev/make_og.py` (히어로를 1200×630 으로 캡처해 `assets/og-jogun-studio.jpg` 갱신).
+- **OG 썸네일 다시 만들기**: `python3 dev/make_og.py` (시네마 히어로를 1200×630 으로 캡처해 `assets/og-jogun-studio.jpg` 갱신).
 - **디자인 수정 후 재빌드**:
   ```bash
   python3 dev/build.py          # 난독화 빌드 (index.html)
@@ -91,15 +65,10 @@ jogun-studio-gazu/
   ```
 - **검증**:
   ```bash
-  LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 dev/verify_v3.py          # v3 전수 검증 (로컬)
-  LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 dev/verify_v3.py https://misterjogun-stack.github.io/jogun-studio/ --prefix live- --shots-dir shots
+  python3 dev/verify_cinema.py --prefix local-            # 로컬 전수 검증
+  python3 dev/verify_cinema.py https://misterjogun-stack.github.io/jogun-studio/ --prefix live- --shots-dir shots
   ```
-  ※ `verify.py` · `verify_updates.py` · `verify_hub.py` 는 v3 이전(BEST OF JOGUN · 헤더 워드마크 · PLAY NOW) 기준의 기록용 스크립트입니다.
-  ※ `verify_v3.py` 는 v3 시점(게임 4종 · select-03.webp) 기준, `verify_remove_sonmat.py` 는 v4 시점(게임 3종 · 바다 손맛 0건) 기준이라 현재는 **`verify_abyss.py`**(v5 · ABYSS 메인 1번 · 게임 4종 · 배너 ABYSS · 바다 손맛 0건)를 사용합니다:
-  ```bash
-  LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 dev/verify_abyss.py --prefix local-
-  LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 dev/verify_abyss.py https://misterjogun-stack.github.io/jogun-studio/ --prefix live- --shots-dir shots
-  ```
+  (예전 `verify.py`·`verify_updates.py`·`verify_hub.py`·`verify_v3.py`·`verify_abyss.py` 는 시네마 이전 레이아웃 기준의 기록용 스크립트입니다.)
 
 ## 수정 후 배포
 
@@ -110,21 +79,14 @@ git add -A && git commit -m "…"
 git push origin main       # GitHub Pages(misterjogun-stack.github.io/jogun-studio) 자동 배포 (1~2분)
 ```
 
-- 주의: `games/ar-strike.html` 은 도메인 잠금(`misterjogun-stack.github.io`)이 걸려 있어 `ship.page` 미리보기에서는 실행되지 않습니다. 라이브(`misterjogun-stack.github.io/jogun-studio/`)에서 정상 동작합니다.
+- 주의: `games/ar-strike.html` 은 도메인 잠금(`misterjogun-stack.github.io`)이 걸려 있어 미리보기 도메인에서는 실행되지 않습니다. 라이브(`misterjogun-stack.github.io/jogun-studio/`)에서 정상 동작합니다.
 
 ## 자산 생성 기록 (재현용)
 
-- **JOGUN SELECT 상품 사진 (v3)**: 각 알리 제휴 링크의 실제 상품 페이지에서 받은 대표 이미지(og:image / 갤러리) → 480×480 정사각 WebP(q86)로 저장.
-  · `select-01` 열펌용 U자형 절연 클립(`1005011802346356` 갤러리 `S5ff6fe2b…`)
-  · `select-02` 블루인쇼어 루어 낚싯대(`1005006967488383` 갤러리 `S1f88f263…`)
-  · `select-03` 아이롱 뿌리직펌용 아이템(`1005005996954962` og `Sb602dc81…`, 링크 시점 대표 이미지 · 현재 판매 페이지 KR 미노출)
-  · `select-04` 다운펌 / 열펌 페이퍼(`1005009463208915` 갤러리 `S74f18f2b…`)
-  · `select-05` 마그네틱 넥 마운트(`1005006455949937` 갤러리 `S935c6f6…`)
-- 컷아웃: `rembg` `u2net_human_seg` → 13px 원형 erode → alpha^1.8 → GaussianBlur 1.2 → 톤 `rgb^0.78 × 1.02` → webp(q90). 원본: `attachments/2026-12-20/IMG_5994-2298be564ebc4ef3b578700601e945ea.jpg`, `dev/assets-src/portrait-cutout.png`.
-- 배너 비주얼 (v5): `/workspace/downloads/abyss-ref/share.jpg`(1200×630) → 780:580 비율 크롭 `(176,0)-(1023,630)` → 그레이스케일 + contrast 1.06 + brightness 1.02 → webp(q88). (v1~v4: `jogun-games/shots/_sonmat/04-mid.png` 크롭 → 같은 톤)
-- ABYSS 카드 썸네일 (v5): 같은 `share.jpg` → 높이 600 리사이즈(1143×600) → 가운데 960×600 크롭 → webp(q86 · 56KB).
-- 스트립 썸네일: `thumbs/fencing.webp`(중앙), `thumbs/mixlab.webp`(오른쪽 패널), `thumbs/ar-strike.webp`(중앙) → 4:5 그레이스케일 240×300 webp(q86).
-  `strip-education.webp` 는 완성 애프터 원본 `attachments/2026-11-25/IMG_5024-…mp4` 26초 프레임 → 크롭 `(0,380)-(720,1280)` → 4:5 그레이스케일 240×300 webp(q86, contrast 1.06).
-- OG 썸네일: `dev/make_og.py` — 1200×630 뷰포트에서 공지 바·헤더 숨기고 히어로 스테이지 높이 630px, 메타는 우상단으로 → JPEG q86.
-- 보이스: ElevenLabs `조군TV` · `JOGUN`(IVC) · Eleven Multilingual v2 → `downloads/ElevenLabs_2026-12-23T03_21_29_JOGUN_ivc_sp106_s45_sb77_se24_m2.mp3` → 앞 0.10초·뒤 0.19초 무음 정리 + 15ms 페이드 → `assets/jogun-voice-intro.mp3` (3.600초, 58,557B).
-- 폰트: Pretendard 500/700/900 → `pyftsubset --unicodes="U+0020-007E,U+00A0-00FF" --flavor=woff2` 라틴 서브셋.
+- **한글 세리프 서브셋 `assets/fonts/jogun-serif-ko.woff2`** — `NotoSerifCJKkr-Regular.ttf` 에서 시네마 세리프 문구에 쓰이는 글자만 `pyftsubset --text=… --flavor=woff2` 로 추출(약 14KB). 세리프 문구를 바꾸면 빠진 글자는 시스템 명조로 대체됩니다.
+- **라틴 400 `assets/fonts/pretendard-400-latin.woff2`** — `Pretendard-400.ttf` → `pyftsubset --unicodes="U+0020-007E,U+00A0-00FF" --flavor=woff2` (약 23KB). 500/700/900 은 기존 서브셋 유지.
+- **OG 썸네일 (v7)** — `dev/make_og.py`: 1200×630 뷰포트에서 히어로 높이를 630px 로 고정하고 크레딧 스트립·SCROLL 큐를 숨긴 뒤 JPEG q86 캡처.
+- **ABYSS 키아트** — `thumbs/abyss-v2.webp`(960×600) · `assets/signature-abyss.webp`(780×580). 2026-12-24 사용자 제공 정사각 로고 아트(1254×1254)에서 만든 풀컬러 키아트 그대로 사용.
+- **EDUCATION 스틸** — `assets/strip-education.jpg` (240×300 · iOS Safari 캐시 이슈 회피용 JPEG 유지).
+- **JOGUN SELECT 상품 사진** — 각 알리 제휴 상품 대표 이미지 → 480×480 정사각 WebP(q86) / 03번 `select-03.jpg`(뿌리직펌 · 옆머리 프레스 집게).
+- **보이스** — ElevenLabs `조군TV` · `JOGUN`(IVC) · Eleven Multilingual v2 → 앞뒤 무음 정리 + 15ms 페이드 → `assets/jogun-voice-intro.mp3` (3.600초, 58,557B).
