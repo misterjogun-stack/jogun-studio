@@ -1,4 +1,4 @@
-# JOGUN STUDIO — v9 · 투톤 게이트웨이 (2026-12-24)
+# JOGUN STUDIO — v9.1 · 투톤 게이트웨이 (2026-12-24)
 
 `https://misterjogun-stack.github.io/jogun-studio/` — 아이롱펌 강사 `JOGUN` 의 무료 웹·AR 게임, 아이롱펌 교육, 살롱 앱, 추천템을 한 곳에 모은 홈페이지입니다.
 
@@ -19,7 +19,7 @@
 | `#beauty` | 미용·교육·살롱 앱만 100% | `01 EDUCATION`(JOGUN 인물 사진 단독(가운데 정렬) · 4과정 2×2 · PREP/FEE · CTA 3개) → `02 SALON APPS`(Mix lab · ZeroBalance · ZEROCOUNT) → `홈으로` |
 | `#select` | 추천템만 | `JOGUN SELECT` 5 PICKS(5열 → ≤1024 3열 → ≤760 2열) + 제휴 고지 + `홈으로` |
 
-- 상단 내비(고정): 원형 메탈 엠블럼 + `JOGUN STUDIO` → `#home` · `GAMES` → `#games` · `BEAUTY & SALON` → `#beauty` · `SELECT` → `#select` · `▶ VOICE`(실제 `assets/jogun-voice-intro.mp3` 재생/정지, 재생 중 `❚❚`).
+- 상단 내비(고정): 라운드스퀘어 메탈 로고 + `JOGUN STUDIO` → `#home` · `GAMES` → `#games` · `BEAUTY & SALON` → `#beauty` · `SELECT` → `#select` · `▶ VOICE`(실제 `assets/jogun-voice-intro.mp3` 재생/정지, 재생 중 `❚❚`).
 - **해시 라우터**: 링크 클릭 → `location.hash` 전환, `hashchange` 로 뷰 표시/숨김. **뒤로가기 · 앞으로가기 · 새로고침 · 해시 직행** 모두 그대로 동작. 알 수 없는 해시는 홈으로. 뷰가 바뀌면 맨 위로 스크롤하고 `document.title` 갱신, GA4 `page_view` 이벤트를 보냅니다.
 - **푸터(공통 1줄)**: `© 2026 JOGUN STUDIO` · 인스타 아이콘 · `@soowan_jg` · `@jogun.studio` · `협업·배너 문의` · 조용한 방문자 수(`누적 N명 방문`, Tallywire `jogun-studio-misterjogun/home` · 세션당 1회 `hit`, 로컬은 `get` 만 · 장애 시 숨김).
 - **역할 표기**: `아이롱펌 강사` 단독 (`살롱 원장`·`메이커` 0건).
@@ -36,10 +36,10 @@ jogun-studio-gazu/
 ├─ index.html              배포용 (앱 스크립트 난독화) ← dev/build.py 산출물
 ├─ games.js                ★ 데이터: JOGUN_CONTACT · JOGUN_VOICE · JOGUN_EDU · JOGUN_SELECT · GAMES
 ├─ assets/
-│   ├─ jogun-logo-mark.png       공식 메탈 엠블럼 원형 마크 (256×256 · 내비·히어로)
+│   ├─ jogun-logo-v2.png         공식 메탈 로고 배지 (JOGUN 실버 + STUDIO 네온 라임 · 512×512 라운드스퀘어 · 내비·히어로)
 │   ├─ portrait-cutout.webp      JOGUN 흑백 프로필 컷아웃 (1320×1658) — 02 BEAUTY & SALON · EDUCATION
 │   ├─ select-01.webp ~ select-05(webp|jpg)  JOGUN SELECT 상품 사진 (480×480 · 03번은 .jpg)
-│   ├─ favicon-32.png · favicon-64.png · apple-touch-icon.png
+│   ├─ favicon-32.png · favicon-64.png · apple-touch-icon.png  (v9.1 텍스트 블록 타이트 크롭 · 링크에 `?v=2`)
 │   ├─ og-jogun-studio.jpg       OG 공유 썸네일 (1200×630 · v9 게이트웨이 히어로)
 │   ├─ jogun-voice-intro.mp3     ▶ VOICE 환영 인사 (3.6초)
 │   └─ fonts/pretendard-{400,500,600,700,800}-ko.woff2  Pretendard 한글 서브셋(글자 ~470자 · 각 ~50KB)
@@ -85,6 +85,7 @@ git push origin main       # GitHub Pages(misterjogun-stack.github.io/jogun-stud
 
 ## 이전 버전 기록 (요약)
 
+- **v9.1** — 새 메탈 로고(`IMG_6254` · JOGUN 실버 + STUDIO 네온 라임)로 히어로·헤더 배지(`jogun-logo-v2.png`), 파비콘 3종(`?v=2`), OG 썸네일 교체. 그 외 v9 구성 그대로.
 - **v8.1** — 공식 메탈 엠블럼 로고(`jogun-logo-mark.png`)·파비콘 3종 적용.
 - **v8 LIGHT CINEMA** — v7 풀스크린 시네마(어두운 톤)를 오프화이트 `#F6F8FB` 라이트 톤으로 전환, 역할 표기 `아이롱펌 강사` 통일, EDUCATION 인물 사진 단독.
 - **v7 FULLSCREEN CINEMA** — ABYSS 풀블리드 히어로 · EDUCATION 2×2 · SALON APPS 3 · GAMES 4(ABYSS 메인) · SELECT 5종 · 푸터 방문자 수.
