@@ -15,7 +15,7 @@
 | 해시 | 화면 | 내용 |
 |---|---|---|
 | `#home` (기본, 해시 없음) | 게이트웨이 | 히어로(투톤 타이틀 **"낮엔 머리 자르고, / 밤엔 게임 만듭니다."** + 화이트 알약 2개 + 메탈 엠블럼) → `01 GAMES` → `02 BEAUTY & SALON` → `03 JOGUN SELECT` 지그재그 3행 |
-| `#games` | 게임만 100% | 안내 바 `📱 모든 게임은 브라우저 '공유 → 홈 화면에 추가' 후 전체화면으로 즐겨 주세요` → **ABYSS 메인**(피처) → `AR STRIKE` · `펜싱` · `양몰이 울타리` 3열 카드 → `홈으로` |
+| `#games` | 게임만 100% | 안내 바 `📱 모든 게임은 브라우저 '공유 → 홈 화면에 추가' 후 전체화면으로 즐겨 주세요` → **ABYSS 메인**(피처) → `OVERCAST`(3D 배스 낚시) · `AR STRIKE` · `펜싱` · `양몰이 울타리` **2×2 카드**(데스크톱) / 1열(모바일) → `홈으로` |
 | `#beauty` | 미용·교육·살롱 앱만 100% | `01 EDUCATION`(JOGUN 인물 사진 단독(가운데 정렬) · 4과정 2×2 · PREP/FEE · CTA 3개) → `02 SALON APPS`(Mix lab · ZeroBalance · ZEROCOUNT) → `홈으로` |
 | `#select` | 추천템만 | `JOGUN SELECT` 5 PICKS(5열 → ≤1024 3열 → ≤760 2열) + 제휴 고지 + `홈으로` |
 
@@ -43,7 +43,7 @@ jogun-studio-gazu/
 │   ├─ og-jogun-studio.jpg       OG 공유 썸네일 (1200×630 · v9 게이트웨이 히어로)
 │   ├─ jogun-voice-intro.mp3     ▶ VOICE 환영 인사 (3.6초)
 │   └─ fonts/pretendard-{400,500,600,700,800}-ko.woff2  Pretendard 한글 서브셋(글자 ~470자 · 각 ~50KB)
-├─ thumbs/*.webp            카드 키아트 (ABYSS = thumbs/abyss-v2.webp · 960×600)
+├─ thumbs/*.webp            카드 키아트 (ABYSS = thumbs/abyss-v2.webp · OVERCAST = thumbs/overcast.webp · 960×600)
 ├─ games/                   게임 번들 (ar-strike.html 보호 빌드 · fencing · sheep-fence …)
 ├─ src/index.src.html       읽기 쉬운 원본 → dev/build.py 로 index.html 생성
 ├─ dev/                     build.py · build_fonts.py · obfuscate.js · obf.json · make_og.py · verify_v9.py (저장소 미포함)
@@ -53,7 +53,7 @@ jogun-studio-gazu/
 
 ## 고치는 법
 
-- **게임 추가·제거**: `games.js` 의 `GAMES` 배열에 한 항목 추가/삭제 (`id, title, cat, tag, desc, thumb, url, source`). `cat: 'games'` 의 첫 항목이 `#games` 메인 피처(ABYSS), 나머지가 3열 카드. `cat: 'salon'` 은 `#beauty` 의 02 SALON APPS 3열.
+- **게임 추가·제거**: `games.js` 의 `GAMES` 배열에 한 항목 추가/삭제 (`id, title, cat, tag, desc, thumb, url, source`). `cat: 'games'` 의 첫 항목이 `#games` 메인 피처(ABYSS), 나머지가 2×2 카드(`.cards4`, 모바일 1열). `cat: 'salon'` 은 `#beauty` 의 02 SALON APPS 3열.
 - **EDUCATION 문구·과정·CTA**: `games.js` 의 `JOGUN_EDU` (`eyebrow, title, tagline, lead, courses[], prep, cost, ctas[]`).
 - **JOGUN SELECT 아이템·링크·사진**: `games.js` 의 `JOGUN_SELECT` (`items[]` — `id, tag, title, img, url`, 선택 `alt`, `disclaimer`).
 - **보이스 인사 교체**: `assets/jogun-voice-intro.mp3` 파일만 바꾸면 됩니다.
@@ -85,6 +85,7 @@ git push origin main       # GitHub Pages(misterjogun-stack.github.io/jogun-stud
 
 ## 이전 버전 기록 (요약)
 
+- **v9.4** — `OVERCAST`(흐린 날 저수지 3D 배스 낚시 · `https://overcast-bass.vercel.app/`)를 ABYSS 바로 뒤 2번 카드로 추가(게임 5종). 피처 아래 카드를 3열 → **2×2 그리드**(`.cards4`)로 바꿔 고아 카드 제거, 홈·`#games` 문구 `총 5종`·OG/메타 갱신, Pretendard 서브셋에 새 글자 반영.
 - **v9.1** — 새 메탈 로고(`IMG_6254` · JOGUN 실버 + STUDIO 네온 라임)로 히어로·헤더 배지(`jogun-logo-v2.png`), 파비콘 3종(`?v=2`), OG 썸네일 교체. 그 외 v9 구성 그대로.
 - **v8.1** — 공식 메탈 엠블럼 로고(`jogun-logo-mark.png`)·파비콘 3종 적용.
 - **v8 LIGHT CINEMA** — v7 풀스크린 시네마(어두운 톤)를 오프화이트 `#F6F8FB` 라이트 톤으로 전환, 역할 표기 `아이롱펌 강사` 통일, EDUCATION 인물 사진 단독.

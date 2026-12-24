@@ -18,7 +18,7 @@
       · url     : https://…  → 새 창에서 열림 / ./games/… → 이 사이트에 포함된 게임
       · source  : 'local' | 'external'  (external = 새 창에서 열리는 외부 앱)
       · GAMES 의 첫 번째 games 항목이 #games 뷰의 메인 피처(ABYSS)가 되고,
-        나머지 games 항목이 아래 3열 카드로 이어집니다.
+        나머지 games 항목이 아래 2×2 카드(데스크톱) / 1열(모바일)로 이어집니다.
    5) JOGUN_SELECT — #select 뷰의 JOGUN SELECT(직접 써보고 추천하는 제휴 아이템 5종 · 고지 문구).
       · img     : 카드 상품 사진 (정사각 480×480 · ./assets/select-01~05)
    ═══════════════════════════════════════════════════════════════════════════ */
@@ -69,7 +69,7 @@ window.JOGUN_SELECT = {
 };
 
 window.GAMES = [
-  /* ── 03 GAMES · 웹 & AR 게임 4종 (첫 번째가 메인 와이드 스틸) ── */
+  /* ── 03 GAMES · 웹 & AR 게임 5종 (첫 번째가 메인 와이드 스틸) ── */
   {
     id: 'abyss',
     title: 'ABYSS',
@@ -78,6 +78,16 @@ window.GAMES = [
     desc: '수심·메탈지그·저킹 손맛의 3D 선상 지깅',
     thumb: './thumbs/abyss-v2.webp',
     url: 'https://abyss-jigging.vercel.app/',
+    source: 'external'
+  },
+  {
+    id: 'overcast',
+    title: 'OVERCAST',
+    cat: 'games',
+    tag: '3D BASS FISHING',
+    desc: '흐린 날 저수지, 진짜 같은 배스 낚시',
+    thumb: './thumbs/overcast.webp',
+    url: 'https://overcast-bass.vercel.app/',
     source: 'external'
   },
   {
