@@ -17,8 +17,8 @@
       · thumb   : 카드 이미지 (16:10 권장 · 960×600)
       · url     : https://…  → 새 창에서 열림 / ./games/… → 이 사이트에 포함된 게임
       · source  : 'local' | 'external'  (external = 새 창에서 열리는 외부 앱)
-      · GAMES 의 첫 번째 games 항목이 #games 뷰의 메인 피처(ABYSS)가 되고,
-        나머지 games 항목이 아래 2×2 카드(데스크톱) / 1열(모바일)로 이어집니다.
+      · GAMES 의 games 항목이 #games 뷰의 피처 카드(.feat)가 됩니다.
+        첫 번째 = G·01 (ABYSS · 이미지 왼쪽) · 두 번째 = G·02 (OVERCAST · 이미지 오른쪽 반전) · 그다음부터 같은 피처 행으로 이어집니다.
    5) JOGUN_SELECT — #select 뷰의 JOGUN SELECT(직접 써보고 추천하는 제휴 아이템 5종 · 고지 문구).
       · img     : 카드 상품 사진 (정사각 480×480 · ./assets/select-01~05)
    ═══════════════════════════════════════════════════════════════════════════ */
@@ -69,7 +69,10 @@ window.JOGUN_SELECT = {
 };
 
 window.GAMES = [
-  /* ── 03 GAMES · 웹 & AR 게임 5종 (첫 번째가 메인 와이드 스틸) ── */
+  /* ── 03 GAMES · 낚시 게임 2종 — ABYSS(3D 선상 지깅) + OVERCAST(3D 배스 낚시) ──
+     · 첫 번째가 메인 피처(G·01 · 이미지 왼쪽)로, 그다음이 그 아래 반전 피처(G·02 · 이미지 오른쪽)로 이어집니다.
+     · v9.5(2026-12-24) 사용자 요청으로 AR STRIKE · 펜싱 · 양몰이 울타리는 목록에서 내렸습니다.
+       되살리려면 아래 «내림» 주석 블록을 풀어 여기에 넣으면 됩니다(게임 번들·썸네일은 저장소에 그대로 있음). */
   {
     id: 'abyss',
     title: 'ABYSS',
@@ -90,6 +93,8 @@ window.GAMES = [
     url: 'https://overcast-bass.vercel.app/',
     source: 'external'
   },
+
+  /* ── 내림 (v9.5 · 2026-12-24) — 되살릴 때 이 주석을 풀고 위 게임 목록에 넣으세요 ──
   {
     id: 'ar-strike',
     title: 'AR STRIKE',
@@ -120,6 +125,7 @@ window.GAMES = [
     url: './games/sheep-fence/',      // 목장 게임 번들 (index.html + game.js + 사운드)
     source: 'local'
   },
+  */
 
   /* ── 02 SALON APPS · 1인 미용실 도구 3종 · 새 창에서 열림 ── */
   {
