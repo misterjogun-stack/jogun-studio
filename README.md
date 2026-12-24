@@ -1,8 +1,9 @@
-# JOGUN STUDIO — v9.5 · 딥 차콜 × 형광 라임 (2026-12-24)
+# JOGUN STUDIO — v9.5.1 · 딥 차콜 × 형광 라임 (2026-12-24)
 
 `https://misterjogun-stack.github.io/jogun-studio/` — 아이롱펌 강사 `JOGUN` 의 무료 웹 낚시 게임 2종, 아이롱펌 교육, 살롱 앱, 추천템을 한 곳에 모은 홈페이지입니다.
 
-- **v9.5 (현재)** — v9.4(`4622034`)의 레이아웃·구성은 그대로 두고 색을 **딥 차콜 × 형광 라임**(`theme3-charcoal-lime`)으로 바꿨습니다. 같은 배포에서 `GAMES` 를 낚시 게임 2종(`ABYSS` · `OVERCAST`)으로 정리하고, 두 게임을 **피처 2장 쇼케이스**로 다시 배치했습니다.
+- **v9.5.1 (현재)** — 히어로 카드 배경에 깔려 있던 장식용 곡선 스트라이프(`.hero-panel:before` 의 `repeating-radial-gradient`)를 제거해 **민무늬 딥 차콜 패널**(`#181B1F`)로 정리하고, 히어로 로고를 **프레임리스**로 바꿨습니다(`assets/jogun-logo-hero.webp` — `jogun-logo-v2.png` 에서 어두운 사각 배경을 투명하게 빼낸 글자만의 로고 · `dev/make_logo_hero.py`). `.emblem` 의 둥근 사각 프레임·`border-radius`·`box-shadow` 와 로고 밑 타원 그림자(`.emblem-wrap:after`)를 없애고, 로고 주변 여백(데스크톱·모바일 `.emblem-wrap` 패딩/간격, `.hero-in` 간격·패딩)을 넓혔습니다. 상단 배지·파비콘·OG 는 기존 `jogun-logo-v2.png` 그대로.
+- **v9.5** — v9.4(`4622034`)의 레이아웃·구성은 그대로 두고 색을 **딥 차콜 × 형광 라임**(`theme3-charcoal-lime`)으로 바꿨습니다. 같은 배포에서 `GAMES` 를 낚시 게임 2종(`ABYSS` · `OVERCAST`)으로 정리하고, 두 게임을 **피처 2장 쇼케이스**로 다시 배치했습니다.
 - v9 (2026-12-24 오전) — `IMG_6241` Apple 스튜디오 무드의 **투톤 게이트웨이**(순백 + 라이트 그레이)로 만든 뒤, 같은 날 색감 시안 3종(웜 샌드 / 쿨 오션 / 딥 차콜 × 형광 라임) 중 사용자가 **딥 차콜 × 형광 라임**을 골라 v9.5 로 반영했습니다.
 
 ## 무드 — 딥 차콜 × 형광 라임
@@ -46,7 +47,8 @@ jogun-studio-gazu/
 ├─ index.html              배포용 (앱 스크립트 난독화) ← dev/build.py 산출물
 ├─ games.js                ★ 데이터: JOGUN_CONTACT · JOGUN_VOICE · JOGUN_EDU · JOGUN_SELECT · GAMES
 ├─ assets/
-│   ├─ jogun-logo-v2.png         공식 메탈 로고 배지 (JOGUN 실버 + STUDIO 네온 라임 · 512×512 라운드스퀘어 · 내비·히어로)
+│   ├─ jogun-logo-v2.png         공식 메탈 로고 배지 (JOGUN 실버 + STUDIO 네온 라임 · 512×512 라운드스퀘어 · 내비 `.brand-mark`)
+│   ├─ jogun-logo-hero.webp      히어로 전용 프레임리스 로고 (배경 투명 · 글자만 크롭 910×698 = 455×349 @2x) ← dev/make_logo_hero.py
 │   ├─ portrait-cutout.webp      JOGUN 흑백 프로필 컷아웃 (1320×1658) — 02 BEAUTY & SALON · EDUCATION
 │   ├─ select-01.webp ~ select-05(webp|jpg)  JOGUN SELECT 상품 사진 (480×480 · 03번은 .jpg)
 │   ├─ favicon-32.png · favicon-64.png · apple-touch-icon.png  (v9.1 텍스트 블록 타이트 크롭 · 링크에 `?v=2`)
@@ -98,6 +100,7 @@ git push origin main       # GitHub Pages(misterjogun-stack.github.io/jogun-stud
 
 ## 이전 버전 기록 (요약)
 
+- **v9.5.1** — 히어로 배경 곡선 스트라이프 제거(민무늬 `#181B1F`) · 히어로 로고 프레임리스(`jogun-logo-hero.webp`, 사각 배경/테두리/그림자 제거) · 로고 주변 여백 확대.
 - **v9.5** — 색을 **딥 차콜 × 형광 라임**으로 전면 교체(캔버스 `#101214` · 패널 `#181B1F` · 카드 `#1E2228` · 라임 `#C8FF2E`, `theme-color #101214`, 인물 스포트라이트 타일 · 상품 흰 타일). 같은 배포에서 게임 목록을 **낚시 게임 2종**(`ABYSS` G·01 + `OVERCAST` G·02)으로 정리하고 `AR STRIKE` · `펜싱` · `양몰이 울타리` 를 내림(`games.js` 주석 보관). `#games` 는 피처 2장(이미지 좌/우 반전) 쇼케이스, 홈·`#games` 문구 `무료 웹 낚시 게임.` · `바다와 민물 낚시 게임 2종`, 메타·OG·OG 이미지·Pretendard 서브셋 갱신.
 - **v9.4** — `OVERCAST`(흐린 날 저수지 3D 배스 낚시 · `https://overcast-bass.vercel.app/`)를 ABYSS 바로 뒤 2번 카드로 추가(게임 5종). 피처 아래 카드를 3열 → **2×2 그리드**(`.cards4`)로 바꿔 고아 카드 제거, 홈·`#games` 문구 `총 5종`·OG/메타 갱신, Pretendard 서브셋에 새 글자 반영.
 - **v9.1** — 새 메탈 로고(`IMG_6254` · JOGUN 실버 + STUDIO 네온 라임)로 히어로·헤더 배지(`jogun-logo-v2.png`), 파비콘 3종(`?v=2`), OG 썸네일 교체. 그 외 v9 구성 그대로.
