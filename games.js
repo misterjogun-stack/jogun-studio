@@ -1,7 +1,8 @@
 /* ═══════════════════════════════════════════════════════════════════════════
    JOGUN STUDIO · 데이터 파일 (사람이 고치는 곳)
    ─ 이 파일만 고치면 index.html 을 다시 빌드하지 않아도 목록·문구·링크가 바뀝니다.
-   ─ FULLSCREEN CINEMA(v7 · 2026-12-24) 기준 데이터 구조.
+   ─ v9 투톤 게이트웨이(2026-12-24) 기준 데이터 구조.
+      화면은 해시 라우터로 나뉩니다: #home(게이트웨이) · #games · #beauty · #select
 
    1) JOGUN_CONTACT — 인스타그램 핸들·주소.
    2) JOGUN_VOICE — 헤더 ▶ VOICE 버튼이 재생하는 JOGUN 목소리 인사.
@@ -10,15 +11,15 @@
    4) GAMES — 카드 목록. (새 게임을 올리려면 여기에 한 항목만 추가)
       · id      : 고유 ID (영문 소문자·하이픈)
       · title   : 카드 제목
-      · cat     : 'games' | 'salon'   (salon = 02 SALON APPS 3열 / games = 03 GAMES)
+      · cat     : 'games' | 'salon'   (games = #games 뷰 / salon = #beauty 뷰의 02 SALON APPS)
       · tag     : 카드 위 작은 영문 라벨 (예: 'AR SHOOTER')
       · desc    : 카드 아래 한 줄 부제 (짧게)
       · thumb   : 카드 이미지 (16:10 권장 · 960×600)
       · url     : https://…  → 새 창에서 열림 / ./games/… → 이 사이트에 포함된 게임
       · source  : 'local' | 'external'  (external = 새 창에서 열리는 외부 앱)
-      · GAMES 의 첫 번째 항목이 03 GAMES 의 메인 와이드 스틸(ABYSS)이 되고,
-        나머지 games 항목이 아래 3열 스틸로 이어집니다.
-   5) JOGUN_SELECT — 04 JOGUN SELECT 섹션(직접 써보고 추천하는 제휴 아이템 5종 · 고지 문구).
+      · GAMES 의 첫 번째 games 항목이 #games 뷰의 메인 피처(ABYSS)가 되고,
+        나머지 games 항목이 아래 3열 카드로 이어집니다.
+   5) JOGUN_SELECT — #select 뷰의 JOGUN SELECT(직접 써보고 추천하는 제휴 아이템 5종 · 고지 문구).
       · img     : 카드 상품 사진 (정사각 480×480 · ./assets/select-01~05)
    ═══════════════════════════════════════════════════════════════════════════ */
 window.JOGUN_CONTACT = {
