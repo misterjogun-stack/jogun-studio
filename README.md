@@ -1,8 +1,9 @@
-# JOGUN STUDIO — v9.5.1 · 딥 차콜 × 형광 라임 (2026-12-24)
+# JOGUN STUDIO — v9.6 · 딥 차콜 × 형광 라임 (2026-12-24)
 
 `https://misterjogun-stack.github.io/jogun-studio/` — 아이롱펌 강사 `JOGUN` 의 무료 웹 낚시 게임 2종, 아이롱펌 교육, 살롱 앱, 추천템을 한 곳에 모은 홈페이지입니다.
 
-- **v9.5.1 (현재)** — 히어로 카드 배경에 깔려 있던 장식용 곡선 스트라이프(`.hero-panel:before` 의 `repeating-radial-gradient`)를 제거해 **민무늬 딥 차콜 패널**(`#181B1F`)로 정리하고, 히어로 로고를 **프레임리스**로 바꿨습니다(`assets/jogun-logo-hero.webp` — `jogun-logo-v2.png` 에서 어두운 사각 배경을 투명하게 빼낸 글자만의 로고 · `dev/make_logo_hero.py`). `.emblem` 의 둥근 사각 프레임·`border-radius`·`box-shadow` 와 로고 밑 타원 그림자(`.emblem-wrap:after`)를 없애고, 로고 주변 여백(데스크톱·모바일 `.emblem-wrap` 패딩/간격, `.hero-in` 간격·패딩)을 넓혔습니다. 상단 배지·파비콘·OG 는 기존 `jogun-logo-v2.png` 그대로.
+- **v9.6 (현재)** — 홈 `01 GAMES` 미디어를 **2×2 게임 그리드**로 바꿨습니다(`.row-media.hgrid` · `.htile`). 1번 칸은 **ABYSS**(`./thumbs/abyss-v2.webp` → `https://abyss-jigging.vercel.app/` 새 창 · GA `home-grid-abyss`), 2번 칸은 **OVERCAST**(`./thumbs/overcast.webp` → `https://overcast-bass.vercel.app/` 새 창 · GA `home-grid-overcast`) — 두 타일 모두 하단 얇은 다크 그라데이션(`.htile-shade`)과 작은 `ABYSS PLAY` / `OVERCAST PLAY` 칩(`.media-chip`), 왼쪽 위 `01`/`02` 번호 배지. 3·4번 칸은 클릭되지 않는 **`COMING SOON`** 비활성 타일(`#14171B` · `1px dashed rgba(255,255,255,.14)` · `03`/`04` + `COMING SOON`). 그리드 간격 데스크톱 `12px` · 모바일 `10px`, 타일 16:10, 가로 오버플로 0. `01` 행의 **`게임 보러가기 ↗`** 버튼은 **형광 라임 `#C8FF2E` 2px 테두리 + 라임 글로우 + 17px/700 라임 글씨**(모바일 16px/700 · 전폭)로 가장 눈에 띄는 CTA(`.pill--lime`, 호버·탭 시 라임 채움 + 다크 잉크)이고, `02`·`03` 보조 버튼은 기존 차콜 톤 그대로입니다. 설명 문구·`#games` 피처 2종·GA `content_id`·히어로·금지어 0건 등 v9.5.1 상태는 모두 유지.
+- **v9.5.1** — 히어로 카드 배경에 깔려 있던 장식용 곡선 스트라이프(`.hero-panel:before` 의 `repeating-radial-gradient`)를 제거해 **민무늬 딥 차콜 패널**(`#181B1F`)로 정리하고, 히어로 로고를 **프레임리스**로 바꿨습니다(`assets/jogun-logo-hero.webp` — `jogun-logo-v2.png` 에서 어두운 사각 배경을 투명하게 빼낸 글자만의 로고 · `dev/make_logo_hero.py`). `.emblem` 의 둥근 사각 프레임·`border-radius`·`box-shadow` 와 로고 밑 타원 그림자(`.emblem-wrap:after`)를 없애고, 로고 주변 여백(데스크톱·모바일 `.emblem-wrap` 패딩/간격, `.hero-in` 간격·패딩)을 넓혔습니다. 상단 배지·파비콘·OG 는 기존 `jogun-logo-v2.png` 그대로.
 - **v9.5** — v9.4(`4622034`)의 레이아웃·구성은 그대로 두고 색을 **딥 차콜 × 형광 라임**(`theme3-charcoal-lime`)으로 바꿨습니다. 같은 배포에서 `GAMES` 를 낚시 게임 2종(`ABYSS` · `OVERCAST`)으로 정리하고, 두 게임을 **피처 2장 쇼케이스**로 다시 배치했습니다.
 - v9 (2026-12-24 오전) — `IMG_6241` Apple 스튜디오 무드의 **투톤 게이트웨이**(순백 + 라이트 그레이)로 만든 뒤, 같은 날 색감 시안 3종(웜 샌드 / 쿨 오션 / 딥 차콜 × 형광 라임) 중 사용자가 **딥 차콜 × 형광 라임**을 골라 v9.5 로 반영했습니다.
 
@@ -11,7 +12,7 @@
 - 캔버스 `#101214` · 대체 표면(히어로 패널) `#181B1F` · 카드 `#1E2228` · 헤어라인 `rgba(255,255,255,.10)`
 - 잉크 `#F5F7F8` · 뮤트 `#9BA3AE` · 대형 타이틀 둘째 줄 `#8E97A3`
 - 형광 라임 `#C8FF2E` (공식 메탈 로고 `jogun-logo-v2.png` 의 `STUDIO` 네온 라임과 1:1) — 화면 위 다크 잉크는 `#0A0B0D`
-  - 라임은 **핵심 CTA 알약**(`게임 바로 하기` · `지금 플레이하기` · `클래스 신청하기` · VOICE 재생), **활성 표시**(활성 내비 · `01/02/03` 번호 배지 · 방문자 점), **`G·01 / G·02` 번호**에만 쓰고 나머지는 매트 차콜/화이트로 절제.
+  - 라임은 **핵심 CTA 알약**(`게임 바로 하기` · `지금 플레이하기` · `클래스 신청하기` · VOICE 재생) · 홈 `01` **`게임 보러가기 ↗`**(라임 테두리 + 글로우, `.pill--lime`) · **활성 표시**(활성 내비 · `01/02/03` 번호 배지 · 방문자 점), **`G·01 / G·02` 번호**에만 쓰고 나머지는 매트 차콜/화이트로 절제.
 - 다크 보정 두 가지
   - **인물 컷아웃**(`#beauty` · 홈 `02 BEAUTY & SALON`): 흑백 인물 원본이 어두워 사라지지 않도록 스튜디오 스포트라이트 그라데이션 타일 위에 올림(`.row-media.is-cut`).
   - **상품 사진**(홈 `03 JOGUN SELECT` · `#select` 5 PICKS): 흰 배경 사진이 다크 위에서 깨지지 않도록 **흰 타일** 유지(`.row-media.is-pad` · `.sel-media`).
@@ -22,7 +23,7 @@
 
 | 해시 | 화면 | 내용 |
 |---|---|---|
-| `#home` (기본, 해시 없음) | 게이트웨이 | 히어로(투톤 타이틀 **"낮엔 머리 자르고, / 밤엔 게임 만듭니다."** + 라임/차콜 알약 2개 + 메탈 엠블럼) → `01 GAMES` → `02 BEAUTY & SALON` → `03 JOGUN SELECT` 지그재그 3행 |
+| `#home` (기본, 해시 없음) | 게이트웨이 | 히어로(투톤 타이틀 **"낮엔 머리 자르고, / 밤엔 게임 만듭니다."** + 라임/차콜 알약 2개 + 메탈 엠블럼) → `01 GAMES`(2×2 게임 그리드 — ABYSS·OVERCAST·COMING SOON 03/04 + 라임 `게임 보러가기 ↗`) → `02 BEAUTY & SALON` → `03 JOGUN SELECT` 지그재그 3행 |
 | `#games` | 게임만 100% | 안내 바 `📱 브라우저로 그냥 닫으면 잡은 물고기·게임 기록이 사라질 수 있어요. '공유 → 홈 화면에 추가' 후 전체화면으로 즐겨 주세요!` → **피처 2장 쇼케이스** — `G·01` **ABYSS**(이미지 왼쪽 · 3D 선상 지깅) 아래 `G·02` **OVERCAST**(이미지 오른쪽 반전 · 3D 배스 낚시) → `홈으로` |
 | `#beauty` | 미용·교육·살롱 앱만 100% | `01 EDUCATION`(JOGUN 인물 사진 스포트라이트 · 4과정 2×2 · PREP/FEE · CTA 3개) → `02 SALON APPS`(Mix lab · ZeroBalance · ZEROCOUNT) → `홈으로` |
 | `#select` | 추천템만 | `JOGUN SELECT` 5 PICKS(5열 → ≤1024 3열 → ≤760 2열 · 흰 타일) + 제휴 고지 + `홈으로` |
@@ -30,12 +31,13 @@
 - **게임 목록 (v9.5)**: 낚시 게임 **2종**만 — `ABYSS`(`https://abyss-jigging.vercel.app/`) · `OVERCAST`(`https://overcast-bass.vercel.app/`). 둘 다 외부 새 창(`target="_blank" rel="noopener noreferrer"`). 데스크톱은 2장 모두 같은 폭의 큰 커버(`.feat` · 이미지/글 반전), 모바일(≤860)은 둘 다 1열(이미지가 글 위 전폭). 카드 그리드(`.gcard`)는 이제 `#beauty` 의 SALON APPS 에만 쓰므로 `#games` 에 고아 카드는 0장.
 - **내린 게임 (v9.5 · 2026-12-24 사용자 요청)**: `AR STRIKE` · `펜싱` · `양몰이 울타리` — `games.js` 의 `GAMES` 에서 빼고 주석 블록(`내림 (v9.5)`)으로 보관. 게임 번들(`games/`)·썸네일(`thumbs/`)은 그대로 있어 주석만 풀면 되살릴 수 있다. 홈·`#games` 문구, `<meta name="description">`·`og:description`·`twitter:description`, 이 README 에는 남기지 않았다(화면 내 0건).
 - 공통 문구: 홈 `01 GAMES`·`#games` 리드 `ABYSS — 3D 선상 지깅 · OVERCAST — 3D 배스 낚시. 바다와 민물 낚시 게임 2종, 브라우저에서 바로 플레이, 설치 없음.` · 제목 `설치 없이 바로 켜는, 무료 웹 낚시 게임.`
+- **홈 `01 GAMES` 그리드 (v9.6)**: `.row-media.hgrid` 안 4칸 — `01` ABYSS · `02` OVERCAST(둘 다 새 창 플레이 타일, GA `home-grid-abyss`/`home-grid-overcast`) · `03`/`04` `COMING SOON`(비활성 타일, `#14171B`, 링크 없는 `div.htile.is-soon`). 호버 시 타일 라임 링 + `PLAY` 칩 라임 채움, 라임 CTA 호버 시 라임 채움 + 다크 잉크.
 - 상단 내비(고정): 라운드스퀘어 메탈 로고 + `JOGUN STUDIO` → `#home` · `GAMES` → `#games` · `BEAUTY & SALON` → `#beauty` · `SELECT` → `#select` · `▶ VOICE`(실제 `assets/jogun-voice-intro.mp3` 재생/정지, 재생 중 `❚❚` · 라임).
 - **해시 라우터**: 링크 클릭 → `location.hash` 전환, `hashchange` 로 뷰 표시/숨김. **뒤로가기 · 앞으로가기 · 새로고침 · 해시 직행** 모두 그대로 동작. 알 수 없는 해시는 홈으로. 뷰가 바뀌면 맨 위로 스크롤하고 `document.title` 갱신, GA4 `page_view` 이벤트를 보냅니다.
 - **푸터(공통 1줄)**: `© 2026 JOGUN STUDIO` · 인스타 아이콘 · `@soowan_jg` · `@jogun.studio` · `협업·배너 문의` · 조용한 방문자 수(`누적 N명 방문`, Tallywire `jogun-studio-misterjogun/home` · 세션당 1회 `hit`, 로컬은 `get` 만 · 장애 시 숨김 · 라임 점).
 - **역할 표기**: `아이롱펌 강사` 단독 (`살롱 원장`·`메이커` 0건).
 - **금지어 0건**: `수완손으로완성하다`, `word008sky`, `광주 수완`, `수완`, `litt.ly`, `바다 손맛`, `sonmat`, `mailto:`, `살롱 원장`, `메이커`, 내린 게임 이름(`AR STRIKE`, `펜싱`, `양몰이`).
-- **추적**: `Google Analytics` `GTM-P8JQVBX9` — `[data-track]` 클릭 시 `select_content`(히어로·행 버튼 `view-*` · 게임 `abyss`/`overcast` · 살롱 앱 · 교육 CTA 3개 · SELECT `select-*` · 푸터 `footer-collab`), 뷰 전환 시 `page_view`.
+- **추적**: `Google Analytics` `GTM-P8JQVBX9` — `[data-track]` 클릭 시 `select_content`(히어로·행 버튼 `view-*` · 홈 그리드 타일 `home-grid-abyss`/`home-grid-overcast` · 게임 `abyss`/`overcast` · 살롱 앱 · 교육 CTA 3개 · SELECT `select-*` · 푸터 `footer-collab`, `content_id` = `data-track` 값), 뷰 전환 시 `page_view`.
 - **보호**: 앱 스크립트 난독화(`dev/build.py` · javascript-obfuscator) · `games/ar-strike.html` 도메인 잠금(`misterjogun-stack.github.io`) 유지(지금은 목록에서 내림).
 - **파비콘**: `assets/favicon-32.png` · `favicon-64.png` · `apple-touch-icon.png`(180).
 - **OG 공유 썸네일**: `assets/og-jogun-studio.jpg`(1200×630) — v9.5 딥 차콜 × 형광 라임 히어로 기준 재캡처(`dev/make_og.py` · `jogun-logo-v2.png` 선명하게 유지).
@@ -100,6 +102,7 @@ git push origin main       # GitHub Pages(misterjogun-stack.github.io/jogun-stud
 
 ## 이전 버전 기록 (요약)
 
+- **v9.6** — 홈 `01 GAMES` 2×2 그리드(ABYSS 01 · OVERCAST 02 · COMING SOON 03/04, gap 12/10px) · `게임 보러가기 ↗` 형광 라임 #C8FF2E 2px 테두리 + 글로우 + 17px/700 라임 글씨 CTA(`.pill--lime`, 모바일 16px 전폭).
 - **v9.5.1** — 히어로 배경 곡선 스트라이프 제거(민무늬 `#181B1F`) · 히어로 로고 프레임리스(`jogun-logo-hero.webp`, 사각 배경/테두리/그림자 제거) · 로고 주변 여백 확대.
 - **v9.5** — 색을 **딥 차콜 × 형광 라임**으로 전면 교체(캔버스 `#101214` · 패널 `#181B1F` · 카드 `#1E2228` · 라임 `#C8FF2E`, `theme-color #101214`, 인물 스포트라이트 타일 · 상품 흰 타일). 같은 배포에서 게임 목록을 **낚시 게임 2종**(`ABYSS` G·01 + `OVERCAST` G·02)으로 정리하고 `AR STRIKE` · `펜싱` · `양몰이 울타리` 를 내림(`games.js` 주석 보관). `#games` 는 피처 2장(이미지 좌/우 반전) 쇼케이스, 홈·`#games` 문구 `무료 웹 낚시 게임.` · `바다와 민물 낚시 게임 2종`, 메타·OG·OG 이미지·Pretendard 서브셋 갱신.
 - **v9.4** — `OVERCAST`(흐린 날 저수지 3D 배스 낚시 · `https://overcast-bass.vercel.app/`)를 ABYSS 바로 뒤 2번 카드로 추가(게임 5종). 피처 아래 카드를 3열 → **2×2 그리드**(`.cards4`)로 바꿔 고아 카드 제거, 홈·`#games` 문구 `총 5종`·OG/메타 갱신, Pretendard 서브셋에 새 글자 반영.
