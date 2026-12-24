@@ -18,7 +18,7 @@
       · url     : https://…  → 새 창에서 열림 / ./games/… → 이 사이트에 포함된 게임
       · source  : 'local' | 'external'  (external = 새 창에서 열리는 외부 앱)
       · GAMES 의 games 항목이 #games 뷰의 피처 카드(.feat)가 됩니다.
-        첫 번째 = G·01 (ABYSS · 이미지 왼쪽) · 두 번째 = G·02 (OVERCAST · 이미지 오른쪽 반전) · 그다음부터 같은 피처 행으로 이어집니다.
+        첫 번째 = G·01 (ABYSS · 이미지 왼쪽) · 두 번째 = G·02 (OVERCAST · 이미지 오른쪽 반전) · 세 번째 = G·03 (BREAKWATER CARGO · 이미지 왼쪽) 순으로 번갈아 이어집니다.
    5) JOGUN_SELECT — #select 뷰의 JOGUN SELECT(직접 써보고 추천하는 제휴 아이템 5종 · 고지 문구).
       · img     : 카드 상품 사진 (정사각 480×480 · ./assets/select-01~05)
    ═══════════════════════════════════════════════════════════════════════════ */
@@ -69,8 +69,8 @@ window.JOGUN_SELECT = {
 };
 
 window.GAMES = [
-  /* ── 03 GAMES · 낚시 게임 2종 — ABYSS(3D 선상 지깅) + OVERCAST(3D 배스 낚시) ──
-     · 첫 번째가 메인 피처(G·01 · 이미지 왼쪽)로, 그다음이 그 아래 반전 피처(G·02 · 이미지 오른쪽)로 이어집니다.
+  /* ── 03 GAMES · 낚시 게임 3종 — ABYSS(3D 선상 지깅) + OVERCAST(3D 배스 낚시) + BREAKWATER CARGO(방파제 카고 원투낚시) ──
+     · 첫 번째가 메인 피처(G·01 · 이미지 왼쪽)로, 그다음이 그 아래 반전 피처(G·02 · 이미지 오른쪽), G·03(이미지 왼쪽)으로 이어집니다.
      · v9.5(2026-12-24) 사용자 요청으로 AR STRIKE · 펜싱 · 양몰이 울타리는 목록에서 내렸습니다.
        되살리려면 아래 «내림» 주석 블록을 풀어 여기에 넣으면 됩니다(게임 번들·썸네일은 저장소에 그대로 있음). */
   {
@@ -91,6 +91,16 @@ window.GAMES = [
     desc: '흐린 날 저수지, 진짜 같은 배스 낚시',
     thumb: './thumbs/overcast.webp',
     url: 'https://overcast-bass.vercel.app/',
+    source: 'external'
+  },
+  {
+    id: 'breakwater-cargo',
+    title: 'BREAKWATER CARGO',
+    cat: 'games',
+    tag: '3D SURF CASTING',
+    desc: '방파제에서 카고채비로 감성돔을 노리는 3D 원투낚시',
+    thumb: './thumbs/breakwater-cargo.webp',
+    url: 'https://breakwater-cargo.vercel.app/',
     source: 'external'
   },
 
