@@ -1,0 +1,346 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   JOGUN STUDIO · 다국어 문구 사전 (i18n) — v9.8 (2026-12-25)
+   KR(ko) · EN(en) · JP(ja)
+
+   ─ index.html 의 app 스크립트가 이 사전(window.JOGUN_I18N)을 읽어 화면 문구를 바꿉니다.
+   ─ ko 의 평면 키 값은 지금까지의 한국어 화면 문구와 글자 하나까지 같게 유지합니다.
+   ─ 게임·교육·살롱 앱·추천템의 원본 데이터는 games.js 에 있고, en·ja 는 아래
+     edu / gameDesc / salonDesc / selectTitle 에서 덮어씁니다 (빠진 항목은 games.js 값 사용).
+   ─ 문구를 새로 넣을 때는 세 언어에 같은 키를 함께 추가하세요.
+   ═══════════════════════════════════════════════════════════════════════════ */
+window.JOGUN_I18N = {
+
+  /* ───────────────────────────── 한국어 (기본) ───────────────────────────── */
+  ko: {
+    'nav.homeAria': 'JOGUN STUDIO 홈',
+    'nav.menuAria': '주요 메뉴',
+    'nav.games': 'GAMES',
+    'nav.beauty': 'BEAUTY & SALON',
+    'nav.select': 'SELECT',
+    'nav.backHome': '홈으로',
+
+    'lang.aria': '언어',
+    'lang.ko': '한국어',
+    'lang.en': 'English',
+    'lang.ja': '日本語',
+
+    'voice.aria': 'JOGUN 목소리 환영 인사 듣기',
+    'voice.title': 'JOGUN 목소리 환영 인사',
+    'voice.stop': 'JOGUN 목소리 인사 멈춤',
+    'voice.unavailAria': 'JOGUN 목소리 인사 준비 중',
+    'voice.pausedAria': 'JOGUN 목소리 인사 이어 듣기',
+    'voice.msgPlaying': 'JOGUN 목소리 인사가 재생되고 있습니다.',
+    'voice.msgPaused': '음성 인사를 잠시 멈췄습니다.',
+    'voice.msgEnded': '음성 인사가 끝났습니다.',
+    'voice.msgError': '음성 인사 파일을 찾을 수 없습니다.',
+
+    'home.tagAria': '브랜드 태그',
+    'home.h1': '낮엔 머리 자르고,<br><span class="g">밤엔 게임 만듭니다.</span>',
+    'home.sub': '한 곳에 모았습니다. 들어오신 링크에 따라 게임은 게임만, 교육과 살롱 앱은 그쪽만 바로 보입니다.',
+    'home.cta1': '게임 바로 하기',
+    'home.cta2': '교육·살롱 앱 보기',
+    'home.emblemAlt': 'JOGUN STUDIO 메탈 로고',
+
+    'home.tileAbyssAria': 'ABYSS — 지금 플레이하기 (새 창에서 열기)',
+    'home.tileAbyssAlt': 'ABYSS — 푸른 바다 위 보트와 메탈릭 ABYSS 로고 키아트',
+    'home.tileOvercastAria': 'OVERCAST — 지금 플레이하기 (새 창에서 열기)',
+    'home.tileOvercastAlt': 'OVERCAST — 흐린 날 저수지와 가을 나무, OVERCAST 로고 키아트',
+    'home.tileBreakwaterAria': 'BREAKWATER CARGO — 지금 플레이하기 (새 창에서 열기)',
+    'home.tileBreakwaterAlt': 'BREAKWATER CARGO — 노을 진 방파제와 붉은 등대, BREAKWATER CARGO 타이틀 키아트',
+    'home.soon': 'COMING SOON',
+    'home.soonAria': '04 — COMING SOON, 준비 중',
+
+    'home.r1Title': '설치 없이 바로 켜는,<br>무료 웹 낚시 게임.',
+    'home.r1Desc': 'ABYSS — 3D 선상 지깅 · OVERCAST — 3D 배스 낚시 · BREAKWATER CARGO — 방파제 감성돔 원투낚시. 낚시 게임 3종, 브라우저에서 바로 플레이, 설치 없음.',
+    'home.r1Cta': '게임 보러가기',
+
+    'home.r2Alt': '아이롱펌 강사 JOGUN 흑백 프로필 사진',
+    'home.r2Chip': '아이롱펌 강사',
+    'home.r2Title': '아이롱펌 교육 4과정,<br>살롱 앱 3종.',
+    'home.r2Desc': '아이롱펌 강사 JOGUN — 정석을 이해하고, 경험으로 뒤집는다. 베이직 · 마스터클래스 · 1:1 개인레슨 · 재교육 과정과 Mix lab · ZeroBalance · ZEROCOUNT.',
+    'home.r2Cta': '교육·앱 보기',
+
+    'home.r3Alt': '뿌리직펌 · 옆머리 프레스 집게 상품 사진',
+    'home.r3Chip': '5 PICKS',
+    'home.r3Title': '직접 써보고,<br>추천합니다.',
+    'home.r3Desc': '열펌용 U자형 절연 클립 · 블루인쇼어 루어 낚싯대 · 뿌리직펌 옆머리 프레스 집게 · 다운펌 / 열펌 페이퍼 · 마그네틱 넥 마운트 — 직접 써 보고 괜찮았던 것만 5종.',
+    'home.r3Cta': '추천템 보기',
+
+    'games.kicker': 'GAMES',
+    'games.h1': '설치 없이 바로 켜는,<br><span class="g">무료 웹 낚시 게임.</span>',
+    'games.lead': 'ABYSS — 3D 선상 지깅 · OVERCAST — 3D 배스 낚시 · BREAKWATER CARGO — 방파제 감성돔 원투낚시. 낚시 게임 3종, 브라우저에서 바로 플레이, 설치 없음.',
+    'games.tipAria': '홈 화면에 추가 안내',
+    'games.tip': '브라우저로 그냥 닫으면 <b>잡은 물고기·게임 기록이 사라질 수 있어요.</b> <b class="tip-em">\'공유 → 홈 화면에 추가\'</b> 후 전체화면으로 즐겨 주세요!',
+    'games.nowPlaying': 'NOW PLAYING',
+    'games.playNow': '지금 플레이하기',
+
+    'beauty.kicker': 'BEAUTY & SALON',
+    'beauty.h1': '아이롱펌 교육 4과정,<br><span class="g">살롱 앱 3종.</span>',
+    'beauty.lead': '아이롱펌 강사 JOGUN — 정석을 이해하고, 경험으로 뒤집는다.',
+    'beauty.portraitAlt': '아이롱펌 강사 JOGUN 흑백 프로필 사진',
+    'beauty.chip': '아이롱펌 강사',
+    'beauty.salonKicker': 'SALON APPS',
+    'beauty.salonH': '1인 미용실의 세 가지 도구.',
+    'beauty.salonLead': '계산하고, 마감하고, 세는 일. 모두 브라우저에서 무료로.',
+    'salon.open': '열기',
+
+    'select.h1': '직접 써보고,<br><span class="g">추천합니다.</span>',
+    'select.leadHtml': '열펌용 U자형 절연 클립 · 블루인쇼어 루어 낚싯대 · 뿌리직펌 옆머리 프레스 집게 · 다운펌 / 열펌 페이퍼 · 마그네틱 넥 마운트 — 직접 써 보고 괜찮았던 것만 <span id="sel-count">5 PICKS</span>.',
+    'select.count': '5 PICKS',
+    'select.view': 'VIEW',
+    'select.note': '이 섹션의 일부 링크는 제휴 링크로, 구매 시 소정의 수수료를 받을 수 있습니다.',
+
+    'card.newWindow': '새 창에서 열기',
+    'card.screen': '화면',
+    'card.productImg': '상품 이미지',
+
+    'foot.collab': '협업·배너 문의',
+    'foot.visits': '누적 <b id="visits-n">{n}</b>명 방문'
+  },
+
+  /* ───────────────────────────── English ───────────────────────────── */
+  en: {
+    'nav.homeAria': 'JOGUN STUDIO home',
+    'nav.menuAria': 'Main menu',
+    'nav.games': 'GAMES',
+    'nav.beauty': 'BEAUTY & SALON',
+    'nav.select': 'SELECT',
+    'nav.backHome': 'Back to home',
+
+    'lang.aria': 'Language',
+    'lang.ko': 'Korean',
+    'lang.en': 'English',
+    'lang.ja': 'Japanese',
+
+    'voice.aria': 'Play JOGUN\'s voice greeting',
+    'voice.title': 'JOGUN\'s voice greeting',
+    'voice.stop': 'Stop the voice greeting',
+    'voice.unavailAria': 'Voice greeting unavailable',
+    'voice.pausedAria': 'Resume the voice greeting',
+    'voice.msgPlaying': 'Playing JOGUN\'s voice greeting.',
+    'voice.msgPaused': 'Voice greeting paused.',
+    'voice.msgEnded': 'Voice greeting finished.',
+    'voice.msgError': 'Voice greeting file not found.',
+
+    'home.tagAria': 'Brand tags',
+    'home.h1': 'Hair by day.<br><span class="g">Games by night.</span>',
+    'home.sub': 'Everything in one place. Follow a link for games and you\'ll see only games; follow one for education and salon apps and that\'s all that opens.',
+    'home.cta1': 'Play now',
+    'home.cta2': 'Education & salon apps',
+    'home.emblemAlt': 'JOGUN STUDIO metal emblem',
+
+    'home.tileAbyssAria': 'ABYSS — play now (opens in a new window)',
+    'home.tileAbyssAlt': 'ABYSS key art — a boat on a blue sea beneath the metallic ABYSS logo',
+    'home.tileOvercastAria': 'OVERCAST — play now (opens in a new window)',
+    'home.tileOvercastAlt': 'OVERCAST key art — an overcast reservoir and autumn trees with the OVERCAST logo',
+    'home.tileBreakwaterAria': 'BREAKWATER CARGO — play now (opens in a new window)',
+    'home.tileBreakwaterAlt': 'BREAKWATER CARGO key art — a breakwater at sunset with a red lighthouse and the BREAKWATER CARGO title',
+    'home.soon': 'COMING SOON',
+    'home.soonAria': '04 — COMING SOON, in preparation',
+
+    'home.r1Title': 'No install needed.<br>Free web fishing games.',
+    'home.r1Desc': 'ABYSS — 3D boat jigging · OVERCAST — 3D bass fishing · BREAKWATER CARGO — breakwater black porgy surf casting. Three fishing games, playable right in your browser, no install needed.',
+    'home.r1Cta': 'See the games',
+
+    'home.r2Alt': 'JOGUN, iron perm instructor — black-and-white portrait',
+    'home.r2Chip': 'Iron perm instructor',
+    'home.r2Title': 'Four iron perm courses,<br>three salon apps.',
+    'home.r2Desc': 'Iron perm instructor JOGUN — understand the standard, then flip it with experience. Basic · Masterclass · 1:1 private lesson · Refresher, plus Mix lab · ZeroBalance · ZEROCOUNT.',
+    'home.r2Cta': 'Education & apps',
+
+    'home.r3Alt': 'Root perm and side-hair press clip — product photo',
+    'home.r3Chip': '5 PICKS',
+    'home.r3Title': 'Tested by me,<br>recommended by me.',
+    'home.r3Desc': 'U-shaped insulated heat-perm clips · Blue Inshore lure rod · Root perm side-hair press clip · Down perm / heat perm papers · Magnetic neck mount — five things I used myself and would happily recommend.',
+    'home.r3Cta': 'See the picks',
+
+    'games.kicker': 'GAMES',
+    'games.h1': 'No install needed.<br><span class="g">Free web fishing games.</span>',
+    'games.lead': 'ABYSS — 3D boat jigging · OVERCAST — 3D bass fishing · BREAKWATER CARGO — breakwater black porgy surf casting. Three fishing games, playable right in your browser, no install needed.',
+    'games.tipAria': 'Add to Home Screen tip',
+    'games.tip': 'If you just close the browser tab, <b>the fish you caught and your game records can disappear.</b> Tap <b class="tip-em">\'Share → Add to Home Screen\'</b> and then play in full screen!',
+    'games.nowPlaying': 'NOW PLAYING',
+    'games.playNow': 'Play now',
+
+    'beauty.kicker': 'BEAUTY & SALON',
+    'beauty.h1': 'Four iron perm courses,<br><span class="g">three salon apps.</span>',
+    'beauty.lead': 'Iron perm instructor JOGUN — understand the standard, then flip it with experience.',
+    'beauty.portraitAlt': 'JOGUN, iron perm instructor — black-and-white portrait',
+    'beauty.chip': 'Iron perm instructor',
+    'beauty.salonKicker': 'SALON APPS',
+    'beauty.salonH': 'Three tools for a one-person salon.',
+    'beauty.salonLead': 'Working out the mix, closing the month, counting stock. All free, all in your browser.',
+    'salon.open': 'Open',
+
+    'select.h1': 'Tested by me,<br><span class="g">recommended by me.</span>',
+    'select.leadHtml': 'U-shaped insulated heat-perm clips · Blue Inshore lure rod · Root perm side-hair press clip · Down perm / heat perm papers · Magnetic neck mount — just my <span id="sel-count">5 PICKS</span>, tried on myself and worth recommending.',
+    'select.count': '5 PICKS',
+    'select.view': 'VIEW',
+    'select.note': 'Some links in this section are affiliate links, and I may earn a small commission if you buy through them.',
+
+    'card.newWindow': 'opens in a new window',
+    'card.screen': 'screen',
+    'card.productImg': 'product image',
+
+    'foot.collab': 'Partnership & banner inquiries',
+    'foot.visits': 'Total <b id="visits-n">{n}</b> visits',
+
+    edu: {
+      tagline: 'Understand the standard,\nthen flip it with experience.',
+      lead: 'Same products, same iron, same technique. What changes the result is whether you understand the principle. The four-course archive of iron perm instructor JOGUN.',
+      prep: '1 wig · perm iron · tripod · tail comb · tweezers',
+      cost: 'Shared on request',
+      courses: [
+        { title: 'Basics course',            desc: 'Iron theory + core technique',              note: 'PDF materials included' },
+        { title: 'Masterclass (3 sessions)',  desc: 'From diagnosis to finish',                 note: 'Includes one short-style cut' },
+        { title: '1:1 private lesson (1–2 sessions)', desc: '1:1 or 2:1 — by arrangement',      note: 'Includes one short-style cut' },
+        { title: 'Refresher course (1 session)', desc: 'A tailored review for anyone who learned before', note: 'Tailored review' }
+      ],
+      ctas: {
+        'edu-apply': 'Apply for a class',
+        'edu-dm': 'DM @soowan_jg',
+        'edu-post': 'See the course details'
+      }
+    },
+    gameDesc: {
+      abyss: '3D boat jigging — the depth, the metal jig, and the pull of every jerk.',
+      overcast: 'A reservoir on an overcast day — bass fishing that feels real.',
+      'breakwater-cargo': '3D surf casting from the breakwater — rig up with a basket rig and go after black porgy.'
+    },
+    salonDesc: {
+      mixlab: 'A recipe tool that works out your dye formula.',
+      zerobalance: 'Sales, wages, and tax closing for a one-person salon.',
+      zerocount: 'Barcode stock counts and reordering for the product shelf.'
+    },
+    selectTitle: {
+      'u-clip': 'U-shaped insulated heat-perm clips, 10 pcs',
+      s862ml: 'Blue Inshore lure rod S862ML',
+      root: 'Root perm · side-hair press clip',
+      paper: 'Down perm / heat perm papers',
+      mount: 'Magnetic neck mount (smartphone holder)'
+    }
+  },
+
+  /* ───────────────────────────── 日本語 ───────────────────────────── */
+  ja: {
+    'nav.homeAria': 'JOGUN STUDIO ホーム',
+    'nav.menuAria': 'メインメニュー',
+    'nav.games': 'ゲーム',
+    'nav.beauty': 'ビューティー＆サロン',
+    'nav.select': 'セレクト',
+    'nav.backHome': 'ホームへ',
+
+    'lang.aria': '言語',
+    'lang.ko': '韓国語',
+    'lang.en': 'English',
+    'lang.ja': '日本語',
+
+    'voice.aria': 'JOGUNの声であいさつを再生',
+    'voice.title': 'JOGUNの声のあいさつ',
+    'voice.stop': '音声あいさつを停止',
+    'voice.unavailAria': '音声あいさつは準備中です',
+    'voice.pausedAria': '音声あいさつを続きから再生',
+    'voice.msgPlaying': 'JOGUNの音声あいさつを再生しています。',
+    'voice.msgPaused': '音声あいさつを一時停止しました。',
+    'voice.msgEnded': '音声あいさつが終わりました。',
+    'voice.msgError': '音声あいさつのファイルが見つかりません。',
+
+    'home.tagAria': 'ブランドタグ',
+    'home.h1': '昼は髪を切り、<br><span class="g">夜はゲームを作る。</span>',
+    'home.sub': 'ひとつの場所にまとめました。入ってきたリンクに合わせて、ゲームはゲームだけ、教育とサロンアプリはその側だけがすぐに表示されます。',
+    'home.cta1': 'ゲームをすぐプレイ',
+    'home.cta2': '教育・サロンアプリを見る',
+    'home.emblemAlt': 'JOGUN STUDIO メタルロゴ',
+
+    'home.tileAbyssAria': 'ABYSS — 今すぐプレイ（新しいウィンドウで開きます）',
+    'home.tileAbyssAlt': 'ABYSS キービジュアル — 青い海に浮かぶボートとメタリックなABYSSロゴ',
+    'home.tileOvercastAria': 'OVERCAST — 今すぐプレイ（新しいウィンドウで開きます）',
+    'home.tileOvercastAlt': 'OVERCAST キービジュアル — 曇りの日のリザーバーと秋の木々、OVERCASTロゴ',
+    'home.tileBreakwaterAria': 'BREAKWATER CARGO — 今すぐプレイ（新しいウィンドウで開きます）',
+    'home.tileBreakwaterAlt': 'BREAKWATER CARGO キービジュアル — 夕焼けの防波堤と赤い灯台、BREAKWATER CARGOのタイトル',
+    'home.soon': '準備中',
+    'home.soonAria': '04 — COMING SOON、準備中',
+
+    'home.r1Title': '開いてすぐ遊べる、<br>無料のWeb釣りゲーム。',
+    'home.r1Desc': 'ABYSS — 3D船上ジギング · OVERCAST — 3Dバス釣り · BREAKWATER CARGO — 防波堤のクロダイ遠投釣り。釣りゲーム3本、ブラウザですぐにプレイ、インストール不要。',
+    'home.r1Cta': 'ゲームを見る',
+
+    'home.r2Alt': 'アイロンパーマ講師 JOGUN のモノクロポートレート',
+    'home.r2Chip': 'アイロンパーマ講師',
+    'home.r2Title': 'アイロンパーマ4コース、<br>サロンアプリ3本。',
+    'home.r2Desc': 'アイロンパーマ講師 JOGUN — 基本を理解し、経験でひっくり返す。ベーシック・マスタークラス・1:1個人レッスン・再教育講座、そして Mix lab・ZeroBalance・ZEROCOUNT。',
+    'home.r2Cta': '講座・アプリを見る',
+
+    'home.r3Alt': '根元パーマ・サイド押さえクリップの商品写真',
+    'home.r3Chip': '5選',
+    'home.r3Title': '自分で使ってみて、<br>おすすめします。',
+    'home.r3Desc': 'ヒートパーマ用U字絶縁クリップ · ブルーインショア ルアーロッド · 根元パーマ用サイド押さえクリップ · ダウンパーマ／ヒートパーマ用ペーパー · マグネティック ネックマウント — 実際に使ってみて良かったものだけを5つ。',
+    'home.r3Cta': 'おすすめを見る',
+
+    'games.kicker': 'ゲーム',
+    'games.h1': '開いてすぐ遊べる、<br><span class="g">無料のWeb釣りゲーム。</span>',
+    'games.lead': 'ABYSS — 3D船上ジギング · OVERCAST — 3Dバス釣り · BREAKWATER CARGO — 防波堤のクロダイ遠投釣り。釣りゲーム3本、ブラウザですぐにプレイ、インストール不要。',
+    'games.tipAria': 'ホーム画面に追加するヒント',
+    'games.tip': 'ブラウザをそのまま閉じると、<b>釣った魚やゲームの記録が消えてしまうことがあります。</b><b class="tip-em">「共有 → ホーム画面に追加」</b>してから、全画面でお楽しみください！',
+    'games.nowPlaying': 'NOW PLAYING',
+    'games.playNow': '今すぐプレイ',
+
+    'beauty.kicker': 'ビューティー＆サロン',
+    'beauty.h1': 'アイロンパーマ4コース、<br><span class="g">サロンアプリ3本。</span>',
+    'beauty.lead': 'アイロンパーマ講師 JOGUN — 基本を理解し、経験でひっくり返す。',
+    'beauty.portraitAlt': 'アイロンパーマ講師 JOGUN のモノクロポートレート',
+    'beauty.chip': 'アイロンパーマ講師',
+    'beauty.salonKicker': 'サロンアプリ',
+    'beauty.salonH': 'おひとりサロンのための、<br>3つの道具。',
+    'beauty.salonLead': '計算する、締める、数える。すべてブラウザで無料です。',
+    'salon.open': '開く',
+
+    'select.h1': '自分で使ってみて、<br><span class="g">おすすめします。</span>',
+    'select.leadHtml': 'ヒートパーマ用U字絶縁クリップ · ブルーインショア ルアーロッド · 根元パーマ用サイド押さえクリップ · ダウンパーマ／ヒートパーマ用ペーパー · マグネティック ネックマウント — 実際に使ってみて良かったものだけを<span id="sel-count">5選</span>。',
+    'select.count': '5選',
+    'select.view': '見る',
+    'select.note': 'このセクションの一部のリンクはアフィリエイトリンクで、ご購入時に少額の手数料を受け取ることがあります。',
+
+    'card.newWindow': '新しいウィンドウで開きます',
+    'card.screen': 'の画面',
+    'card.productImg': '商品画像',
+
+    'foot.collab': 'コラボ・バナーに関するお問い合わせ',
+    'foot.visits': '累計 <b id="visits-n">{n}</b> 回アクセス',
+
+    edu: {
+      tagline: '基本を理解し、\n経験でひっくり返す。',
+      lead: '同じ薬剤、同じアイロン、同じ技術。仕上がりの差は「原理を理解しているか」にあります。アイロンパーマ講師 JOGUNの4コース・アーカイブ。',
+      prep: 'ウィッグ1つ · アイロン · 三脚 · テールコーム · ピンセット',
+      cost: 'お問い合わせ時にご案内',
+      courses: [
+        { title: 'ベーシック講座',          desc: 'アイロン理論＋基本テクニック',            note: 'PDF資料付き' },
+        { title: 'マスタークラス（3回）',    desc: '診断から仕上げまで',                      note: 'ショートスタイルカット1作品含む' },
+        { title: '1:1個人レッスン（1〜2回）', desc: '1:1または2:1で応相談',                   note: 'ショートスタイルカット1作品含む' },
+        { title: '再教育講座（1回）',        desc: '以前に学んだ方のためのカスタム復習',        note: 'カスタム復習' }
+      ],
+      ctas: {
+        'edu-apply': 'クラスを申し込む',
+        'edu-dm': '@soowan_jg へお問い合わせ',
+        'edu-post': '講座案内を見る'
+      }
+    },
+    gameDesc: {
+      abyss: '水深・メタルジグ・ジャークの手応えを味わう3D船上ジギング',
+      overcast: '曇りの日のリザーバー、本物みたいなバス釣り',
+      'breakwater-cargo': '防波堤からカゴ仕掛けでクロダイを狙う3D遠投釣り'
+    },
+    salonDesc: {
+      mixlab: 'カラー剤の配合を計算するレシピツール',
+      zerobalance: 'おひとりサロンの売上・給与・税金の締め処理',
+      zerocount: 'バーコードで数える薬棚の棚卸し・発注'
+    },
+    selectTitle: {
+      'u-clip': 'ヒートパーマ用U字絶縁クリップ 10個入り',
+      s862ml: 'ブルーインショア ルアーロッド S862ML',
+      root: '根元パーマ・サイド押さえクリップ',
+      paper: 'ダウンパーマ／ヒートパーマ用ペーパー',
+      mount: 'マグネティック ネックマウント（スマホ用）'
+    }
+  }
+};

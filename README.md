@@ -1,8 +1,9 @@
-# JOGUN STUDIO — v9.7 · 딥 차콜 × 형광 라임 (2026-12-24)
+# JOGUN STUDIO — v9.8 · 딥 차콜 × 형광 라임 · KR/EN/JP (2026-12-25)
 
 `https://misterjogun-stack.github.io/jogun-studio/` — 아이롱펌 강사 `JOGUN` 의 무료 웹 낚시 게임 3종, 아이롱펌 교육, 살롱 앱, 추천템을 한 곳에 모은 홈페이지입니다.
 
-- **v9.7 (현재)** — 홈 `01 GAMES` 2×2 그리드의 **03번 `COMING SOON` 칸을 `BREAKWATER CARGO`**(`https://breakwater-cargo.vercel.app/` · `./thumbs/breakwater-cargo.webp` · GA `home-grid-breakwater`) 실 타일로 교체했습니다(`04`는 `COMING SOON` 유지). `#games`에는 `G·03 — 3D SURF CASTING` **BREAKWATER CARGO**(방파제에서 카고채비로 감성돔을 노리는 3D 원투낚시 · 이미지 왼쪽, `G·02 OVERCAST` 아래 48px 호흡)를 추가해 **낚시 게임 3종**(`ABYSS` → `OVERCAST` → `BREAKWATER CARGO`)이 됐고, 홈·`#games` 리드·`<meta>`·OG를 `낚시 게임 3종`으로 맞췄습니다. 홈 **`02 교육·앱 보기 ↗` · `03 추천템 보기 ↗`** 버튼도 `01 게임 보러가기 ↗`와 **똑같은 `.pill--lime`**(데스크톱 17px/700 · 패딩 16 32 16 34 · 2px `#C8FF2E` 테두리 + 라임 글로우 + 라임 글씨, 모바일 16px/700 · 높이 56px · 전폭, 호버·탭 시 라임 채움 + 다크 잉크)으로 통일했습니다. 모바일 170px 타일에서는 03번 칩 라벨이 `BREAKWATER PLAY`로 짧아집니다(`.chip-l`/`.chip-s`). 썸네일은 공식 OG가 없어 라이브 타이틀 화면(1600×1000)을 Playwright로 캡처해 960×600 webp로 크롭·최적화했습니다. Pretendard 서브셋 재생성 · WCAG AA 대비 실측 115개 타깃 통과.
+- **v9.8 (현재)** — **KR · EN · JP 3개 언어 전환**을 넣었습니다. 헤더 오른쪽 `▶ VOICE` 옆에 작은 **`KR | EN | JP`** 알약 스위처(활성 언어는 형광 라임 `#C8FF2E` 알약 + 다크 잉크, 높이 34px · 모바일 30px, 390px·360px 한 줄). 첫 방문에는 저장된 선택(`localStorage` `jogun_lang`) · `?lang=ko|en|ja` 쿼리 · `navigator.languages[0]` 순서로 언어를 정하고(`ja*` → ja · `en*` → en · 그 외 ko), 스위처를 누르면 **새로고침 없이** 4개 뷰(`/`, `#games`, `#beauty`, `#select`)의 모든 문구 · `<html lang>` · `document.title` 이 즉시 바뀌고 `localStorage` 에 저장됩니다. 문구 사전은 **`i18n.js`**(`window.JOGUN_I18N` — 평면 키 + `edu` · `gameDesc` · `salonDesc` · `selectTitle`), static 문구는 HTML 의 `data-i18n` / `data-i18n-html` / `data-i18n-aria|alt|title` 속성으로 연결됩니다. 브랜드명(`JOGUN STUDIO`, `ABYSS`, `OVERCAST`, `BREAKWATER CARGO`, `Mix lab`, `ZeroBalance`, `ZEROCOUNT`, `JOGUN SELECT`, `@jogun.studio`, `@soowan_jg`)·경로·외부 링크·제휴 링크·GA4(`select_content` `content_id`, `item_name` 은 언어와 무관하게 한국어 원문 유지) 그대로. 일본어는 **Noto Sans JP**(Google Fonts, `display=swap`, ja 일 때만 요청) + `Hiragino Kaku Gothic ProN` · `Yu Gothic` 폴백, 한국어 Pretendard 서브셋은 손대지 않았습니다. 금지어 0건 · 3개 언어 4개 뷰 × 1440/390/360 검증 · WCAG AA 대비 123개 타깃(언어별) 통과.
+- **v9.7** — 홈 `01 GAMES` 2×2 그리드의 **03번 `COMING SOON` 칸을 `BREAKWATER CARGO`**(`https://breakwater-cargo.vercel.app/` · `./thumbs/breakwater-cargo.webp` · GA `home-grid-breakwater`) 실 타일로 교체했습니다(`04`는 `COMING SOON` 유지). `#games`에는 `G·03 — 3D SURF CASTING` **BREAKWATER CARGO**(방파제에서 카고채비로 감성돔을 노리는 3D 원투낚시 · 이미지 왼쪽, `G·02 OVERCAST` 아래 48px 호흡)를 추가해 **낚시 게임 3종**(`ABYSS` → `OVERCAST` → `BREAKWATER CARGO`)이 됐고, 홈·`#games` 리드·`<meta>`·OG를 `낚시 게임 3종`으로 맞췄습니다. 홈 **`02 교육·앱 보기 ↗` · `03 추천템 보기 ↗`** 버튼도 `01 게임 보러가기 ↗`와 **똑같은 `.pill--lime`**(데스크톱 17px/700 · 패딩 16 32 16 34 · 2px `#C8FF2E` 테두리 + 라임 글로우 + 라임 글씨, 모바일 16px/700 · 높이 56px · 전폭, 호버·탭 시 라임 채움 + 다크 잉크)으로 통일했습니다. 모바일 170px 타일에서는 03번 칩 라벨이 `BREAKWATER PLAY`로 짧아집니다(`.chip-l`/`.chip-s`). 썸네일은 공식 OG가 없어 라이브 타이틀 화면(1600×1000)을 Playwright로 캡처해 960×600 webp로 크롭·최적화했습니다. Pretendard 서브셋 재생성 · WCAG AA 대비 실측 115개 타깃 통과.
 - **v9.6** — 홈 `01 GAMES` 미디어를 **2×2 게임 그리드**로 바꿨습니다(`.row-media.hgrid` · `.htile`). 1번 칸은 **ABYSS**(`./thumbs/abyss-v2.webp` → `https://abyss-jigging.vercel.app/` 새 창 · GA `home-grid-abyss`), 2번 칸은 **OVERCAST**(`./thumbs/overcast.webp` → `https://overcast-bass.vercel.app/` 새 창 · GA `home-grid-overcast`) — 두 타일 모두 하단 얇은 다크 그라데이션(`.htile-shade`)과 작은 `ABYSS PLAY` / `OVERCAST PLAY` 칩(`.media-chip`), 왼쪽 위 `01`/`02` 번호 배지. 3·4번 칸은 클릭되지 않는 **`COMING SOON`** 비활성 타일(`#14171B` · `1px dashed rgba(255,255,255,.14)` · `03`/`04` + `COMING SOON`). 그리드 간격 데스크톱 `12px` · 모바일 `10px`, 타일 16:10, 가로 오버플로 0. `01` 행의 **`게임 보러가기 ↗`** 버튼은 **형광 라임 `#C8FF2E` 2px 테두리 + 라임 글로우 + 17px/700 라임 글씨**(모바일 16px/700 · 전폭)로 가장 눈에 띄는 CTA(`.pill--lime`, 호버·탭 시 라임 채움 + 다크 잉크)이고, `02`·`03` 보조 버튼은 기존 차콜 톤이었습니다(v9.7에서 `02`·`03`도 같은 라임 스타일로 통일). 설명 문구·GA `content_id`·히어로·금지어 0건 등 v9.5.1 상태는 모두 유지.
 - **v9.5.1** — 히어로 카드 배경에 깔려 있던 장식용 곡선 스트라이프(`.hero-panel:before` 의 `repeating-radial-gradient`)를 제거해 **민무늬 딥 차콜 패널**(`#181B1F`)로 정리하고, 히어로 로고를 **프레임리스**로 바꿨습니다(`assets/jogun-logo-hero.webp` — `jogun-logo-v2.png` 에서 어두운 사각 배경을 투명하게 빼낸 글자만의 로고 · `dev/make_logo_hero.py`). `.emblem` 의 둥근 사각 프레임·`border-radius`·`box-shadow` 와 로고 밑 타원 그림자(`.emblem-wrap:after`)를 없애고, 로고 주변 여백(데스크톱·모바일 `.emblem-wrap` 패딩/간격, `.hero-in` 간격·패딩)을 넓혔습니다. 상단 배지·파비콘·OG 는 기존 `jogun-logo-v2.png` 그대로.
 - **v9.5** — v9.4(`4622034`)의 레이아웃·구성은 그대로 두고 색을 **딥 차콜 × 형광 라임**(`theme3-charcoal-lime`)으로 바꿨습니다. 같은 배포에서 `GAMES` 를 낚시 게임 2종(`ABYSS` · `OVERCAST`)으로 정리하고, 두 게임을 **피처 2장 쇼케이스**로 다시 배치했습니다.
@@ -49,6 +50,7 @@
 jogun-studio-gazu/
 ├─ index.html              배포용 (앱 스크립트 난독화) ← dev/build.py 산출물
 ├─ games.js                ★ 데이터: JOGUN_CONTACT · JOGUN_VOICE · JOGUN_EDU · JOGUN_SELECT · GAMES
+├─ i18n.js                 ★ 다국어 문구 사전 (v9.8): window.JOGUN_I18N — ko · en · ja
 ├─ assets/
 │   ├─ jogun-logo-v2.png         공식 메탈 로고 배지 (JOGUN 실버 + STUDIO 네온 라임 · 512×512 라운드스퀘어 · 내비 `.brand-mark`)
 │   ├─ jogun-logo-hero.webp      히어로 전용 프레임리스 로고 (배경 투명 · 글자만 크롭 910×698 = 455×349 @2x) ← dev/make_logo_hero.py
@@ -61,7 +63,7 @@ jogun-studio-gazu/
 ├─ thumbs/*.webp            카드 키아트 (ABYSS = thumbs/abyss-v2.webp · OVERCAST = thumbs/overcast.webp · BREAKWATER CARGO = thumbs/breakwater-cargo.webp · 960×600)
 ├─ games/                   게임 번들 (아직 목록에 없는 ar-strike.html 보호 빌드 · fencing · sheep-fence 포함)
 ├─ src/index.src.html       읽기 쉬운 원본 → dev/build.py 로 index.html 생성
-├─ dev/                     build.py · build_fonts.py · obfuscate.js · obf.json · make_og.py · verify_v9.py · verify_v95_contrast.py (저장소 미포함)
+├─ dev/                     build.py · build_fonts.py · obfuscate.js · obf.json · make_og.py · verify_v9.py · verify_v95_contrast.py · verify_v98_i18n.py (저장소 미포함)
 ├─ shots/                   검증 스크린샷 (저장소 미포함)
 └─ .gitignore               dev/ · src/ · shots/ · deploy.* 는 저장소에 안 올라감
 ```
@@ -71,6 +73,7 @@ jogun-studio-gazu/
 - **게임 추가·제거**: `games.js` 의 `GAMES` 배열 (`id, title, cat, tag, desc, thumb, url, source`). `cat: 'games'` 항목이 `#games` 의 피처 카드가 됩니다 — **첫 번째 = `G·01` ABYSS(이미지 왼쪽)**, 그다음부터 `G·02`(이미지 오른쪽 반전) · `G·03`(이미지 왼쪽) … 번갈아 이어집니다. `cat: 'salon'` 은 `#beauty` 의 02 SALON APPS 3열(`.cards3`). 내린 게임은 `games.js` 의 «내림 (v9.5)» 주석 블록에 있습니다.
 - **EDUCATION 문구·과정·CTA**: `games.js` 의 `JOGUN_EDU` (`eyebrow, title, tagline, lead, courses[], prep, cost, ctas[]`).
 - **JOGUN SELECT 아이템·링크·사진**: `games.js` 의 `JOGUN_SELECT` (`items[]` — `id, tag, title, img, url`, 선택 `alt`, `disclaimer`).
+- **다국어 문구 (v9.8)**: `i18n.js` 의 `ko` · `en` · `ja` 세 덩어리에 같은 키를 함께 넣습니다. 정적 문구는 `src/index.src.html` 의 해당 요소에 `data-i18n="키"`(텍스트) · `data-i18n-html="키"`(`<br>`·`<span class="g">` 포함) · `data-i18n-aria|alt|title="키"` 를 달고, 게임·교육·살롱 앱·추천템의 en/ja 는 `edu` · `gameDesc` · `salonDesc` · `selectTitle` 에서 덮어씁니다(빠진 항목은 `games.js` 값). 링크는 `?lang=ko|en|ja` 로 바로 열어볼 수 있습니다.
 - **보이스 인사 교체**: `assets/jogun-voice-intro.mp3` 파일만 바꾸면 됩니다.
 - **링크 공유**: 게임용 `https://misterjogun-stack.github.io/jogun-studio/#games` · 미용·교육용 `https://misterjogun-stack.github.io/jogun-studio/#beauty` · 홈은 주소 그대로.
 - **디자인 색 바꾸기**: `src/index.src.html` 의 `:root` 토큰(`--white · --panel · --panel-2 · --panel-3 · --ink · --gray-h · --gray · --gray-l · --line · --sea`)과 각 규칙의 색 값. v9.5 값은 `/workspace/jogun-mockups/v9-colors/theme3-charcoal-lime/theme.css` 와 1:1.
@@ -87,6 +90,9 @@ jogun-studio-gazu/
   python3 dev/verify_v9.py --live          # 라이브 검증 + 캡처 (shots/live-v95-lime-*.png)
   python3 dev/verify_v95_contrast.py       # WCAG AA 대비 실측 (로컬)
   python3 dev/verify_v95_contrast.py --live  # WCAG AA 대비 실측 (라이브 · shots/v95-qa/contrast-report.json)
+  python3 dev/verify_v95_contrast.py --live --lang=ja   # 특정 언어로 대비 실측 (ko|en|ja)
+  python3 dev/verify_v98_i18n.py           # v9.8 다국어 검증 (자동 감지 · ?lang · 스위처 · localStorage · 3언어×4뷰×3폭)
+  python3 dev/verify_v98_i18n.py --live    # 라이브 검증 + 캡처 (shots/live-v98-*.png)
   ```
   라이브 검증은 세션 플래그(`jogun-studio:visits-counted`)로 Tallywire `hit` 을 부르지 않아 방문자 수를 올리지 않습니다(운영 카운터는 그대로 활성).
 
@@ -103,6 +109,7 @@ git push origin main       # GitHub Pages(misterjogun-stack.github.io/jogun-stud
 
 ## 이전 버전 기록 (요약)
 
+- **v9.8** — KR/EN/JP 언어 전환(`i18n.js` · 헤더 `KR | EN | JP` 스위처 · 자동 감지 · `?lang=` · `localStorage` `jogun_lang`) · Noto Sans JP(ja 전용) · 4개 뷰 전체 번역 · 검증 `dev/verify_v98_i18n.py`.
 - **v9.7** — 홈 `01 GAMES` 2×2 그리드 03번 = **BREAKWATER CARGO**(`https://breakwater-cargo.vercel.app/` · 새 창 · GA `home-grid-breakwater` · `thumbs/breakwater-cargo.webp` 960×600 · 04 `COMING SOON` 유지) · `#games` **낚시 게임 3종**(ABYSS G·01 → OVERCAST G·02 → BREAKWATER CARGO G·03) · 홈 01·02·03 버튼 모두 `.pill--lime` 통일 · 문구·메타·OG `3종` · Pretendard 서브셋 재생성.
 - **v9.6** — 홈 `01 GAMES` 2×2 그리드(ABYSS 01 · OVERCAST 02 · COMING SOON 03/04, gap 12/10px) · `게임 보러가기 ↗` 형광 라임 #C8FF2E 2px 테두리 + 글로우 + 17px/700 라임 글씨 CTA(`.pill--lime`, 모바일 16px 전폭).
 - **v9.5.1** — 히어로 배경 곡선 스트라이프 제거(민무늬 `#181B1F`) · 히어로 로고 프레임리스(`jogun-logo-hero.webp`, 사각 배경/테두리/그림자 제거) · 로고 주변 여백 확대.
