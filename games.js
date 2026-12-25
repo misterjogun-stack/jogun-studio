@@ -15,6 +15,7 @@
       · tag     : 카드 위 작은 영문 라벨 (예: 'AR SHOOTER')
       · desc    : 카드 아래 한 줄 부제 (짧게)
       · thumb   : 카드 이미지 (16:10 권장 · 960×600)
+      · preview : (선택) #games 피처 카드에서 자동 재생되는 루프 미리보기 영상 (960×600 · H.264 · 무음 · 6~7초 · ~1.5MB 이하)
       · url     : https://…  → 새 창에서 열림 / ./games/… → 이 사이트에 포함된 게임
       · source  : 'local' | 'external'  (external = 새 창에서 열리는 외부 앱)
       · GAMES 의 games 항목이 #games 뷰의 피처 카드(.feat)가 됩니다.
@@ -80,6 +81,7 @@ window.GAMES = [
     tag: '3D JIGGING',
     desc: '수심·메탈지그·저킹 손맛의 3D 선상 지깅',
     thumb: './thumbs/abyss-v2.webp',
+    preview: './assets/video/abyss-preview.mp4',
     url: 'https://abyss-jigging.vercel.app/',
     source: 'external'
   },
@@ -90,6 +92,7 @@ window.GAMES = [
     tag: '3D BASS FISHING',
     desc: '흐린 날 저수지, 진짜 같은 배스 낚시',
     thumb: './thumbs/overcast.webp',
+    preview: './assets/video/overcast-preview.mp4',
     url: 'https://overcast-bass.vercel.app/',
     source: 'external'
   },
