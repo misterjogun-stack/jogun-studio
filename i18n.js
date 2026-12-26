@@ -23,6 +23,7 @@ window.JOGUN_I18N = {
     'lang.ko': '한국어',
     'lang.en': 'English',
     'lang.ja': '日本語',
+    'visits.aria': '누적 {n}명 방문',
 
     'voice.aria': 'JOGUN 목소리 환영 인사 듣기',
     'voice.title': 'JOGUN 목소리 환영 인사',
@@ -111,6 +112,7 @@ window.JOGUN_I18N = {
     'lang.ko': 'Korean',
     'lang.en': 'English',
     'lang.ja': 'Japanese',
+    'visits.aria': 'Total {n} visits',
 
     'voice.aria': 'Play JOGUN\'s voice greeting',
     'voice.title': 'JOGUN\'s voice greeting',
@@ -234,6 +236,7 @@ window.JOGUN_I18N = {
     'lang.ko': '韓国語',
     'lang.en': 'English',
     'lang.ja': '日本語',
+    'visits.aria': '累計 {n} 回アクセス',
 
     'voice.aria': 'JOGUNの声であいさつを再生',
     'voice.title': 'JOGUNの声のあいさつ',
