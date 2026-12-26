@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════════════════════
-   JOGUN STUDIO · 다국어 문구 사전 (i18n) — v9.8 (2026-12-25)
+   JOGUN STUDIO · 다국어 문구 사전 (i18n) — v9.8 (2026-12-25) · v10.2 홈 게임 타일 장르 태그(home.genre*) 추가
    KR(ko) · EN(en) · JP(ja)
 
    ─ index.html 의 app 스크립트가 이 사전(window.JOGUN_I18N)을 읽어 화면 문구를 바꿉니다.
@@ -48,8 +48,11 @@ window.JOGUN_I18N = {
     'home.tileOvercastAlt': 'OVERCAST — 흐린 날 저수지와 가을 나무, OVERCAST 로고 키아트',
     'home.tileBreakwaterAria': 'BREAKWATER CARGO — 지금 플레이하기 (새 창에서 열기)',
     'home.tileBreakwaterAlt': 'BREAKWATER CARGO — 노을 진 방파제와 붉은 등대, BREAKWATER CARGO 타이틀 키아트',
+    'home.genreAbyss': '선상 지깅',
+    'home.genreOvercast': '배스 낚시',
+    'home.genreBreakwater': '방파제 원투',
     'home.soon': 'COMING SOON',
-    'home.soonAria': '04 — COMING SOON, 준비 중',
+    'home.soonAria': 'COMING SOON, 준비 중',
 
     'home.r1Title': '설치 없이 바로 켜는,<br>무료 웹 낚시 게임.',
     'home.r1Desc': 'ABYSS — 3D 선상 지깅 · OVERCAST — 3D 배스 낚시 · BREAKWATER CARGO — 방파제 감성돔 원투낚시. 낚시 게임 3종, 브라우저에서 바로 플레이, 설치 없음.',
@@ -137,8 +140,11 @@ window.JOGUN_I18N = {
     'home.tileOvercastAlt': 'OVERCAST key art — an overcast reservoir and autumn trees with the OVERCAST logo',
     'home.tileBreakwaterAria': 'BREAKWATER CARGO — play now (opens in a new window)',
     'home.tileBreakwaterAlt': 'BREAKWATER CARGO key art — a breakwater at sunset with a red lighthouse and the BREAKWATER CARGO title',
+    'home.genreAbyss': 'Jigging',
+    'home.genreOvercast': 'Bass',
+    'home.genreBreakwater': 'Breakwater',
     'home.soon': 'COMING SOON',
-    'home.soonAria': '04 — COMING SOON, in preparation',
+    'home.soonAria': 'COMING SOON, in preparation',
 
     'home.r1Title': 'No install needed.<br>Free web fishing games.',
     'home.r1Desc': 'ABYSS — 3D boat jigging · OVERCAST — 3D bass fishing · BREAKWATER CARGO — breakwater black porgy surf casting. Three fishing games, playable right in your browser, no install needed.',
@@ -261,8 +267,11 @@ window.JOGUN_I18N = {
     'home.tileOvercastAlt': 'OVERCAST キービジュアル — 曇りの日のリザーバーと秋の木々、OVERCASTロゴ',
     'home.tileBreakwaterAria': 'BREAKWATER CARGO — 今すぐプレイ（新しいウィンドウで開きます）',
     'home.tileBreakwaterAlt': 'BREAKWATER CARGO キービジュアル — 夕焼けの防波堤と赤い灯台、BREAKWATER CARGOのタイトル',
+    'home.genreAbyss': 'ジギング',
+    'home.genreOvercast': 'バス釣り',
+    'home.genreBreakwater': '防波堤',
     'home.soon': '準備中',
-    'home.soonAria': '04 — COMING SOON、準備中',
+    'home.soonAria': 'COMING SOON、準備中',
 
     'home.r1Title': '開いてすぐ遊べる、<br>無料のWeb釣りゲーム。',
     'home.r1Desc': 'ABYSS — 3D船上ジギング · OVERCAST — 3Dバス釣り · BREAKWATER CARGO — 防波堤のクロダイ遠投釣り。釣りゲーム3本、ブラウザですぐにプレイ、インストール不要。',
