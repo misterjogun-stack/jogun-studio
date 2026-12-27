@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════════════════════
-   JOGUN STUDIO · 다국어 문구 사전 (i18n) — v9.8 (2026-12-25) · v10.2 홈 게임 타일 장르 태그(home.genre*) 추가
+   JOGUN STUDIO · 다국어 문구 사전 (i18n) — v9.8 (2026-12-25) · v10.2 홈 게임 타일 장르 태그(home.genre*) · v10.4 홈 화면에 추가 경고 배너(warn.*) 추가
    KR(ko) · EN(en) · JP(ja)
 
    ─ index.html 의 app 스크립트가 이 사전(window.JOGUN_I18N)을 읽어 화면 문구를 바꿉니다.
@@ -73,8 +73,11 @@ window.JOGUN_I18N = {
     'games.kicker': 'GAMES',
     'games.h1': '설치 없이 바로 켜는,<br><span class="g">무료 웹 낚시 게임.</span>',
     'games.lead': 'ABYSS — 3D 선상 지깅 · OVERCAST — 3D 배스 낚시 · BREAKWATER CARGO — 방파제 감성돔 원투낚시. 낚시 게임 3종, 브라우저에서 바로 플레이, 설치 없음.',
-    'games.tipAria': '홈 화면에 추가 안내',
-    'games.tip': '브라우저로 그냥 닫으면 <b>잡은 물고기·게임 기록이 사라질 수 있어요.</b> <b class="tip-em">\'공유 → 홈 화면에 추가\'</b> 후 전체화면으로 즐겨 주세요!',
+    'warn.aria': '홈 화면에 추가 경고',
+    'warn.title': '홈 화면에 추가해서 플레이하세요',
+    'warn.body': '인스타·카톡 앱 안에서 그냥 열면 <b class="hswarn-em">잡은 도감·기록이 날아갈 수 있어요!</b> 사파리·크롬으로 열어 <b class="hswarn-key">[홈 화면에 추가]</b>로 저장해 두세요.',
+    'warn.tipIos': '⋯/공유 → 홈 화면에 추가',
+    'warn.tipAnd': '⋮ → 홈 화면에 추가 / 앱 설치',
     'games.nowPlaying': 'NOW PLAYING',
     'games.playNow': '지금 플레이하기',
 
@@ -165,8 +168,11 @@ window.JOGUN_I18N = {
     'games.kicker': 'GAMES',
     'games.h1': 'No install needed.<br><span class="g">Free web fishing games.</span>',
     'games.lead': 'ABYSS — 3D boat jigging · OVERCAST — 3D bass fishing · BREAKWATER CARGO — breakwater black porgy surf casting. Three fishing games, playable right in your browser, no install needed.',
-    'games.tipAria': 'Add to Home Screen tip',
-    'games.tip': 'If you just close the browser tab, <b>the fish you caught and your game records can disappear.</b> Tap <b class="tip-em">\'Share → Add to Home Screen\'</b> and then play in full screen!',
+    'warn.aria': 'Add to Home Screen warning',
+    'warn.title': 'Add to Home Screen to save your catch log',
+    'warn.body': 'Playing inside Instagram or in-app browsers can <b class="hswarn-em">wipe your fish log &amp; progress.</b> Open in Safari/Chrome and tap <b class="hswarn-key">Add to Home Screen</b>.',
+    'warn.tipIos': '⋯/Share → Add to Home Screen',
+    'warn.tipAnd': '⋮ → Add to Home Screen / Install app',
     'games.nowPlaying': 'NOW PLAYING',
     'games.playNow': 'Play now',
 
@@ -292,8 +298,11 @@ window.JOGUN_I18N = {
     'games.kicker': 'ゲーム',
     'games.h1': '開いてすぐ遊べる、<br><span class="g">無料のWeb釣りゲーム。</span>',
     'games.lead': 'ABYSS — 3D船上ジギング · OVERCAST — 3Dバス釣り · BREAKWATER CARGO — 防波堤のクロダイ遠投釣り。釣りゲーム3本、ブラウザですぐにプレイ、インストール不要。',
-    'games.tipAria': 'ホーム画面に追加するヒント',
-    'games.tip': 'ブラウザをそのまま閉じると、<b>釣った魚やゲームの記録が消えてしまうことがあります。</b><b class="tip-em">「共有 → ホーム画面に追加」</b>してから、全画面でお楽しみください！',
+    'warn.aria': 'ホーム画面に追加の注意',
+    'warn.title': 'ホーム画面に追加して<br>プレイしてください',
+    'warn.body': 'SNSアプリ内のブラウザで開くと、<b class="hswarn-em">図鑑や記録が消えることがあります。</b>Safari・Chromeで開き<b class="hswarn-key">「ホーム画面に追加」</b>で保存してください。',
+    'warn.tipIos': '⋯/共有 → ホーム画面に追加',
+    'warn.tipAnd': '⋮ → ホーム画面に追加 / アプリを追加',
     'games.nowPlaying': 'NOW PLAYING',
     'games.playNow': '今すぐプレイ',
 

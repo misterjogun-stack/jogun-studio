@@ -1,7 +1,8 @@
-# JOGUN STUDIO — v10.3 · 딥 차콜 × 형광 라임 · KR/EN/JP · 게임 미리보기 영상 · 헤더 방문자 뱃지 (2026-12-27)
+# JOGUN STUDIO — v10.4 · 딥 차콜 × 형광 라임 · 홈 화면 추가 경고 배너 · KR/EN/JP · 헤더 방문자 뱃지 (2026-12-27)
 
 `https://misterjogun-stack.github.io/jogun-studio/` — 아이롱펌 강사 `JOGUN` 의 무료 웹 낚시 게임 3종, 아이롱펌 교육, 살롱 앱, 추천템을 한 곳에 모은 홈페이지입니다.
 
+- **v10.4 (홈 화면에 추가 경고 배너)** — 사용자 요청 "그리고 홈페이지에 홈화면 추가해서 안하면 잡은 도감 날아갈수 있다고 딱 선명하게 해줘 눈에 잘뛰게"로, 홈 화면에 추가하지 않으면 잡은 도감·기록이 날아갈 수 있다는 경고를 **다크 앰버 카드(.hswarn)**로 크게 넣었습니다. ① **배치** — 홈(`/`)은 **히어로 패널 상단, `KR|EN|JP` 스위처 바로 아래(`#warn-home`)** — 스크롤 없이 첫 화면(390×844 에서 y 152~317, 1440×900 에서 180~304)에 바로 보이고, `#games` 는 **뷰 맨 위, 언어 스위처 아래·제목(`sub-head`) 바로 위(`#warn-games`)** — 옛 `.tip` 안내 바를 교체. ② **디자인** — 다크 앰버 그라데이션 카드(`#261E0A→#1C1607`) + **`#FFD43B` 2px 테두리·7px(모바일 6px) 왼쪽 액센트 바** + 앰버 글로우, 앰버 ⚠ 아이콘 배지(36px/모바일 30px) · **굵은 제목 `#FFD43B` 17px/800(모바일 15px)** · 본문 `#F5F7F8` 14px/600(모바일 12px)에 핵심 **`잡은 도감·기록이 날아갈 수 있어요!` 는 형광 라임 `#C8FF2E` 800**, `[홈 화면에 추가]` 는 앰버 800 · 아래에 **항상 보이는 1줄 팁** — `iPhone ⋯/공유 → 홈 화면에 추가` · `Android ⋮ → 홈 화면에 추가 / 앱 설치`(OS 알약 `#FFE08A`). 핵심 경고 문구는 접히지 않고 항상 바로 보입니다. ③ **KR/EN/JP 3개 국어** — `i18n.js` 에 `warn.aria` · `warn.title` · `warn.body` · `warn.tipIos` · `warn.tipAnd` 5키 추가(옛 `games.tip*` 2키 교체) · `i18n.js?v=1040`. KR `홈 화면에 추가해서 플레이하세요` / EN `Add to Home Screen to save your catch log` / JP `ホーム画面に追加してプレイしてください`. ④ **Pretendard 서브셋 재생성**(`dev/build_fonts.py` — 503→593자, 새 글자 `카톡·크롬`·`⋯` 포함 · `?v=1040` 캐시 무력화). ⑤ 그대로 — 홈 01 GAMES 2×2 타일·장르 알약·라임 CTA · `#games` 피처 3종(Cloudflare 링크 · 미리보기 영상) · 살롱 앱(`#beauty`) · JOGUN SELECT · 헤더 방문자 뱃지 · GA4 `GTM-P8JQVBX9`. ⑥ 검증 `verify_v9.py` **232/232** · `verify_v98_i18n.py` **1008/1008** · `verify_v99_video.py` **144/144** · `verify_v95_contrast.py` AA 실패 0 (135 타깃 · 경고 배너 12타깃 worst-case 9.18~16.07:1 · ko/en/ja 각각).
 - **v10.3 (게임 링크 3종 Cloudflare 교체)** — 사용자 요청 "카고랑 다른것도 옮기고 한번에 버튼새주소로 교체하는게 안좋아?"로 낚시 게임 3종을 Vercel 에서 **Cloudflare Workers Static Assets** 로 옮긴 뒤 홈페이지 링크를 새 주소로 한 번에 바꿨습니다. ① `games.js` `GAMES` 의 `url` 3개 + 홈 `01 GAMES` 2×2 타일 `a.htile` 의 `href` 3개 — `ABYSS` `https://abyss-web.misterjogun.workers.dev/` · `OVERCAST` `https://overcast-bass.misterjogun.workers.dev/` · `BREAKWATER CARGO` `https://breakwater-cargo.misterjogun.workers.dev/` (기존 `*.vercel.app` 주소에서 교체). ② `games.js` 내용이 바뀌어 캐시 무력화 `games.js?v=991` → `games.js?v=1030` (i18n.js·미리보기 mp4 `?v=991` 은 그대로). ③ 그대로 — 디자인·레이아웃·문구·`KR|EN|JP`·Tallywire 방문자 뱃지·미리보기 영상·GA4 `GTM-P8JQVBX9`·장르 라벨(v10.2)·`target="_blank" rel="noopener noreferrer"`·살롱 앱(`dye-calc`·`zerobalance-salon`·`zerocount`) 링크. ④ 검증 `verify_v9.py` **218/218** · `verify_v98_i18n.py` **1008/1008** · `verify_v99_video.py` **144/144** · `verify_v95_contrast.py` AA 실패 0 (구 Vercel 주소를 하드코딩해 기대하던 3개 테스트 스크립트는 새 주소로 갱신).
 - **v10.2 (홈 게임 타일 장르 태그)** — 사용자 피드백 "이렇게 있으면 헷갈려서"(`attachments/2026-12-26/IMG_6381-295e0238eeed473c8ebe7bd9b4b7d824.jpg` — 홈 `01 GAMES` 2×2 카드 왼쪽 위 `01`·`02`·`03` 숫자 배지가 바로 아래 `01` 섹션 번호와 겹쳐 어떤 게임인지 헷갈림)로 숫자 배지를 **다국어 장르 태그 알약(`.htile-genre`)**으로 바꿨습니다. ① **ABYSS → `선상 지깅`**(EN `Jigging` · JP `ジギング`) · **OVERCAST → `배스 낚시`**(EN `Bass` · JP `バス釣り`) · **BREAKWATER CARGO → `방파제 원투`**(EN `Breakwater` · JP `防波堤`) — `i18n.js` 에 `home.genreAbyss` · `home.genreOvercast` · `home.genreBreakwater` 3키 추가, 스크립트 캐시 갱신 `i18n.js?v=1020`. ② **4번 `COMING SOON` 타일의 `04` 번호 제거** — `COMING SOON`(JA `準備中`) 한 줄만 남기고 `aria-label` 도 `COMING SOON, 준비 중`(`home.soonAria`). ③ 스타일 — 데스크톱은 다크 반투명 알약(`rgba(8,10,12,.76)` · blur 6px · 999px · inset 헤어라인)에 5px **라임 점** + 흰 글씨 `#F5F7F8` 700 · 10.5px · 높이 22px · top/left 8px. 모바일 390×844(타일 170×106px)는 게임 로고를 가리지 않도록 라임 점을 빼고 9px · 높이 18px · top/left 4px 로 축소(폭 KR 46~54px · EN 36~66px · JP 39~48px) — ABYSS 스우시 · OVERCAST · BREAKWATER CARGO 워드마크와 겹침 0. 하단 `ABYSS PLAY` · `OVERCAST PLAY` · `BREAKWATER PLAY` 칩은 그대로. ④ WCAG AA 실측 125개 텍스트 타깃 통과(장르 알약 3개 worst-case 16.18 · 15.15 · 12.15:1). ⑤ 그대로 — v10.1 헤더 방문자 알약 `● 2,971` · 4개 뷰 `KR | EN | JP` 스위처 · Tallywire · GA4 `GTM-P8JQVBX9` · `#games` 미리보기 영상(`games.js?v=991`) · 푸터 1줄. 검증 `verify_v9.py` **218/218** · `verify_v98_i18n.py` **1008/1008** · `verify_v99_video.py` **144/144** · `verify_v95_contrast.py` AA 실패 0.
 - **v10.1 (방문자 수 ↔ 언어 스위처 자리 교체)** — 사용자 요청 "방문자 숫자 크기가 넘크다 ㅋㅋㅋ방문자 자리랑 언어변환 자리랑 바꾸자 ㅋㅋ"로 두 자리를 맞바꿨습니다. ① **방문자 수는 상단 고정 헤더 오른쪽 `▶ VOICE` 왼쪽**으로 — 아주 작고 깔끔한 1줄 알약 `● 2,831`(**6px 맥박 라임 점 `visitsPing` + 숫자만** · tabular-nums **12.5px/700**(모바일 12px) · 라임 헤어라인 `rgba(200,255,46,.38)` · 다크 표면 `#1E2228` · 높이 30px(모바일 28px)). 전체 문구는 화면에 쓰지 않고 접근성용 `aria-label` · `title` 로만 — KR `누적 2,831명 방문` · EN `Total 2,831 visits` · JP `累計 2,831 回アクセス`(i18n.js 에 `visits.aria` 키 3개 추가 · `i18n.js?v=1010`). 헤더에 있으니 4개 뷰 모두에서 보입니다(다른 뱃지·푸터 중복 없음). ② **`KR | EN | JP` 스위처는 홈(`/`) 히어로 패널 최상단 중앙(`.hero-lang`)**으로 — 활성 언어는 형광 라임 알약, 알약 높이 46px · 버튼 40px(모바일 42/36px, 360px 48px 폭) 탭 영역. `#games` · `#beauty` · `#select` 에서도 언어를 바꿀 수 있게 **각 하위 뷰 맨 위 중앙(`.sub-lang`)**에 같은 스위처를 두었고 버튼 4그룹(12개)은 `applyLang()` 이 `aria-pressed` 를 함께 맞춥니다. ③ 그대로인 것 — Tallywire 호출·세션 로직(`hit` 세션당 1회 · 새로고침 `get` · 라우트 이동 0회 · 장애 시 숨김) · KR/EN/JP 자동 감지·`?lang=`·`localStorage.jogun_lang`·Noto Sans JP · GA4 `GTM-P8JQVBX9` · `#games` 미리보기 영상(`games.js?v=991` 그대로) · 푸터 1줄. 검증 `verify_v9.py` · `verify_v98_i18n.py` · `verify_v99_video.py` · `verify_v95_contrast.py`(헤더 뱃지 숫자 대비 타깃) 갱신 · 로컬 4종 전부 통과(213/213 · 981/981 · 144/144 · AA 실패 0).
@@ -25,14 +26,14 @@
   - **인물 컷아웃**(`#beauty` · 홈 `02 BEAUTY & SALON`): 흑백 인물 원본이 어두워 사라지지 않도록 스튜디오 스포트라이트 그라데이션 타일 위에 올림(`.row-media.is-cut`).
   - **상품 사진**(홈 `03 JOGUN SELECT` · `#select` 5 PICKS): 흰 배경 사진이 다크 위에서 깨지지 않도록 **흰 타일** 유지(`.row-media.is-pad` · `.sel-media`).
 - `<meta name="theme-color" content="#101214">` · Pretendard 한글 서브셋(400/500/600/700/800) 투톤 대형 산세리프 타이틀 · 18~28px 라운드 · 넉넉한 여백.
-- WCAG 2.1 AA 대비 실측 **125개 텍스트 타깃 통과** (최소 worst-case **4.68:1**, v10.2 장르 태그 알약 3개 포함).
+- WCAG 2.1 AA 대비 실측 **135개 텍스트 타깃 통과** (최소 worst-case **4.68:1**, v10.2 장르 태그 알약 3개 · v10.4 홈 화면에 추가 경고 배너 12개 타깃 — worst-case **9.18~16.07:1** 포함 · ko/en/ja 각각).
 
 ## 화면 구성 — 해시 라우터(JS SPA) 4개 뷰
 
 | 해시 | 화면 | 내용 |
 |---|---|---|
-| `#home` (기본, 해시 없음) | 게이트웨이 | 히어로(투톤 타이틀 **"낮엔 머리 자르고, / 밤엔 게임 만듭니다."** + 라임/차콜 알약 2개 + 메탈 엠블럼) → `01 GAMES`(2×2 게임 그리드 — 장르 태그 `선상 지깅` ABYSS · `배스 낚시` OVERCAST · `방파제 원투` BREAKWATER CARGO + `COMING SOON` + 라임 `게임 보러가기 ↗`) → `02 BEAUTY & SALON`(라임 `교육·앱 보기 ↗`) → `03 JOGUN SELECT`(라임 `추천템 보기 ↗`) 지그재그 3행 |
-| `#games` | 게임만 100% | 안내 바 `📱 브라우저로 그냥 닫으면 잡은 물고기·게임 기록이 사라질 수 있어요. '공유 → 홈 화면에 추가' 후 전체화면으로 즐겨 주세요!` → **피처 3장 쇼케이스** — `G·01` **ABYSS**(이미지 왼쪽 · 3D 선상 지깅) 아래 `G·02` **OVERCAST**(이미지 오른쪽 반전 · 3D 배스 낚시) 아래 `G·03` **BREAKWATER CARGO**(이미지 왼쪽 · 3D 원투낚시) → `홈으로` |
+| `#home` (기본, 해시 없음) | 게이트웨이 | 히어로(투톤 타이틀 **"낮엔 머리 자르고, / 밤엔 게임 만듭니다."** + 라임/차콜 알약 2개 + 메탈 엠블럼 · 패널 상단 `KR\|EN\|JP` 아래에 v10.4 **홈 화면에 추가 경고 배너** `#warn-home`) → `01 GAMES`(2×2 게임 그리드 — 장르 태그 `선상 지깅` ABYSS · `배스 낚시` OVERCAST · `방파제 원투` BREAKWATER CARGO + `COMING SOON` + 라임 `게임 보러가기 ↗`) → `02 BEAUTY & SALON`(라임 `교육·앱 보기 ↗`) → `03 JOGUN SELECT`(라임 `추천템 보기 ↗`) 지그재그 3행 |
+| `#games` | 게임만 100% | 맨 위(v10.4) **홈 화면에 추가 경고 배너** `#warn-games` — `⚠ 홈 화면에 추가해서 플레이하세요` / `인스타·카톡 앱 안에서 그냥 열면 잡은 도감·기록이 날아갈 수 있어요! 사파리·크롬으로 열어 [홈 화면에 추가]로 저장해 두세요.` + `iPhone ⋯/공유 → 홈 화면에 추가` · `Android ⋮ → 홈 화면에 추가 / 앱 설치` → **피처 3장 쇼케이스** — `G·01` **ABYSS**(이미지 왼쪽 · 3D 선상 지깅) 아래 `G·02` **OVERCAST**(이미지 오른쪽 반전 · 3D 배스 낚시) 아래 `G·03` **BREAKWATER CARGO**(이미지 왼쪽 · 3D 원투낚시) → `홈으로` |
 | `#beauty` | 미용·교육·살롱 앱만 100% | `01 EDUCATION`(JOGUN 인물 사진 스포트라이트 · 4과정 2×2 · PREP/FEE · CTA 3개) → `02 SALON APPS`(Mix lab · ZeroBalance · ZEROCOUNT) → `홈으로` |
 | `#select` | 추천템만 | `JOGUN SELECT` 5 PICKS(5열 → ≤1024 3열 → ≤760 2열 · 흰 타일) + 제휴 고지 + `홈으로` |
 
@@ -58,7 +59,7 @@
 jogun-studio-gazu/
 ├─ index.html              배포용 (앱 스크립트 난독화) ← dev/build.py 산출물
 ├─ games.js                ★ 데이터: JOGUN_CONTACT · JOGUN_VOICE · JOGUN_EDU · JOGUN_SELECT · GAMES
-├─ i18n.js                 ★ 다국어 문구 사전 (v9.8): window.JOGUN_I18N — ko · en · ja
+├─ i18n.js                 ★ 다국어 문구 사전 (v9.8 · v10.4 warn.* 경고 배너): window.JOGUN_I18N — ko · en · ja
 ├─ assets/
 │   ├─ jogun-logo-v2.png         공식 메탈 로고 배지 (JOGUN 실버 + STUDIO 네온 라임 · 512×512 라운드스퀘어 · 내비 `.brand-mark`)
 │   ├─ jogun-logo-hero.webp      히어로 전용 프레임리스 로고 (배경 투명 · 글자만 크롭 910×698 = 455×349 @2x) ← dev/make_logo_hero.py
@@ -68,7 +69,7 @@ jogun-studio-gazu/
 │   ├─ og-jogun-studio.jpg       OG 공유 썸네일 (1200×630 · v9.5 딥 차콜 × 형광 라임 히어로)
 │   ├─ jogun-voice-intro.mp3     ▶ VOICE 환영 인사 (3.6초)
 │   ├─ video/abyss-preview.mp4 · overcast-preview.mp4   #games 피처 카드 루프 미리보기 (v9.9 · 960×600 · 24fps · 무음 · H.264)
-│   └─ fonts/pretendard-{400,500,600,700,800}-ko.woff2  Pretendard 한글 서브셋(글자 ~503자 · 각 ~49–53KB)
+│   └─ fonts/pretendard-{400,500,600,700,800}-ko.woff2  Pretendard 한글 서브셋(글자 ~593자 · 각 ~54–58KB · v10.4 재생성 · 링크 `?v=1040`)
 ├─ thumbs/*.webp            카드 키아트 (ABYSS = thumbs/abyss-v2.webp · OVERCAST = thumbs/overcast.webp · BREAKWATER CARGO = thumbs/breakwater-cargo.webp · 960×600)
 ├─ games/                   게임 번들 (아직 목록에 없는 ar-strike.html 보호 빌드 · fencing · sheep-fence 포함)
 ├─ src/index.src.html       읽기 쉬운 원본 → dev/build.py 로 index.html 생성
@@ -120,6 +121,7 @@ git push origin main       # GitHub Pages(misterjogun-stack.github.io/jogun-stud
 
 ## 이전 버전 기록 (요약)
 
+- **v10.4** — 홈 화면에 추가 경고 배너 `.hswarn` — 홈 히어로 패널 상단(`#warn-home`) · `#games` 맨 위(`#warn-games`, 옛 `.tip` 교체) · 다크 앰버 카드 + #FFD43B 2px 테두리·7px 왼쪽 바 + ⚠ 아이콘 · 제목 #FFD43B 17px/800 · 본문 #F5F7F8(핵심 #C8FF2E) · iPhone/Android 1줄 팁 · i18n `warn.*` 5키 · `i18n.js?v=1040` · Pretendard 서브셋 재생성(503→593자) · 검증 232/1008/144 · AA 실패 0(135 타깃).
 - **v10.3** — 게임 링크 3종 Vercel → Cloudflare Workers Static Assets 로 교체(`abyss-web` · `overcast-bass` · `breakwater-cargo` `.misterjogun.workers.dev`) · `games.js?v=1030` 캐시 무력화 · 디자인·문구·i18n·Tallywire·GA4 그대로 · 검증 218/1008/144 · AA 실패 0.
 - **v10.2** — 홈 01 GAMES 2×2 타일 숫자 배지(01/02/03/04) → 다국어 장르 태그 알약 `선상 지깅` · `배스 낚시` · `방파제 원투`(EN `Jigging` · `Bass` · `Breakwater` · JP `ジギング` · `バス釣り` · `防波堤`) · COMING SOON 타일 `04` 제거 · `i18n.js?v=1020` · 검증 218/1008/144 · AA 실패 0.
 - **v10.1** — 방문자 수 ↔ 언어 스위처 자리 교체: 방문자 수는 헤더 우측 `▶ VOICE` 옆 작은 1줄 알약 `● 2,831`(6px 라임 점 · 숫자만 12.5px/700 · 다국어 aria-label/title `visits.aria` · i18n.js `?v=1010`) · `KR | EN | JP` 스위처는 홈 히어로 패널 최상단 중앙 + 하위 뷰 상단 중앙 · Tallywire 호출 로직 그대로.
