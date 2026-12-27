@@ -82,7 +82,7 @@ window.GAMES = [
     desc: '수심·메탈지그·저킹 손맛의 3D 선상 지깅',
     thumb: './thumbs/abyss-v2.webp',
     preview: './assets/video/abyss-preview.mp4',
-    url: 'https://abyss-jigging.vercel.app/',
+    url: 'https://abyss-web.misterjogun.workers.dev/',
     source: 'external'
   },
   {
@@ -93,7 +93,7 @@ window.GAMES = [
     desc: '흐린 날 저수지, 진짜 같은 배스 낚시',
     thumb: './thumbs/overcast.webp',
     preview: './assets/video/overcast-preview.mp4',
-    url: 'https://overcast-bass.vercel.app/',
+    url: 'https://overcast-bass.misterjogun.workers.dev/',
     source: 'external'
   },
   {
@@ -103,7 +103,7 @@ window.GAMES = [
     tag: '3D SURF CASTING',
     desc: '방파제에서 카고채비로 감성돔을 노리는 3D 원투낚시',
     thumb: './thumbs/breakwater-cargo.webp',
-    url: 'https://breakwater-cargo.vercel.app/',
+    url: 'https://breakwater-cargo.misterjogun.workers.dev/',
     source: 'external'
   },
 
