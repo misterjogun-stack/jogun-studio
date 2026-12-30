@@ -1,6 +1,6 @@
 /* ═══════════════════════════════════════════════════════════════════════════
-   JOGUN STUDIO · 다국어 문구 사전 (i18n) — v9.8 (2026-12-25) · v10.2 홈 게임 타일 장르 태그(home.genre*) · v10.4 홈 화면에 추가 경고 배너(warn.*) 추가
-   KR(ko) · EN(en) · JP(ja)
+   JOGUN STUDIO · 다국어 문구 사전 (i18n) — v9.8 (2026-12-25) · v10.2 홈 게임 타일 장르 태그(home.genre*) · v10.4 홈 화면에 추가 경고 배너(warn.*) · v10.5 중국어 간체(zh) 추가
+   KR(ko) · EN(en) · JP(ja) · ZH(zh · 简体中文 — 시스템 중국어 폰트 사용, 외부 웹폰트 요청 없음)
 
    ─ index.html 의 app 스크립트가 이 사전(window.JOGUN_I18N)을 읽어 화면 문구를 바꿉니다.
    ─ ko 의 평면 키 값은 지금까지의 한국어 화면 문구와 글자 하나까지 같게 유지합니다.
@@ -23,6 +23,7 @@ window.JOGUN_I18N = {
     'lang.ko': '한국어',
     'lang.en': 'English',
     'lang.ja': '日本語',
+    'lang.zh': '중국어(간체)',
     'visits.aria': '누적 {n}명 방문',
 
     'voice.aria': 'JOGUN 목소리 환영 인사 듣기',
@@ -118,6 +119,7 @@ window.JOGUN_I18N = {
     'lang.ko': 'Korean',
     'lang.en': 'English',
     'lang.ja': 'Japanese',
+    'lang.zh': 'Chinese (Simplified)',
     'visits.aria': 'Total {n} visits',
 
     'voice.aria': 'Play JOGUN\'s voice greeting',
@@ -248,6 +250,7 @@ window.JOGUN_I18N = {
     'lang.ko': '韓国語',
     'lang.en': 'English',
     'lang.ja': '日本語',
+    'lang.zh': '中国語（簡体字）',
     'visits.aria': '累計 {n} 回アクセス',
 
     'voice.aria': 'JOGUNの声であいさつを再生',
@@ -362,6 +365,137 @@ window.JOGUN_I18N = {
       root: '根元パーマ・サイド押さえクリップ',
       paper: 'ダウンパーマ／ヒートパーマ用ペーパー',
       mount: 'マグネティック ネックマウント（スマホ用）'
+    }
+  },
+
+  /* ───────────────────────────── 简体中文 (zh) ───────────────────────────── */
+  zh: {
+    'nav.homeAria': 'JOGUN STUDIO 首页',
+    'nav.menuAria': '主菜单',
+    'nav.games': '游戏',
+    'nav.beauty': '美业与沙龙',
+    'nav.select': '精选',
+    'nav.backHome': '返回首页',
+
+    'lang.aria': '语言',
+    'lang.ko': '韩语',
+    'lang.en': '英语',
+    'lang.ja': '日语',
+    'lang.zh': '简体中文',
+    'visits.aria': '累计 {n} 人访问',
+
+    'voice.aria': '播放 JOGUN 语音欢迎问候',
+    'voice.title': 'JOGUN 语音欢迎问候',
+    'voice.stop': '停止 JOGUN 语音问候',
+    'voice.unavailAria': 'JOGUN 语音问候准备中',
+    'voice.pausedAria': '继续播放 JOGUN 语音问候',
+    'voice.msgPlaying': '正在播放 JOGUN 语音问候。',
+    'voice.msgPaused': '语音问候已暂停。',
+    'voice.msgEnded': '语音问候播放完毕。',
+    'voice.msgError': '找不到语音问候文件。',
+
+    'home.tagAria': '品牌标签',
+    'home.h1': '白天剪发，<br><span class="g">晚上做游戏。</span>',
+    'home.sub': '全部汇集于此。通过哪个链接进来，就只显示哪一侧：游戏链接只看游戏，教育与沙龙应用链接只看那一侧。',
+    'home.cta1': '立即玩游戏',
+    'home.cta2': '查看教育与沙龙应用',
+    'home.emblemAlt': 'JOGUN STUDIO 金属徽标',
+
+    'home.tileAbyssAria': 'ABYSS — 立即游玩（在新窗口打开）',
+    'home.tileAbyssAlt': 'ABYSS 主视觉 — 蓝色海面上的船与金属质感 ABYSS 标志',
+    'home.tileOvercastAria': 'OVERCAST — 立即游玩（在新窗口打开）',
+    'home.tileOvercastAlt': 'OVERCAST 主视觉 — 阴天的水库与秋树，OVERCAST 标志',
+    'home.tileBreakwaterAria': 'BREAKWATER CARGO — 立即游玩（在新窗口打开）',
+    'home.tileBreakwaterAlt': 'BREAKWATER CARGO 主视觉 — 晚霞中的防波堤与红色灯塔，BREAKWATER CARGO 标题',
+    'home.genreAbyss': '船钓铁板',
+    'home.genreOvercast': '鲈鱼路亚',
+    'home.genreBreakwater': '防波堤远投',
+    'home.soon': '即将推出',
+    'home.soonAria': '即将推出，敬请期待',
+
+    'home.r1Title': '无需安装，点开即玩，<br>免费网页钓鱼游戏。',
+    'home.r1Desc': 'ABYSS — 3D 船钓铁板 · OVERCAST — 3D 鲈鱼路亚 · BREAKWATER CARGO — 防波堤黑鲷远投。3 款钓鱼游戏，浏览器直接开玩，无需安装。',
+    'home.r1Cta': '去看游戏',
+
+    'home.r2Alt': '电棒烫发讲师 JOGUN 黑白肖像照',
+    'home.r2Chip': '电棒烫发讲师',
+    'home.r2Title': '电棒烫发课程 4 门，<br>沙龙应用 3 款。',
+    'home.r2Desc': '电棒烫发讲师 JOGUN — 先理解标准，再用经验颠覆。基础 · 大师课 · 1:1 私人课 · 复训课程，以及 Mix lab · ZeroBalance · ZEROCOUNT。',
+    'home.r2Cta': '查看课程与应用',
+
+    'home.r3Alt': '发根直烫 · 侧发压贴夹 商品照片',
+    'home.r3Chip': '5 款精选',
+    'home.r3Title': '亲自用过，<br>真心推荐。',
+    'home.r3Desc': '热烫用 U 形绝缘夹 · Blue Inshore 路亚竿 · 发根直烫侧发压贴夹 · 服帖烫 / 热烫纸 · 磁吸颈挂支架 — 只留亲自用过、觉得不错的 5 款。',
+    'home.r3Cta': '查看推荐好物',
+
+    'games.kicker': '游戏',
+    'games.h1': '无需安装，点开即玩，<br><span class="g">免费网页钓鱼游戏。</span>',
+    'games.lead': 'ABYSS — 3D 船钓铁板 · OVERCAST — 3D 鲈鱼路亚 · BREAKWATER CARGO — 防波堤黑鲷远投。3 款钓鱼游戏，浏览器直接开玩，无需安装。',
+    'warn.aria': '添加到主屏幕提示',
+    'warn.title': '添加到主屏幕后再玩',
+    'warn.body': '直接在 Instagram、KakaoTalk 应用里打开，<b class="hswarn-em">钓到的图鉴和记录可能会丢失！</b>请用 Safari / Chrome 打开，并通过<b class="hswarn-key">[添加到主屏幕]</b>保存。',
+    'warn.tipIos': '⋯/分享 → 添加到主屏幕',
+    'warn.tipAnd': '⋮ → 添加到主屏幕 / 安装应用',
+    'games.nowPlaying': '正在游玩',
+    'games.playNow': '立即游玩',
+
+    'beauty.kicker': '美业与沙龙',
+    'beauty.h1': '电棒烫发课程 4 门，<br><span class="g">沙龙应用 3 款。</span>',
+    'beauty.lead': '电棒烫发讲师 JOGUN — 先理解标准，再用经验颠覆。',
+    'beauty.portraitAlt': '电棒烫发讲师 JOGUN 黑白肖像照',
+    'beauty.chip': '电棒烫发讲师',
+    'beauty.salonKicker': '沙龙应用',
+    'beauty.salonH': '一人沙龙的三种工具。',
+    'beauty.salonLead': '算账、结算、盘点。全部在浏览器里免费使用。',
+    'salon.open': '打开',
+
+    'select.h1': '亲自用过，<br><span class="g">真心推荐。</span>',
+    'select.leadHtml': '热烫用 U 形绝缘夹 · Blue Inshore 路亚竿 · 发根直烫侧发压贴夹 · 服帖烫 / 热烫纸 · 磁吸颈挂支架 — 只挑亲自用过、真心推荐的 <span id="sel-count">5 款精选</span>。',
+    'select.count': '5 款精选',
+    'select.view': '查看',
+    'select.note': '本板块的部分链接为推广链接，通过链接购买时我可能会获得少量佣金。',
+
+    'card.newWindow': '在新窗口打开',
+    'card.screen': '画面',
+    'card.productImg': '商品图片',
+
+    'foot.collab': '合作·广告位咨询',
+    'foot.visits': '累计 <b id="visits-n">{n}</b> 人访问',
+
+    edu: {
+      tagline: '先理解标准，\n再用经验颠覆。',
+      lead: '同样的药水，同样的电棒，同样的手法。结果的差别在于是否理解了原理。电棒烫发讲师 JOGUN 的 4 门课程档案。',
+      prep: '假发 1 顶 · 电棒 · 三脚架 · 尖尾梳 · 镊子',
+      cost: '咨询时告知',
+      courses: [
+        { title: '基础课程',            desc: '电棒理论 + 基础手法',            note: '提供 PDF 资料' },
+        { title: '大师课（3 次）',        desc: '从诊断到收尾',                   note: '含 1 款短发造型修剪' },
+        { title: '1:1 私人课（1~2 次）',  desc: '可协商 1:1 或 2:1',              note: '含 1 款短发造型修剪' },
+        { title: '复训课程（1 次）',      desc: '为以前学过的人量身复习',           note: '量身复习' }
+      ],
+      ctas: {
+        'edu-apply': '申请课程',
+        'edu-dm': '私信 @soowan_jg',
+        'edu-post': '查看课程介绍'
+      }
+    },
+    gameDesc: {
+      abyss: '3D 船钓铁板 — 水深、铁板与每一次抽竿的手感。',
+      overcast: '阴天的水库，真实感十足的鲈鱼路亚。',
+      'breakwater-cargo': '在防波堤用饵笼钓组狙击黑鲷的 3D 远投。'
+    },
+    salonDesc: {
+      mixlab: '计算染发剂配方的配方工具',
+      zerobalance: '一人沙龙的营业额、工资与税务结算',
+      zerocount: '用条码盘点发品柜库存与补货'
+    },
+    selectTitle: {
+      'u-clip': '热烫用 U 形绝缘夹 10 个装',
+      s862ml: 'Blue Inshore 路亚竿 S862ML',
+      root: '发根直烫 · 侧发压贴夹',
+      paper: '服帖烫 / 热烫纸',
+      mount: '磁吸颈挂支架（手机用）'
     }
   }
 };
