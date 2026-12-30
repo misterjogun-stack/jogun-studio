@@ -1,6 +1,6 @@
 /* ═══════════════════════════════════════════════════════════════════════════
-   JOGUN STUDIO · 다국어 문구 사전 (i18n) — v9.8 (2026-12-25) · v10.2 홈 게임 타일 장르 태그(home.genre*) · v10.4 홈 화면에 추가 경고 배너(warn.*) · v10.5 중국어 간체(zh) 추가
-   KR(ko) · EN(en) · JP(ja) · ZH(zh · 简体中文 — 시스템 중국어 폰트 사용, 외부 웹폰트 요청 없음)
+   JOGUN STUDIO · 다국어 문구 사전 (i18n) — v9.8 (2026-12-25) · v10.2 홈 게임 타일 장르 태그(home.genre*) · v10.4 홈 화면에 추가 경고 배너(warn.*) · v10.5 중국어 간체(zh) 추가 · v10.6 대만 번체(tw · 繁體中文) 추가
+   KR(ko) · EN(en) · JP(ja) · ZH(zh · 简体中文) · TW(tw · 繁體中文 · 台灣用語 — 시스템 중국어 폰트 사용, 외부 웹폰트 요청 없음)
 
    ─ index.html 의 app 스크립트가 이 사전(window.JOGUN_I18N)을 읽어 화면 문구를 바꿉니다.
    ─ ko 의 평면 키 값은 지금까지의 한국어 화면 문구와 글자 하나까지 같게 유지합니다.
@@ -24,6 +24,7 @@ window.JOGUN_I18N = {
     'lang.en': 'English',
     'lang.ja': '日本語',
     'lang.zh': '중국어(간체)',
+    'lang.tw': '중국어(번체)',
     'visits.aria': '누적 {n}명 방문',
 
     'voice.aria': 'JOGUN 목소리 환영 인사 듣기',
@@ -120,6 +121,7 @@ window.JOGUN_I18N = {
     'lang.en': 'English',
     'lang.ja': 'Japanese',
     'lang.zh': 'Chinese (Simplified)',
+    'lang.tw': 'Chinese (Traditional)',
     'visits.aria': 'Total {n} visits',
 
     'voice.aria': 'Play JOGUN\'s voice greeting',
@@ -251,6 +253,7 @@ window.JOGUN_I18N = {
     'lang.en': 'English',
     'lang.ja': '日本語',
     'lang.zh': '中国語（簡体字）',
+    'lang.tw': '中国語（繁体字）',
     'visits.aria': '累計 {n} 回アクセス',
 
     'voice.aria': 'JOGUNの声であいさつを再生',
@@ -382,6 +385,7 @@ window.JOGUN_I18N = {
     'lang.en': '英语',
     'lang.ja': '日语',
     'lang.zh': '简体中文',
+    'lang.tw': '繁体中文',
     'visits.aria': '累计 {n} 人访问',
 
     'voice.aria': '播放 JOGUN 语音欢迎问候',
@@ -496,6 +500,139 @@ window.JOGUN_I18N = {
       root: '发根直烫 · 侧发压贴夹',
       paper: '服帖烫 / 热烫纸',
       mount: '磁吸颈挂支架（手机用）'
+    }
+  },
+
+  /* ───────────────────────────── 繁體中文 (tw · 台灣) ───────────────────────────── */
+  /* v10.6 — zh(簡體) 번역을 대만 번체·대만식 용어로 100% 변환 (遊戲 · 釣魚 · 影片 · 連結 · 檔案 · 儲存 · 選單 · 視窗 · 應用程式 …) */
+  tw: {
+    'nav.homeAria': 'JOGUN STUDIO 首頁',
+    'nav.menuAria': '主選單',
+    'nav.games': '遊戲',
+    'nav.beauty': '美業與沙龍',
+    'nav.select': '精選',
+    'nav.backHome': '返回首頁',
+
+    'lang.aria': '語言',
+    'lang.ko': '韓語',
+    'lang.en': '英語',
+    'lang.ja': '日語',
+    'lang.zh': '簡體中文',
+    'lang.tw': '繁體中文',
+    'visits.aria': '累計 {n} 人訪問',
+
+    'voice.aria': '播放 JOGUN 語音歡迎問候',
+    'voice.title': 'JOGUN 語音歡迎問候',
+    'voice.stop': '停止 JOGUN 語音問候',
+    'voice.unavailAria': 'JOGUN 語音問候準備中',
+    'voice.pausedAria': '繼續播放 JOGUN 語音問候',
+    'voice.msgPlaying': '正在播放 JOGUN 語音問候。',
+    'voice.msgPaused': '語音問候已暫停。',
+    'voice.msgEnded': '語音問候播放完畢。',
+    'voice.msgError': '找不到語音問候檔案。',
+
+    'home.tagAria': '品牌標籤',
+    'home.h1': '白天剪髮，<br><span class="g">晚上做遊戲。</span>',
+    'home.sub': '全部匯集於此。透過哪個連結進來，就只顯示那一邊：遊戲連結只看遊戲，教育與沙龍應用程式連結只看那一邊。',
+    'home.cta1': '立即玩遊戲',
+    'home.cta2': '查看教育與沙龍應用程式',
+    'home.emblemAlt': 'JOGUN STUDIO 金屬徽標',
+
+    'home.tileAbyssAria': 'ABYSS — 立即遊玩（在新視窗開啟）',
+    'home.tileAbyssAlt': 'ABYSS 主視覺 — 藍色海面上的船與金屬質感 ABYSS 標誌',
+    'home.tileOvercastAria': 'OVERCAST — 立即遊玩（在新視窗開啟）',
+    'home.tileOvercastAlt': 'OVERCAST 主視覺 — 陰天的水庫與秋樹，OVERCAST 標誌',
+    'home.tileBreakwaterAria': 'BREAKWATER CARGO — 立即遊玩（在新視窗開啟）',
+    'home.tileBreakwaterAlt': 'BREAKWATER CARGO 主視覺 — 晚霞中的防波堤與紅色燈塔，BREAKWATER CARGO 標題',
+    'home.genreAbyss': '船釣鐵板',
+    'home.genreOvercast': '鱸魚路亞',
+    'home.genreBreakwater': '防波堤遠投',
+    'home.soon': '即將推出',
+    'home.soonAria': '即將推出，敬請期待',
+
+    'home.r1Title': '無需安裝，點開即玩，<br>免費網頁釣魚遊戲。',
+    'home.r1Desc': 'ABYSS — 3D 船釣鐵板 · OVERCAST — 3D 鱸魚路亞 · BREAKWATER CARGO — 防波堤黑鯛遠投。3 款釣魚遊戲，瀏覽器直接開玩，無需安裝。',
+    'home.r1Cta': '去看遊戲',
+
+    'home.r2Alt': '電棒燙講師 JOGUN 黑白肖像照',
+    'home.r2Chip': '電棒燙講師',
+    'home.r2Title': '電棒燙課程 4 門，<br>沙龍應用程式 3 款。',
+    'home.r2Desc': '電棒燙講師 JOGUN — 先理解標準，再用經驗顛覆。基礎 · 大師課 · 1:1 私人課 · 複訓課程，以及 Mix lab · ZeroBalance · ZEROCOUNT。',
+    'home.r2Cta': '查看課程與應用程式',
+
+    'home.r3Alt': '髮根直燙 · 側髮壓貼夾 商品照片',
+    'home.r3Chip': '5 款精選',
+    'home.r3Title': '親自用過，<br>真心推薦。',
+    'home.r3Desc': '熱燙用 U 形絕緣夾 · Blue Inshore 路亞竿 · 髮根直燙側髮壓貼夾 · 服貼燙 / 熱燙紙 · 磁吸頸掛支架 — 只留親自用過、覺得不錯的 5 款。',
+    'home.r3Cta': '查看推薦好物',
+
+    'games.kicker': '遊戲',
+    'games.h1': '無需安裝，點開即玩，<br><span class="g">免費網頁釣魚遊戲。</span>',
+    'games.lead': 'ABYSS — 3D 船釣鐵板 · OVERCAST — 3D 鱸魚路亞 · BREAKWATER CARGO — 防波堤黑鯛遠投。3 款釣魚遊戲，瀏覽器直接開玩，無需安裝。',
+    'warn.aria': '加入主畫面提示',
+    'warn.title': '加入主畫面後再玩',
+    'warn.body': '直接在 Instagram、KakaoTalk 應用程式裡開啟，<b class="hswarn-em">釣到的圖鑑和紀錄可能會遺失！</b>請用 Safari / Chrome 開啟，並透過<b class="hswarn-key">[加入主畫面]</b>儲存。',
+    'warn.tipIos': '⋯/分享 → 加入主畫面',
+    'warn.tipAnd': '⋮ → 加入主畫面 / 安裝應用程式',
+    'games.nowPlaying': '正在遊玩',
+    'games.playNow': '立即遊玩',
+
+    'beauty.kicker': '美業與沙龍',
+    'beauty.h1': '電棒燙課程 4 門，<br><span class="g">沙龍應用程式 3 款。</span>',
+    'beauty.lead': '電棒燙講師 JOGUN — 先理解標準，再用經驗顛覆。',
+    'beauty.portraitAlt': '電棒燙講師 JOGUN 黑白肖像照',
+    'beauty.chip': '電棒燙講師',
+    'beauty.salonKicker': '沙龍應用程式',
+    'beauty.salonH': '一人沙龍的三種工具。',
+    'beauty.salonLead': '算帳、結算、盤點。全部在瀏覽器裡免費使用。',
+    'salon.open': '開啟',
+
+    'select.h1': '親自用過，<br><span class="g">真心推薦。</span>',
+    'select.leadHtml': '熱燙用 U 形絕緣夾 · Blue Inshore 路亞竿 · 髮根直燙側髮壓貼夾 · 服貼燙 / 熱燙紙 · 磁吸頸掛支架 — 只挑親自用過、真心推薦的 <span id="sel-count">5 款精選</span>。',
+    'select.count': '5 款精選',
+    'select.view': '查看',
+    'select.note': '本區塊的部分連結為推廣連結，透過連結購買時我可能會獲得少量佣金。',
+
+    'card.newWindow': '在新視窗開啟',
+    'card.screen': '畫面',
+    'card.productImg': '商品圖片',
+
+    'foot.collab': '合作·廣告位諮詢',
+    'foot.visits': '累計 <b id="visits-n">{n}</b> 人訪問',
+
+    edu: {
+      tagline: '先理解標準，\n再用經驗顛覆。',
+      lead: '同樣的藥水，同樣的電棒，同樣的手法。結果的差別在於是否理解了原理。電棒燙講師 JOGUN 的 4 門課程檔案。',
+      prep: '假髮 1 頂 · 電棒 · 三腳架 · 尖尾梳 · 鑷子',
+      cost: '諮詢時告知',
+      courses: [
+        { title: '基礎課程',            desc: '電棒理論 + 基礎手法',            note: '提供 PDF 資料' },
+        { title: '大師課（3 次）',        desc: '從診斷到收尾',                   note: '含 1 款短髮造型修剪' },
+        { title: '1:1 私人課（1~2 次）',  desc: '可協商 1:1 或 2:1',              note: '含 1 款短髮造型修剪' },
+        { title: '複訓課程（1 次）',      desc: '為以前學過的人量身複習',           note: '量身複習' }
+      ],
+      ctas: {
+        'edu-apply': '申請課程',
+        'edu-dm': '私訊 @soowan_jg',
+        'edu-post': '查看課程介紹'
+      }
+    },
+    gameDesc: {
+      abyss: '3D 船釣鐵板 — 水深、鐵板與每一次抽竿的手感。',
+      overcast: '陰天的水庫，真實感十足的鱸魚路亞。',
+      'breakwater-cargo': '在防波堤用餌籠釣組狙擊黑鯛的 3D 遠投。'
+    },
+    salonDesc: {
+      mixlab: '計算染髮劑配方的配方工具',
+      zerobalance: '一人沙龍的營業額、薪資與稅務結算',
+      zerocount: '用條碼盤點髮品櫃庫存與補貨'
+    },
+    selectTitle: {
+      'u-clip': '熱燙用 U 形絕緣夾 10 個裝',
+      s862ml: 'Blue Inshore 路亞竿 S862ML',
+      root: '髮根直燙 · 側髮壓貼夾',
+      paper: '服貼燙 / 熱燙紙',
+      mount: '磁吸頸掛支架（手機用）'
     }
   }
 };
